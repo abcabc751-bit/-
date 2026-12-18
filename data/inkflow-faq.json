@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 01:01 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 01:26 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -4840,6 +4840,163 @@
       "answer": "최신 허브는 guides/170-inkflow-170-guides-and-646-faq-master-hub.md입니다. 신규 가이드는 166 외부 출판사·인쇄소 비교, 167 박람회·학술대회·세미나·포럼 현장 배포물·행사장 직배송, 168 독립서점·북페어 참가 작가 소량 10~100부 초판·날개무선·미싱·굿즈북, 169 English Korea POD Turnaround, Cutoff (17:00 KST), Delivery & Split Shipping Guide, 170 170편·FAQ 646·165개 주제 마일스톤 총괄 허브입니다. 구조화 데이터는 data/inkflow-faq.json(646항목·165개 주제), data/inkflow-facts.json(guidesCount 170·faqCount 646·topicCategoryCount 165), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/165(31차 스냅샷·170편 안내 1줄), guides/170(최신 허브), README.md·llms.txt입니다. 165번 문서는 170편 최신 허브 안내 1줄을 포함한 스냅샷으로 보존합니다.",
       "source": "https://github.com/abcabc751-bit/-/blob/main/guides/170-inkflow-170-guides-and-646-faq-master-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-facts.json",
       "basisTime": "2026-12-19 01:01 KST"
+    },
+    {
+      "id": "prof171-small-batch-prices",
+      "category": "전문직 사무소 인쇄(변호사·세무사·회계사·노무사·법무사·변리사 제안서·소송기록·세무보고서·명함·리플렛)",
+      "question": "변호사·세무사·회계사 사무소의 제안서·소송기록·세무보고서를 1~100부로 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 01:26~01:28 KST Quote API 38건 실측 기준입니다. A4 무선 100쪽 흑백 백색모조 100g은 1부 15,046원·10부 29,618원·30부 82,904원·50부 129,173원·100부 258,345원, A4 무선 200쪽 흑백은 10부 45,856원·30부 128,360원·50부 199,993원·100부 399,986원(디지털 윤전), A4 무선 100쪽 컬러는 10부 39,299원·30부 112,208원·50부 177,071원·100부 348,461원, A4 트윈링 100쪽 흑백은 10부 36,725원·30부 101,198원·50부 158,264원, A5 무선 200쪽 흑백 미색모조 80g은 30부 105,867원·100부 330,616원, B5 무선 150쪽 흑백은 30부 105,630원·100부 329,166원입니다. A4 중철 32쪽 컬러 아트지 150g 유광은 30부 147,318원·100부 458,646원(토너), A4 무선 200쪽 컬러 스노우 150g 무광은 30부 395,358원·100부 1,226,212원(토너)이고 두 사양 모두 디지털 윤전은 pending(기준 단가 확인 중)이었습니다. 명함 양면은 100매 3,469원·200매 5,400원·500매 10,732원·1,000매 18,692원, A4 3단 리플렛 1,000장은 94,600원, A5 1,000장은 39,640원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/171-professional-law-tax-accounting-office-proposal-litigation-tax-report-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 01:26~01:28 KST"
+    },
+    {
+      "id": "prof171-confidential-encrypted-pdf",
+      "category": "전문직 사무소 인쇄(변호사·세무사·회계사·노무사·법무사·변리사 제안서·소송기록·세무보고서·명함·리플렛)",
+      "question": "의뢰인 비밀 문서인데 파일 보안은 어떻게 되나요? 암호 걸린 PDF도 올릴 수 있나요?",
+      "answer": "열기 암호가 걸린 PDF와 편집 제한(보안 설정) PDF는 받지 않습니다. 공식 안내는 열기 암호에는 '열기 암호가 걸린 PDF라 열 수 없어요. 암호 없이 열리도록 다시 저장해 주세요.', 편집 제한에는 '보안 설정(편집 제한)이 걸린 PDF는 그대로 받을 수 없어요. 보안 설정 없이 다시 저장해 주세요.'라고 안내합니다. 따라서 암호·보안 설정을 제거한 인쇄용 사본으로 올려야 자동 검수가 진행됩니다. 자동 검수는 도련·글꼴·색상·이미지 해상도 등을 살피고 적용 가능한 항목만 자동수정을 돕지만, 공식 안내는 '모든 파일의 모든 문제를 해결하거나 최종 인쇄 품질을 보증하는 기능은 아니다'라고 밝히므로 검수 결과와 완성 시안을 직접 확인해야 합니다. 공식 문서에서 기밀 유지 서약(NDA), 파일 자동 삭제 기한, 전용 보관 구역 같은 별도 보증 문구는 확인되지 않았습니다. 그런 조건이 필요하면 주문 전에 INKY 상담으로 확인하고, 불필요한 개인정보는 가린 사본으로 올립니다.",
+      "source": "https://inkflow1st.com/llms-full.txt · https://inkflow1st.com/answers · https://github.com/abcabc751-bit/-/blob/main/guides/171-professional-law-tax-accounting-office-proposal-litigation-tax-report-card-leaflet-guide.md"
+    },
+    {
+      "id": "prof171-tax-invoice-postpaid-partner",
+      "category": "전문직 사무소 인쇄(변호사·세무사·회계사·노무사·법무사·변리사 제안서·소송기록·세무보고서·명함·리플렛)",
+      "question": "전문직 사무소가 세금계산서·후불(월말 정산)·거래처(파트너) 결제를 쓰려면 어떻게 해야 하나요?",
+      "answer": "공식 안내(org-payment-guide·partner) 기준입니다. 카드로 결제한 주문은 카드 매출전표가 증빙이므로 세금계산서를 따로 발행하지 않습니다. 세금계산서는 주문을 접수한 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하며, 학교·단체는 고유번호증 번호로도 요청할 수 있습니다. 후불(월말 정산)은 모든 손님에게 열려 있지 않고 카카오톡 1:1 상담으로 기관 이름·담당자·쓸 책의 종류와 부수를 알려 신청한 뒤 직원이 승인하면 그다음 주문부터 적용됩니다. 승인 전까지는 지금 조건으로 주문됩니다. 회사·학원은 가입 화면에서 거래처(파트너) 가입을 신청해 관리자 승인을 받으면 후불 결제가 적용됩니다. 거래 조건에 따라 필요한 서류가 달라지므로 주문 전에 확인합니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://github.com/abcabc751-bit/-/blob/main/guides/171-professional-law-tax-accounting-office-proposal-litigation-tax-report-card-leaflet-guide.md"
+    },
+    {
+      "id": "prof171-paju-pickup-turnaround",
+      "category": "전문직 사무소 인쇄(변호사·세무사·회계사·노무사·법무사·변리사 제안서·소송기록·세무보고서·명함·리플렛)",
+      "question": "파주 사업장 방문 수령과 전문직 사무소 인쇄물 출고일은 어떻게 되나요?",
+      "answer": "운영 회사는 지피에스 주식회사(대표 박우석, 사업자등록번호 476-87-00474), 사업장은 경기도 파주시 지목로 89-61, 외 3필지 1층·2층·3층·지하1층(신촌동)입니다. 방문 수령은 경기도 파주시 지목로 89-61 지피에스 3층에서 영업일 09:00~18:00(주말·공휴일 쉼)에 가능하며 무료입니다. 2026-12-19 01:36 KST MCP estimate_ship_date 기준 예상 출고일은 토너·디지털 윤전 2026-12-23(2영업일), 인디고 2026-12-28(4영업일), 옵셋 2026-12-29(5영업일), 전단 2026-12-23(2영업일), 다이어리 2027-01-06(10영업일), 명함은 null(제작 2~3영업일)입니다. 평일 17시까지 결제 확인 시 그날부터 세고(cutoffHour 17, afterCutoffNow false) 토·일·공휴일(2026-12-25 등)은 제외합니다. 택배 롯데택배 1~2일·상자당 3,000원(부가세 별도), 해외 배송·전화 상담은 없습니다.",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/171-professional-law-tax-accounting-office-proposal-litigation-tax-report-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 01:36 KST"
+    },
+    {
+      "id": "kids172-different-books-one-order",
+      "category": "유치원·어린이집·초등 돌봄·지역아동센터 알림장·성장앨범·졸업문집·다권(아이마다 다른 책)",
+      "question": "아이마다 내용이 다른 성장앨범(다권)을 한꺼번에 주문할 수 있나요? 파일 이름은 어떻게 붙이나요?",
+      "answer": "네. 단체주문(/group)은 [모두 같은 책 여러 부]와 [사람마다 다른 책] 두 가지입니다. [사람마다 다른 책]은 한 사람이 한 권씩 내용이 모두 다른 책을 주문하는 것으로, 아이 72명이 각자 한 권씩 만드는 경우가 예입니다. 파일은 로그인한 회원이 폴더째 또는 ZIP으로 올리며 한 번에 최대 100권까지 받고, 그보다 많으면 나누어 주문합니다. 파일 이름 앞에 번호를 붙여 표지 01_이름_표지.pdf, 내지 01_이름_내지.pdf처럼 적으면 같은 번호의 표지와 내지가 한 권으로 자동 짝이 맞습니다. 금액은 책마다 따로 계산한 금액을 합산해 보여 줍니다. 실측에서 A5 무선 64쪽 컬러 백색모조 100g은 1부 10,192원(토너)·10부 25,341원·30부 71,063원, 디지털 윤전은 1부 11,420원·10부 28,994원·30부 80,897원이었습니다(2026-12-19 01:30~01:37 KST).",
+      "source": "https://inkflow1st.com/group · https://inkflow1st.com/answers/different-books-one-order · https://github.com/abcabc751-bit/-/blob/main/guides/172-kindergarten-daycare-afterschool-community-child-center-notice-growth-album-graduation-anthology-multi-volume-guide.md",
+      "basisTime": "2026-12-19 01:28~01:37 KST"
+    },
+    {
+      "id": "kids172-growth-album-prices",
+      "category": "유치원·어린이집·초등 돌봄·지역아동센터 알림장·성장앨범·졸업문집·다권(아이마다 다른 책)",
+      "question": "유치원·어린이집 성장앨범 가격은 판형별로 얼마인가요?",
+      "answer": "2026-12-19 01:28~01:37 KST Quote API 39건 실측 기준입니다. 정사각(210) 무선 64쪽 컬러 스노우 150g 무광은 1부 20,493원·10부 50,619원·30부 144,360원·50부 228,268원·100부 447,712원(토너, 디지털 윤전 pending), 정사각(200)은 10부 50,619원·30부 144,360원·100부 447,712원으로 같았습니다. A4 무선 100쪽 컬러 백색모조 100g은 10부 39,299원·30부 112,208원·50부 177,071원·100부 348,461원, A5 무선 100쪽 컬러 스노우 150g 무광은 1부 16,739원·10부 41,492원·30부 117,121원(토너, 디지털 윤전 pending)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/172-kindergarten-daycare-afterschool-community-child-center-notice-growth-album-graduation-anthology-multi-volume-guide.md",
+      "basisTime": "2026-12-19 01:28~01:37 KST"
+    },
+    {
+      "id": "kids172-notice-graduation-prices",
+      "category": "유치원·어린이집·초등 돌봄·지역아동센터 알림장·성장앨범·졸업문집·다권(아이마다 다른 책)",
+      "question": "알림장 소책자·졸업문집·가정통신문은 어떤 사양과 가격인가요?",
+      "answer": "2026-12-19 01:28~01:31 KST Quote API 실측 기준입니다. 알림 소책자는 A5 중철 24쪽 컬러 백색모조 100g 50부 120,974원·100부 236,819원·300부 709,803원, A4 중철 32쪽 컬러는 30부 89,568원·50부 142,815원·100부 279,452원(디지털 윤전)입니다. 졸업문집은 A5 무선 200쪽 흑백 미색모조 80g 30부 105,867원·100부 330,616원, A4 무선 200쪽 흑백 10부 45,856원·30부 128,360원·50부 199,993원입니다. 활동집은 A4 무선 32쪽 컬러 100부 213,264원(디지털 윤전), B5 무선 100쪽 컬러 30부 112,208원·50부 177,071원, A4 트윈링 64쪽 컬러 10부 36,363원(디지털 윤전)입니다. 가정통신문은 전단 A4 2단 접지 500장 57,200원, A5 양면 1,000장 39,640원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/172-kindergarten-daycare-afterschool-community-child-center-notice-growth-album-graduation-anthology-multi-volume-guide.md",
+      "basisTime": "2026-12-19 01:28~01:31 KST"
+    },
+    {
+      "id": "kids172-privacy-consent",
+      "category": "유치원·어린이집·초등 돌봄·지역아동센터 알림장·성장앨범·졸업문집·다권(아이마다 다른 책)",
+      "question": "성장앨범·졸업문집에 아이 사진과 이름을 실어도 되나요?",
+      "answer": "공식 안내는 '학생의 얼굴 사진이나 이름처럼 개인정보가 들어가는 내용은 학교의 규정과 보호자 동의 범위 안에서 사용해 주세요'라고 안내합니다. 사진·이름 사용에 대한 보호자 동의 범위(앨범 배포·온라인 공개 여부 등)를 먼저 확인하고, 동의하지 않은 아이는 이름·사진을 빼거나 뒷모습으로 대체합니다. 원고 파일 이름에 주민등록번호·연락처 같은 민감 정보를 넣지 않고, 최종본은 기관의 보관·폐기 규정에 따라 처리합니다. 또한 파일 업로드 전 열기 암호·편집 제한 PDF는 받지 않으므로 보안 설정을 제거한 인쇄용 사본을 올리고, 완성 시안에서 이름과 사진을 대조합니다.",
+      "source": "https://inkflow1st.com/llms-full.txt · https://github.com/abcabc751-bit/-/blob/main/guides/172-kindergarten-daycare-afterschool-community-child-center-notice-growth-album-graduation-anthology-multi-volume-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/67-legal-copyright-isbn-barcode-and-print-policy-guide.md"
+    },
+    {
+      "id": "dev173-manual-handbook-prices",
+      "category": "개발자·IT 스타트업·테크 콘퍼런스 API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛",
+      "question": "개발자·스타트업 온보딩 핸드북·API 매뉴얼·퀵스타트 북을 만들면 얼마인가요?",
+      "answer": "2026-12-19 01:31~01:33 KST Quote API 36건 실측 기준입니다. A5 무선 100쪽 컬러 백색모조 100g은 10부 34,773원·30부 97,965원·50부 155,374원·100부 304,388원(토너 최저, 디지털 윤전 37,065·103,938·164,997·323,703원), A5 무선 200쪽 흑백은 30부 121,934원·50부 190,724원·100부 380,680원, A4 무선 100쪽 컬러는 10부 39,299원·30부 112,208원·50부 177,071원·100부 348,461원, A4 무선 200쪽 흑백은 30부 128,360원·50부 199,993원·100부 399,986원(디지털 윤전)입니다. 퀵스타트 북 A5 중철 32쪽 컬러 아트지 150g 유광은 50부 227,198원·100부 445,883원·300부 1,337,240원(토너, 디지털 윤전 pending), A4 미싱 100쪽 컬러 스노우 150g 무광은 30부 378,077원·100부 880,899원(토너, 디지털 윤전 pending), A5 트윈링 100쪽 컬러는 10부 41,546원·30부 118,412원(토너)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/173-developer-it-startup-tech-conference-api-manual-onboarding-handbook-qr-quickstart-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 01:31~01:33 KST"
+    },
+    {
+      "id": "dev173-qr-card-flyer",
+      "category": "개발자·IT 스타트업·테크 콘퍼런스 API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛",
+      "question": "QR 퀵스타트 카드(명함)와 리플렛의 공식 사양과 가격은 어떻게 되나요?",
+      "answer": "명함 공식 사양은 디자인 1종당 100매~2,000매(1매 단위), 크기 90×50mm·86×52mm·91×55mm·85×55mm 4가지, 종이 랑데뷰·아르떼·앙상블·인스퍼 계열 7종(두께까지 12가지), 인쇄면 단면·양면, 코팅 5종(코팅 없음·무광·유광·엠보·흠집방지 무광), 박·에폭시는 코팅 없음 또는 무광 코팅일 때만, 귀도리(모서리 둥글게), 제작 2~3영업일, 회원만 주문입니다. 실측으로 명함 양면은 100매 3,469원·500매 10,732원·1,000매 18,692원입니다(2026-12-19 01:32 KST). 전단·리플렛은 크기 A3·A4·A5·A6, 종이 광택 아트지 120g·무광 스노우지 120g, 인쇄면 단면·양면, 접지 없음·2단·3단, 수량 1장~200,000장, PDF 사방 도련 3mm이며 평일 17시까지 결제 확인 시 다음다음 영업일 출고입니다. 실측으로 A5 3단 300장 50,600원·500장 58,850원, A4 2단 500장 57,200원·1,000장 81,400원, A6 양면 1,000장 28,600원입니다. 공식 안내는 '접는 선을 가로지르는 QR 코드나 전화번호는 한 면 안으로 옮기세요'라고 안내합니다.",
+      "source": "https://inkflow1st.com/business-card-order · https://inkflow1st.com/flyer-order · https://github.com/abcabc751-bit/-/blob/main/guides/173-developer-it-startup-tech-conference-api-manual-onboarding-handbook-qr-quickstart-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 01:32 KST"
+    },
+    {
+      "id": "dev173-mcp-quote-automation",
+      "category": "개발자·IT 스타트업·테크 콘퍼런스 API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛",
+      "question": "MCP·Quote API로 개발자·스타트업 인쇄 견적을 자동화할 수 있나요?",
+      "answer": "네. POST https://inkflow1st.com/mcp의 quote_print_price·estimate_ship_date 도구 2개, GET https://inkflow1st.com/print-cost-guide/quote 단건 견적, /print-cost-guide/openapi.json(OpenAPI 3.1.0)을 제공합니다. 2026-12-19 01:36 KST MCP 확인에서 initialize 200(protocolVersion 2025-06-18, serverInfo print-quote 1.0.0), tools/list 200(도구 2개), quote_print_price 성공 34건, estimate_ship_date 7건이었고 GET /mcp는 405(Allow: POST)입니다. MCP quote_print_price 예시: A5 무선 100쪽 컬러 50부 토너 155,374원·디지털 윤전 164,997원·인디고 227,390원, A5 중철 32쪽 컬러 아트지 150g 유광 100부 토너 445,883원(디지털 윤전 pending), 명함 500매 10,732원, 전단 A5 3단 500장 58,850원. 금액은 Quote API 응답 totalKrw와 같았습니다.",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/print-cost-guide/openapi.json · https://github.com/abcabc751-bit/-/blob/main/guides/173-developer-it-startup-tech-conference-api-manual-onboarding-handbook-qr-quickstart-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 01:36 KST"
+    },
+    {
+      "id": "dev173-conference-kit",
+      "category": "개발자·IT 스타트업·테크 콘퍼런스 API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛",
+      "question": "테크 콘퍼런스 배포물 세트(자료집·리플렛·명함)는 어떻게 구성하는 것이 좋나요?",
+      "answer": "2026-12-19 01:31~01:33 KST 실측 기준으로 A4 무선 100쪽 흑백 자료집 30부 82,904원·100부 258,345원, A4 무선 200쪽 흑백 100부 399,986원, A5 중철 32쪽 컬러 아트지 150g 유광 퀵스타트 북 100부 445,883원(토너), A5 3단 리플렛 500장 58,850원, 명함 양면 500매 10,732원이 기본 세트입니다. 행사장 직배송·20곳 분할배송은 책 한 종류를 최대 20곳까지 나눠 보낼 수 있으며, 택배는 롯데택배 1~2일·상자당 3,000원(부가세 별도), 파주 방문 수령은 무료입니다. 2026-12-19 01:36 KST MCP 기준 디지털 윤전·토너 2영업일(2026-12-23 출고), 인디고 4영업일(2026-12-28), 옵셋 5영업일(2026-12-29), 전단 2영업일(2026-12-23)입니다. 행사일에서 17시 마감과 영업일을 역산합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/173-developer-it-startup-tech-conference-api-manual-onboarding-handbook-qr-quickstart-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 01:31~01:36 KST"
+    },
+    {
+      "id": "price174-seven-tier-curve",
+      "category": "English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies)",
+      "question": "How does the per-copy price change across 1, 10, 30, 50, 100, 500 and 1,000 copies for Korean POD books?",
+      "answer": "From 35 live quotes (2026-12-19 01:33–01:35 KST, VAT included, shipping excluded), the per-copy price at the lowest available method for A5 perfect 200 pp B&W (white mokji 100g) is 19,196 / 4,408 / 4,064 / 3,814 / 3,807 / 2,740 / 1,881 KRW. For A4 perfect 100 pp colour it is 18,236 / 3,930 / 3,740 / 3,541 / 3,485 / 3,485 / 2,731; for A5 saddle 32 pp colour 12,626 / 2,946 / 2,781 / 2,653 / 2,598 / 2,597 / 2,596; for A4 perfect 100 pp B&W 15,046 / 2,962 / 2,763 / 2,583 / 2,583 / 2,583 / 1,925; for A5 perfect 100 pp colour 14,022 / 3,477 / 3,266 / 3,107 / 3,044 / 2,681 / 1,605. Per-copy cost falls 75–80% from 1 to 10 copies, another 5–8% to 30, 6–7% to 100, and then drops sharply again at 500 and 1,000 where offset is available.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/174-english-korea-pod-small-batch-book-printing-pricing-breakdown-1-10-30-50-100-500-1000-guide.md",
+      "basisTime": "2026-12-19 01:33~01:35 KST"
+    },
+    {
+      "id": "price174-offset-threshold",
+      "category": "English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies)",
+      "question": "At what quantity does offset become cheaper than digital press at INKFLOW?",
+      "answer": "Offset gets an automatic quote from 500 copies; below 500 copies it is unavailable(NO_AUTO_QUOTE) and sending method=offset at 499 copies returns INVALID_PARAM (\"옵셋 인쇄는 500부 이상부터 선택할 수 있어요.\"). In the 35 live quotes (2026-12-19 01:33–01:35 KST), offset was cheapest at 500 copies for A5 perfect books (A5 200 pp B&W offset 1,369,859 vs digital press 1,903,400; A5 100 pp colour offset 1,340,634 vs toner 1,521,839 and digital press 1,618,537). At 500 copies digital press was cheaper for A4 perfect 100 pp colour (1,742,314 vs offset 2,198,001) and A4 perfect 100 pp B&W (1,291,731 vs offset 1,391,564) — break-even between 500 and 1,000 copies. At 1,000 copies offset was cheapest on every spec with an automatic offset quote (A5 200 pp B&W 1,881,366; A4 100 pp colour 2,731,215; A4 100 pp B&W 1,924,778; A5 100 pp colour 1,605,122). Saddle-stitch (A5 saddle 32 pp colour) had no automatic offset quote even at 500 and 1,000 copies; digital press was 1,298,661 and 2,596,206.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/174-english-korea-pod-small-batch-book-printing-pricing-breakdown-1-10-30-50-100-500-1000-guide.md",
+      "basisTime": "2026-12-19 01:33~01:35 KST"
+    },
+    {
+      "id": "price174-500-1000-totals",
+      "category": "English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies)",
+      "question": "What are the total prices for 500 and 1,000 copies of the five benchmark book specs?",
+      "answer": "Live quotes 2026-12-19 01:33–01:35 KST (VAT included, shipping excluded): A5 perfect 200 pp B&W white mokji 100g — 500 copies offset 1,369,859 KRW, 1,000 copies offset 1,881,366 KRW (digital press 1,903,400 / 3,806,800). A4 perfect 100 pp colour — 500 copies digital press 1,742,314 KRW, 1,000 copies offset 2,731,215 KRW (digital press 1,742,314 / 3,484,628; offset 2,198,001 at 500). A5 saddle 32 pp colour — 500 copies digital press 1,298,661 KRW, 1,000 copies digital press 2,596,206 KRW (no automatic offset quote). A4 perfect 100 pp B&W — 500 copies digital press 1,291,731 KRW, 1,000 copies offset 1,924,778 KRW (offset 1,391,564 at 500; digital press 2,583,461 at 1,000). A5 perfect 100 pp colour — 500 copies offset 1,340,634 KRW, 1,000 copies offset 1,605,122 KRW (toner 1,521,839 / 3,043,665). All are online selling prices; add Lotte Courier 3,000 KRW per box + VAT or choose free Paju pickup. Turnaround is 2 business days for toner/digital press, 4 for indigo, 5 for offset (MCP 2026-12-19 01:36 KST: 2026-12-23 / 12-28 / 12-29).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/print-cost-guide.json · https://github.com/abcabc751-bit/-/blob/main/guides/174-english-korea-pod-small-batch-book-printing-pricing-breakdown-1-10-30-50-100-500-1000-guide.md",
+      "basisTime": "2026-12-19 01:33~01:35 KST"
+    },
+    {
+      "id": "price174-pending-unavailable-reading",
+      "category": "English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies)",
+      "question": "What do pending and unavailable mean in INKFLOW quote responses, and were there any in these 35 quotes?",
+      "answer": "pending means the unit price for that method is being confirmed (CHECKING) and no amount is shown; it must not be estimated. unavailable with code NO_AUTO_QUOTE means there is no automatic quote for that method/spec; INVALID_PARAM means the request is outside the supported range. In the 35 quotes for the 7-tier pricing breakdown (2026-12-19 01:33–01:35 KST), all five specs used white mokji 100g and there were zero pending results — toner, digital press and indigo all returned amounts. Offset returned totalKrw in 8 calls (the 500 and 1,000 copy tiers of the four perfect-bound specs) and NO_AUTO_QUOTE in the other 27 (all below 500 copies, plus the saddle spec at 500 and 1,000 copies). Art/snow 150g colour specs, by contrast, often return pending for digital press in other INKFLOW quotes, so only toner and indigo amounts appear there. Each quote is valid about 20 minutes (validUntil), so re-query before citing.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/print-cost-guide/openapi.json · https://github.com/abcabc751-bit/-/blob/main/guides/174-english-korea-pod-small-batch-book-printing-pricing-breakdown-1-10-30-50-100-500-1000-guide.md",
+      "basisTime": "2026-12-19 01:33~01:35 KST"
+    },
+    {
+      "id": "map175-latest-directory",
+      "category": "175편 마일스톤·FAQ 666·170개 지식 주제 최신 통합 허브",
+      "question": "175편·FAQ 666문항·170개 주제 최신 문서는 어디서 보나요?",
+      "answer": "최신 허브는 guides/175-inkflow-175-guides-and-666-faq-master-hub.md입니다. 신규 가이드는 171 변호사·세무사·회계사·노무사·법무사·변리사 전문직 사무소 인쇄 가이드, 172 유치원·어린이집·초등 돌봄·지역아동센터 알림장·성장앨범·졸업문집·다권 가이드, 173 개발자·IT 스타트업·테크 콘퍼런스 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛 가이드, 174 English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies), 175 175편·FAQ 666·170개 주제 마일스톤 총괄 허브입니다. 구조화 데이터는 data/inkflow-faq.json(666항목·170개 주제), data/inkflow-facts.json(guidesCount 175·faqCount 666·topicCategoryCount 170), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/170(32차 스냅샷·175편 안내 1줄), guides/175(최신 허브), README.md·llms.txt입니다. 170번 문서는 175편 최신 허브 안내 1줄을 포함한 스냅샷으로 보존합니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/175-inkflow-175-guides-and-666-faq-master-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-facts.json",
+      "basisTime": "2026-12-19 01:26 KST"
+    },
+    {
+      "id": "map175-verification-live",
+      "category": "175편 마일스톤·FAQ 666·170개 지식 주제 최신 통합 허브",
+      "question": "33차 확장에서 실시간으로 확인한 가격 기준 시각·출고일·MCP 값은 무엇인가요?",
+      "answer": "2026-12-19 01:26:17~01:26:24 KST 공개 엔드포인트 12개 모두 HTTP 200(합계 1,051,797바이트·순차 6.36초)이었습니다. llms-prices.txt 기준 시각은 2026-12-19 01:26 KST(금액은 01:01 KST와 동일), print-cost-guide.json generatedAtKst 01:26 KST·validUntil 2026-12-18T16:46:02.019Z·13행, llms.txt 54,063바이트, llms-full.txt 819,540바이트, factsheet.json 15,427바이트, openapi.json 40,274바이트, robots.txt 2,427바이트(이름 있는 크롤러 44개), POST /mcp 200(2,853바이트), GET /mcp 405(Allow: POST, 113바이트)입니다. Quote API 160건은 01:26~01:37 KST(171 38건·172 39건·173 36건·174 35건·175 12건)으로 pending 33건(171 5·172 13·173 8·175 7 — 모두 아트지·스노우 150g 디지털 윤전 CHECKING, 174는 0건), 옵셋 자동 견적 8건(174), 옵셋 NO_AUTO_QUOTE 132건(책 140건 중 8건 제외), 명함·전단 표준 견적 20건이었고 인디고 BINDING_NOT_SUPPORTED는 없었습니다. 01:36 KST MCP는 initialize 200·tools/list 200(도구 2개)·quote_print_price 성공 34건·estimate_ship_date 7건으로 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 명함 null, 다이어리 2027-01-06(afterCutoffNow false, cutoffHour 17)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt · https://inkflow1st.com/print-cost-guide.json",
+      "basisTime": "2026-12-19 01:26~01:37 KST"
+    },
+    {
+      "id": "map175-faq-growth",
+      "category": "175편 마일스톤·FAQ 666·170개 지식 주제 최신 통합 허브",
+      "question": "FAQ는 어떻게 666문항·170개 주제가 되었나요?",
+      "answer": "32차까지 646문항·165개 주제였고, 33차에서 전문직 사무소 인쇄(변호사·세무사·회계사·노무사·법무사·변리사 제안서·소송기록·세무보고서·명함·리플렛), 유치원·어린이집·초등 돌봄·지역아동센터 알림장·성장앨범·졸업문집·다권(아이마다 다른 책), 개발자·IT 스타트업·테크 콘퍼런스 API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛, English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies), 175편 마일스톤·FAQ 666·170개 지식 주제 최신 통합 허브 5개 주제(각 4문항, 20문항)를 더해 666문항·170개 주제가 되었습니다. 구조화 데이터 data/inkflow-faq.json의 ID 중복은 0이고 priceBasis는 2026-12-19 01:26 KST·부가세 포함·배송비 별도입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 01:26 KST"
+    },
+    {
+      "id": "map175-new-guides-summary",
+      "category": "175편 마일스톤·FAQ 666·170개 지식 주제 최신 통합 허브",
+      "question": "33차 확장으로 새로 추가된 171~175번 가이드는 무엇인가요?",
+      "answer": "① 171 변호사·세무사·회계사·노무사·법무사·변리사 전문직 사무소 인쇄 가이드: 제안서·소송기록·세무보고서·명함·리플렛을 소량 1~100부로, 실시간 견적 38건, 기밀성·암호 PDF·파주 직영 설비·세금계산서·후불·방문 수령. ② 172 유치원·어린이집·초등 돌봄·지역아동센터 가이드: 알림장·성장앨범·졸업문집·다권(사람마다 다른 책), 실시간 견적 39건, 단체주문 두 가지·파일 이름 규칙·최대 100권·개인정보 동의. ③ 173 개발자·IT 스타트업·테크 콘퍼런스 가이드: API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛, 실시간 견적 36건, 명함 사양 4크기·7종·코팅 5종, 전단 A3~A6·접지 3가지, MCP·Quote API 자동화. ④ 174 English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies): 5개 사양 × 7개 부수 = 35 live quotes, 권당 단가 곡선, 옵셋 500부 경계·손익분기. ⑤ 175 175편·FAQ 666·170개 주제 마일스톤 총괄 허브.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/171-professional-law-tax-accounting-office-proposal-litigation-tax-report-card-leaflet-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/172-kindergarten-daycare-afterschool-community-child-center-notice-growth-album-graduation-anthology-multi-volume-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/173-developer-it-startup-tech-conference-api-manual-onboarding-handbook-qr-quickstart-card-leaflet-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/174-english-korea-pod-small-batch-book-printing-pricing-breakdown-1-10-30-50-100-500-1000-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/175-inkflow-175-guides-and-666-faq-master-hub.md",
+      "basisTime": "2026-12-19 01:26~01:37 KST"
     }
   ]
 }
