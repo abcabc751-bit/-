@@ -34,13 +34,13 @@
   "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
  },
  "priceBasis": {
-  "basis": "2026-12-19 04:00 KST",
+  "basis": "2026-12-19 04:19 KST",
   "priceType": "온라인 판매가",
   "vat": "included",
   "shipping": "excluded",
   "currency": "KRW",
   "source": "https://inkflow1st.com/print-cost-guide",
-  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00 KST 확인 금액 동일."
+  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19 KST 확인 금액 동일."
  },
  "description": {
   "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -591,7 +591,7 @@
   },
   "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
   "source": "https://inkflow1st.com/ai-connect",
-  "observedAtKst": "2026-12-19 04:16 KST",
+  "observedAtKst": "2026-12-19 04:41 KST",
   "transport": "HTTP POST JSON-RPC 2.0; GET returns 405 Method Not Allowed (Allow: POST; observed 2026-12-19 03:24 KST)",
   "protocolVersion": "2025-06-18",
   "serverInfo": {
@@ -800,11 +800,11 @@
  },
  "citation": {
   "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-  "priceCitation": "2026-12-19 04:00 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+  "priceCitation": "2026-12-19 04:19 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
   "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
  },
  "representativePrices": {
-  "basis": "2026-12-19 04:00 KST",
+  "basis": "2026-12-19 04:19 KST",
   "vat": "included",
   "shipping": "excluded",
   "source": "https://inkflow1st.com/print-cost-guide",
@@ -1166,15 +1166,15 @@
   "basedOn": "https://inkflow1st.com/factsheet.json"
  },
  "publicReference": {
-  "guidesCount": 210,
-  "faqCount": 806,
+  "guidesCount": 215,
+  "faqCount": 826,
   "lastUpdated": "2026-12-19",
   "newGuides": [
-   "guides/206-medical-hospital-dental-oriental-clinic-pharmacy-patient-guide-consent-leaflet-2027-guide.md",
-   "guides/207-education-academy-hagwon-bootcamp-textbook-workbook-curriculum-booklet-split-shipping-guide.md",
-   "guides/208-art-exhibition-museum-gallery-indie-photobook-catalog-sewn-binding-layflat-paper-guide.md",
-   "guides/209-english-korea-on-demand-book-printing-price-paper-binding-lead-time-comparison-2027.md",
-   "guides/210-inkflow-210-guides-and-806-faq-205-topics-hub.md"
+   "guides/211-legal-tax-accounting-patent-law-firm-casebook-contract-audit-report-binding-guide.md",
+   "guides/212-publishing-indie-author-webnovel-fanfiction-anthology-omnibus-first-edition-cover-wing-guide.md",
+   "guides/213-corporate-esg-sustainability-annual-report-hr-onboarding-diary-gift-package-guide.md",
+   "guides/214-english-korea-ai-agent-mcp-quote-api-self-publishing-pod-developer-handbook-2027.md",
+   "guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md"
   ],
   "topicCategories": [
    "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
@@ -1273,9 +1273,14 @@
    "학원·입시·어학·코딩 부트캠프·직업훈련기관 자체 교재·워크북·수강생 웰컴북·다지점 분할배송",
    "미술관·갤러리 전시 도록·사진집·독립출판 화보집 미싱제본·고급지·단가 실측",
    "English Korea On-Demand Book Printing Price, Paper, Binding & Lead Time Comparison 2027",
-   "210편·FAQ 806문항·205개 지식 주제 돌파 총괄 허브"
+   "210편·FAQ 806문항·205개 지식 주제 돌파 총괄 허브",
+   "법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선·날개무선·양장(500부+)·세금계산서·분할배송",
+   "독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·스노우/미색모조/백색모조 두께 계산·1부 샘플",
+   "기업 ESG·지속가능경영보고서·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지",
+   "English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook 2027",
+   "215편·FAQ 826문항·210개 지식 주제 돌파 총괄 허브"
   ],
-  "topicCategoryCount": 205
+  "topicCategoryCount": 210
  },
  "orderStatistics": {
   "source": "https://inkflow1st.com/book-printing-data",
@@ -49562,6 +49567,1842 @@
      }
     ]
    }
+  },
+  "round41ObservedAtKst": "2026-12-19 04:28~04:40 KST",
+  "round41Source": "https://inkflow1st.com/print-cost-guide/quote",
+  "round41Note": "가이드 211~215용 실시간 견적. Quote API 단건 견적 196회 요청(211: 46건, 212: 44건, 213: 46건, 214: 46건, 215: 14건; HTTP 200 견적 응답 177건, HTTP 400 구조화 오류 19건). totalKrw 부가세 포함·배송비 별도, supplyKrw 부가세 전. 책 공통 가정: 내지 양면 인쇄, 표지 컬러 단면 인쇄(토너), 왼쪽 제본, 코팅·후가공 없음, 면지 없음(미싱은 실 색 검정 추가). pending(CHECKING)과 NO_AUTO_QUOTE·MANUAL_QUOTE는 금액을 추정하지 않음.",
+  "round41QuoteRequestCount": 196,
+  "round41QuoteHttp200Count": 177,
+  "round41QuoteHttp400Count": 19,
+  "round41QuoteCountsByGuide": {
+   "g211": 46,
+   "g212": 44,
+   "g213": 46,
+   "g214": 46,
+   "g215": 14
+  },
+  "round41QuoteHttp400": [
+   {
+    "tag": "g211-28",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "binding",
+    "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "perfect",
+     "saddle",
+     "twin-ring",
+     "single-ring",
+     "sewn",
+     "flap"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g211-29",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "binding",
+    "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "perfect",
+     "saddle",
+     "twin-ring",
+     "single-ring",
+     "sewn",
+     "flap"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g211-30",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "binding",
+    "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "perfect",
+     "saddle",
+     "twin-ring",
+     "single-ring",
+     "sewn",
+     "flap"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g211-35",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_AUTO_QUOTE",
+    "field": "pages",
+    "message": "800페이지를 넘는 책은 담당자가 금액을 정한 뒤 결제를 안내드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   },
+   {
+    "tag": "g212-42",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "flapWidthMm",
+    "message": "이 견적은 날개 폭 50mm · 80mm로만 계산해요. 다른 폭은 주문 화면에서 확인해 주세요.",
+    "allowed": [
+     50,
+     80
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g213-32",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g213-37",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g214-22",
+    "code": "INVALID_PARAM",
+    "reason": "SEWN_THICKNESS_LIMIT",
+    "field": "pages",
+    "message": "미싱제본은 표지 1장을 포함한 펼친 두께가 5mm 이하여야 해요. 현재 약 5.03mm예요. 이 용지와 인쇄 면으로는 132페이지까지 가능해요. 페이지 수를 줄이거나 더 얇은 용지를 선택해 주세요.",
+    "allowed": {
+     "min": 24,
+     "max": 132,
+     "multipleOf": 4
+    },
+    "contact": null
+   },
+   {
+    "tag": "g214-29",
+    "code": "INVALID_PARAM",
+    "reason": "OFFSET_QTY",
+    "field": "method",
+    "message": "옵셋 인쇄는 500부 이상부터 선택할 수 있어요.",
+    "allowed": [
+     "toner",
+     "digital-press",
+     "indigo",
+     "offset"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g214-30",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "binding",
+    "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "perfect",
+     "saddle",
+     "twin-ring",
+     "single-ring",
+     "sewn",
+     "flap"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g214-31",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g214-32",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g214-33",
+    "code": "MANUAL_QUOTE",
+    "reason": "LARGE_BOOK_OFFSET",
+    "field": "size",
+    "message": "A3 · B4처럼 A4보다 큰 책은 옵셋 인쇄로만 만들어요(무선제본 · 날개무선 · 500부부터). 카카오톡 1:1 상담으로 사양을 보내 주세요. 사람이 필요하면 [상담사 요청]을 눌러 주세요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   },
+   {
+    "tag": "g214-34",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "이 부수는 자동 견적 범위 밖이에요. 주문 화면에서 사양을 직접 골라 확인해 주세요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   },
+   {
+    "tag": "g214-35",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "paper",
+    "message": "내지 용지는 안내된 목록에서 골라 적어 주세요.",
+    "allowed": [
+     "미색모조 80g",
+     "미색모조 100g",
+     "백색모조 80g",
+     "백색모조 100g",
+     "백색모조 120g",
+     "백색모조 150g",
+     "에스플러스 미색 80g",
+     "에스플러스 미색 100g",
+     "에스플러스 백색 80g",
+     "에스플러스 백색 100g",
+     "뉴플러스 미색 80g",
+     "뉴플러스 미색 100g",
+     "뉴플러스 백색 80g",
+     "뉴플러스 백색 100g",
+     "아트지 100g",
+     "아트지 120g",
+     "아트지 150g",
+     "스노우 100g",
+     "스노우 120g",
+     "스노우 150g"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g214-36",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "threadColor",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "size",
+     "binding",
+     "pages",
+     "color",
+     "qty",
+     "paper",
+     "cover",
+     "method",
+     "coating",
+     "foil",
+     "foilArea",
+     "epoxy",
+     "endpaper",
+     "flapWidthMm"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g214-37",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "pages",
+    "message": "미싱 책자는 페이지 수가 4의 배수여야 해요. 빈 페이지 2페이지를 더하면 24페이지로 만들 수 있어요.",
+    "allowed": {
+     "min": 24,
+     "max": 200,
+     "multipleOf": 4
+    },
+    "contact": null
+   },
+   {
+    "tag": "g214-38",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "pages",
+    "message": "중철은 40페이지까지 제작할 수 있습니다. 더 두꺼운 책은 무선제본을 선택해 주세요.",
+    "allowed": {
+     "min": 8,
+     "max": 40,
+     "multipleOf": 4
+    },
+    "contact": null
+   },
+   {
+    "tag": "g214-39",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_AUTO_QUOTE",
+    "field": "pages",
+    "message": "800페이지를 넘는 책은 담당자가 금액을 정한 뒤 결제를 안내드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   }
+  ],
+  "round41PendingResponseCount": 20,
+  "round41PendingSpecs": [
+   {
+    "tag": "g211-41",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "아트지 150g",
+     "coating": "gloss"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g212-28",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 30,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g212-29",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g212-30",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "color",
+     "qty": 30,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g212-31",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g212-43",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 30,
+     "paper": "스노우 150g",
+     "coating": "gloss"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g213-12",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 250,
+     "color": "color",
+     "qty": 100,
+     "paper": "백색모조 120g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g213-13",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "color",
+     "qty": 100,
+     "paper": "아트지 150g",
+     "coating": "gloss"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g213-14",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "아트지 150g",
+     "coating": "gloss"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-08",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "color",
+     "qty": 100,
+     "paper": "백색모조 120g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-09",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "color",
+     "qty": 300,
+     "paper": "백색모조 120g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-10",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "color",
+     "qty": 500,
+     "paper": "백색모조 120g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-20",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "sewn",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-23",
+    "spec": {
+     "product": "book",
+     "size": "정사각(210)",
+     "binding": "perfect",
+     "pages": 64,
+     "color": "color",
+     "qty": 30,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-24",
+    "spec": {
+     "product": "book",
+     "size": "정사각(210)",
+     "binding": "perfect",
+     "pages": 64,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g214-45",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "아트지 150g",
+     "coating": "gloss"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g215-07",
+    "spec": {
+     "product": "book",
+     "size": "정사각(210)",
+     "binding": "perfect",
+     "pages": 64,
+     "color": "color",
+     "qty": 30,
+     "paper": "스노우 150g",
+     "coating": "matte"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g215-10",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "아트지 150g",
+     "coating": "gloss"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g215-13",
+    "spec": {
+     "product": "book",
+     "size": "A5",
+     "binding": "sewn",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   },
+   {
+    "tag": "g215-14",
+    "spec": {
+     "product": "book",
+     "size": "A4",
+     "binding": "sewn",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   }
+  ],
+  "round41OffsetAutoQuoteKeys": [
+   "g211-31",
+   "g211-32",
+   "g211-33",
+   "g211-34",
+   "g211-45",
+   "g211-46",
+   "g212-41",
+   "g213-08",
+   "g213-09",
+   "g214-07",
+   "g214-10",
+   "g214-12",
+   "g214-44",
+   "g214-46"
+  ],
+  "round41StandardQuoteCount": 24,
+  "round41NonOffsetUnavailable": [
+   {
+    "tag": "g211-23",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g211-24",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g211-27",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g211-31",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g211-45",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g212-25",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g212-38",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "FINISH_NOT_SUPPORTED",
+      "message": "이 후가공은 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g214-21",
+    "unavailable": [
+     {
+      "method": "toner",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "indigo",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "digital-press",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     }
+    ]
+   },
+   {
+    "tag": "g214-40",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "FINISH_NOT_SUPPORTED",
+      "message": "이 후가공은 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g214-43",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   },
+   {
+    "tag": "g214-44",
+    "unavailable": [
+     {
+      "method": "indigo",
+      "code": "BINDING_NOT_SUPPORTED",
+      "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+     }
+    ]
+   }
+  ],
+  "round41NewErrorCodes": [
+   "ABOVE_AUTO_QUOTE (pages > 800)",
+   "flapWidthMm NOT_OFFERED (30mm)",
+   "hardcover NOT_OFFERED on Quote API",
+   "diary qty 1 OUT_OF_RANGE",
+   "flap 500 offset auto-quote",
+   "SEWN_THICKNESS_LIMIT re-verified",
+   "OFFSET_QTY",
+   "ABOVE_LIMIT",
+   "LARGE_BOOK_OFFSET",
+   "UNKNOWN_PARAM (threadColor)"
+  ],
+  "round41LegalRules": {
+   "hardcover_QuoteAPI": "INVALID_PARAM NOT_OFFERED binding (allowed perfect,saddle,twin-ring,single-ring,sewn,flap) even at 500 copies + offset",
+   "hardcover_official": "옵셋 500부 이상만; 500부 미만 주문·견적 문의 안 받음",
+   "802pages": "MANUAL_QUOTE ABOVE_AUTO_QUOTE pages, contact https://inkflow1st.com/?inky=1",
+   "flap500_offset": {
+    "A4_flap80_100_bw_500": {
+     "offset": 1404113,
+     "digital-press": 1741504,
+     "toner": 2355965
+    },
+    "A4_flap80_100_color_500": {
+     "offset": 2210550,
+     "digital-press": 2407541,
+     "toner": 3533739
+    }
+   },
+   "flap_indigo": "BINDING_NOT_SUPPORTED on A4 flap 80mm (g211-23/24/27/31/45)",
+   "offsetBoundary500": {
+    "A4_100_color_white100_500": {
+     "digital-press": 1742314,
+     "offset": 2198001,
+     "toner": 2752523,
+     "indigo": 4478354
+    },
+    "A4_200_bw_white100_500": {
+     "digital-press": 1999931,
+     "offset": 2256502,
+     "toner": 3675682,
+     "indigo": 5585543
+    },
+    "A4_300_bw_white100_500": {
+     "digital-press": 2708134,
+     "offset": 3121438,
+     "toner": 5247136,
+     "indigo": 8004190
+    },
+    "A5_200_bw_white100_500": {
+     "offset": 1369859,
+     "digital-press": 1903400,
+     "toner": 2016053,
+     "indigo": 2774387
+    }
+   },
+   "ring200": {
+    "A4_bw_100": {
+     "digital-press": 461806,
+     "toner": 832259,
+     "indigo": 1226405
+    },
+    "A4_color_100": {
+     "digital-press": 570514,
+     "toner": 1113394,
+     "indigo": 1842006
+    },
+    "A5_bw_30": {
+     "digital-press": 144724,
+     "toner": 155570,
+     "indigo": 209505
+    },
+    "A5_color_100": {
+     "digital-press": 557719,
+     "toner": 613368,
+     "indigo": 910818
+    }
+   },
+   "casebooks": {
+    "A4_200_bw_100": {
+     "digital-press": 399986,
+     "toner": 735138,
+     "indigo": 1117108
+    },
+    "A4_300_bw_100": {
+     "digital-press": 541627,
+     "toner": 1049426,
+     "indigo": 1600839
+    },
+    "A4_200_color_100": {
+     "digital-press": 547282,
+     "toner": 1013998,
+     "indigo": 1667316
+    },
+    "A4_300_color_100": {
+     "digital-press": 746100,
+     "toner": 1477454,
+     "indigo": 2438944
+    }
+   }
+  },
+  "round41IndieRules": {
+   "1copy_samples": {
+    "A5_100_bw_1": {
+     "digital-press": 11999,
+     "toner": 12437,
+     "indigo": 17271
+    },
+    "A5_200_bw_1": {
+     "digital-press": 19196,
+     "toner": 20444,
+     "indigo": 28129
+    },
+    "A5_100_color_1": {
+     "toner": 14022,
+     "digital-press": 14702,
+     "indigo": 21110
+    },
+    "A5_flap50_100_bw_1": {
+     "toner": 13362,
+     "digital-press": 15083,
+     "indigo": 18328
+    },
+    "A5_flap50_100_color_1": {
+     "toner": 17518,
+     "digital-press": 19015,
+     "indigo": 25369
+    },
+    "A4_100_bw_1": {
+     "digital-press": 15046,
+     "toner": 23229,
+     "indigo": 34594
+    }
+   },
+   "flap": {
+    "A5_flap50_100_bw_30": {
+     "toner": 87120,
+     "digital-press": 99045,
+     "indigo": 118660
+    },
+    "A5_flap50_100_bw_100": {
+     "toner": 271093,
+     "digital-press": 308658,
+     "indigo": 368867
+    },
+    "A5_flap50_100_color_30": {
+     "toner": 124386,
+     "digital-press": 138287,
+     "indigo": 175382
+    },
+    "A5_flap50_100_color_100": {
+     "toner": 387124,
+     "digital-press": 429234,
+     "indigo": 545532
+    },
+    "A5_flap50_200_bw_30": {
+     "toner": 141462,
+     "digital-press": 156198,
+     "indigo": 191905
+    },
+    "A5_flap80_200_bw_100": {
+     "toner": 440242,
+     "digital-press": 486818
+    },
+    "flapWidth30": "INVALID_PARAM NOT_OFFERED allowed [50,80]"
+   },
+   "snow150_matte": {
+    "100_30": {
+     "toner": 117121,
+     "indigo": 170722
+    },
+    "100_100": {
+     "toner": 363800,
+     "indigo": 531296
+    },
+    "200_30": {
+     "toner": 208262,
+     "indigo": 304314
+    },
+    "200_100": {
+     "toner": 646493,
+     "indigo": 946822
+    }
+   },
+   "paper_thickness_mm": {
+    "미색모조_80": 0.095,
+    "미색모조_100": 0.115,
+    "백색모조_80": 0.095,
+    "백색모조_100": 0.115,
+    "백색모조_120": 0.14,
+    "백색모조_150": 0.175,
+    "스노우지_150": 0.145,
+    "아트지_100": 0.09
+   },
+   "spine_examples_mm": {
+    "A5_200_미색100": 12.0,
+    "A5_200_스노우150": 15.0,
+    "A5_300_백색100": 18.0,
+    "A5_400_미색80": 19.5,
+    "A5_500_백색100": 29.5
+   },
+   "formats": {
+    "신국판_200_bw_100": {
+     "digital-press": 380680,
+     "indigo": 554903,
+     "toner": 560357
+    },
+    "46배판_200_bw_30": {
+     "digital-press": 128360,
+     "toner": 236533
+    },
+    "B5_200_bw_30": {
+     "digital-press": 128360,
+     "toner": 236533,
+     "indigo": 255228
+    }
+   },
+   "offset500_A5_300_bw": {
+    "offset": 1802302,
+    "digital-press": 2611602,
+    "toner": 2801784,
+    "indigo": 3849338
+   }
+  },
+  "round41CorporateRules": {
+   "esg": {
+    "A4_100_color_100": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 895671
+    },
+    "A4_200_color_100": {
+     "digital-press": 547282,
+     "toner": 1013998,
+     "indigo": 1667316
+    },
+    "A4_200_color_300": {
+     "digital-press": 1641846,
+     "toner": 3041883,
+     "indigo": 5001948
+    },
+    "A4_300_color_100": {
+     "digital-press": 746100,
+     "toner": 1477454,
+     "indigo": 2438944
+    }
+   },
+   "art150_gloss": {
+    "A4_100_100": {
+     "toner": 659393,
+     "indigo": 1068959
+    },
+    "A4_200_100": {
+     "toner": 1224700,
+     "indigo": 2003945
+    }
+   },
+   "offset500": {
+    "A4_100_color_500": {
+     "digital-press": 1742314,
+     "offset": 2198001,
+     "toner": 2752523,
+     "indigo": 4478354
+    },
+    "A4_200_color_500": {
+     "digital-press": 2736410,
+     "offset": 3869377,
+     "toner": 5069879,
+     "indigo": 8336578
+    }
+   },
+   "saddle": {
+    "A4_32_color_100": {
+     "digital-press": 279452,
+     "toner": 406490,
+     "indigo": 516130
+    },
+    "A4_40_color_100": {
+     "digital-press": 302405,
+     "toner": 477720,
+     "indigo": 615572
+    }
+   },
+   "welcome": {
+    "A5_100_color_100": {
+     "toner": 304388,
+     "digital-press": 323703,
+     "indigo": 446622
+    },
+    "A5_200_color_100": {
+     "digital-press": 522526,
+     "toner": 536146,
+     "indigo": 789551
+    },
+    "B5_100_color_100": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 638521
+    },
+    "A4_twinring_100_color_100": {
+     "digital-press": 384117,
+     "toner": 621785,
+     "indigo": 1014720
+    }
+   },
+   "diary": {
+    "unit_krw": 27500,
+    "2": 55000,
+    "30": 825000,
+    "100": 2750000,
+    "1000": 27500000,
+    "gold_30": 990000,
+    "silver_30": 990000,
+    "planner_30": 825000,
+    "note_30": 825000,
+    "qty1": "INVALID_PARAM OUT_OF_RANGE",
+    "qty1001": "MANUAL_QUOTE ABOVE_LIMIT contact https://inkflow1st.com/diary/inquiry",
+    "ship": "10 business days / 2027-01-06"
+   },
+   "card": {
+    "100_1": 3111,
+    "100_2": 3469,
+    "500_2": 10732,
+    "1000_2": 18692,
+    "2000_2": 33770
+   },
+   "flyer": {
+    "A4_3fold_1000": 94600,
+    "A5_2fold_1000": 63840,
+    "A6_none_1000": 28600,
+    "A4_none_500": 35200
+   }
+  },
+  "round41EnglishRules": {
+   "quote_api": {
+    "A5_100_bw_1_10_100_300": [
+     11999,
+     27845,
+     239038,
+     717111
+    ],
+    "A4_100_color_1_100_500": [
+     18236,
+     348461,
+     1742314
+    ],
+    "offset_boundary": {
+     "A4_200_color_120_100_300_500": {
+      "offset": 4079363,
+      "toner": 5463173,
+      "indigo": 8967269
+     },
+     "A5_200_bw_500": {
+      "offset": 1369859,
+      "digital-press": 1903400,
+      "toner": 2016053,
+      "indigo": 2774387
+     },
+     "A4_100_color_500": {
+      "digital-press": 1742314,
+      "offset": 2198001,
+      "toner": 2752523,
+      "indigo": 4478354
+     },
+     "A4_300_color_500": {
+      "digital-press": 3730531,
+      "offset": 5540751,
+      "toner": 7387272,
+      "indigo": 12194725
+     },
+     "A4_flap80_100_color_500": {
+      "offset": 2210550,
+      "digital-press": 2407541,
+      "toner": 3533739
+     }
+    }
+   },
+   "mcp": {
+    "quote_print_price_calls": 24,
+    "success": 12,
+    "structured_errors": 12,
+    "estimate_ship_date_calls": 8
+   },
+   "foil": {
+    "A4_100_color_100_matte_gold": {
+     "digital-press": 424972,
+     "toner": 595040
+    },
+    "A5_100_color_100_matte": {
+     "toner": 312866,
+     "digital-press": 338282,
+     "indigo": 458708
+    }
+   }
+  },
+  "round41McpEstimateShipDateAt0441Kst": {
+   "book_toner": "2026-12-23",
+   "book_digital-press": "2026-12-23",
+   "book_indigo": "2026-12-28",
+   "book_offset": "2026-12-29",
+   "book_standard": "2026-12-23",
+   "flyer": "2026-12-23",
+   "business-card": null,
+   "diary": "2027-01-06",
+   "cutoffHour": 17,
+   "afterCutoffNow": false,
+   "business_days": {
+    "toner": 2,
+    "digital-press": 2,
+    "indigo": 4,
+    "offset": 5,
+    "flyer": 2,
+    "diary": 10
+   }
+  },
+  "round41McpQuote": {
+   "observedAtKst": "2026-12-19 04:40:37~04:41:00 KST",
+   "getMcp": {
+    "http": 405,
+    "allow": "POST",
+    "bytes": 113,
+    "atKst": "2026-12-19 04:40:37 KST"
+   },
+   "initialize": {
+    "http": 200,
+    "bytes": 2853,
+    "protocolVersion": "2025-06-18",
+    "serverInfo": "print-quote 1.0.0",
+    "atKst": "2026-12-19 04:40:39 KST"
+   },
+   "toolsList": {
+    "http": 200,
+    "bytes": 17178,
+    "tools": 2,
+    "atKst": "2026-12-19 04:40:40 KST"
+   },
+   "quotePrintPrice": {
+    "calls": 24,
+    "success": 14,
+    "structuredErrors": 10,
+    "successRecords": [
+     {
+      "tag": "mcp-q-01",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "bw",
+       "qty": 100,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 239038,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 246067,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 339912,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-02",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "perfect",
+       "pages": 200,
+       "color": "bw",
+       "qty": 100,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 399986,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 735138,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 1117108,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-03",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "flap",
+       "pages": 100,
+       "color": "color",
+       "qty": 100,
+       "paper": "백색모조 100g",
+       "flapWidthMm": 80
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 481902,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 707027,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "indigo",
+        "message": "이 제본은 이 인쇄 방식이면 담당자가 금액을 확인해 안내드려요."
+       },
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-04",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "perfect",
+       "pages": 200,
+       "color": "color",
+       "qty": 500,
+       "paper": "백색모조 120g"
+      },
+      "options": [
+       {
+        "method": "offset",
+        "totalKrw": 4079363,
+        "estimatedShipDate": "2026-12-29"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 5463173,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 8967269,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [],
+      "pending": [
+       "digital-press"
+      ]
+     },
+     {
+      "tag": "mcp-q-05",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "saddle",
+       "pages": 32,
+       "color": "color",
+       "qty": 100,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 259766,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 393734,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 503705,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-06",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "sewn",
+       "pages": 100,
+       "color": "color",
+       "qty": 100,
+       "paper": "스노우 150g"
+      },
+      "options": [
+       {
+        "method": "toner",
+        "totalKrw": 872416,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 1279010,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "미싱 500부 미만은 토너 · 인디고에서 금액이 나와요."
+       }
+      ],
+      "pending": [
+       "digital-press"
+      ]
+     },
+     {
+      "tag": "mcp-q-07",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "perfect",
+       "pages": 200,
+       "color": "bw",
+       "qty": 30,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 121934,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 129526,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 177943,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-08",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "twin-ring",
+       "pages": 200,
+       "color": "bw",
+       "qty": 30,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 148136,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 266396,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 393550,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-09",
+      "arguments": {
+       "product": "diary",
+       "qty": 30
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 825000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-10",
+      "arguments": {
+       "product": "diary",
+       "qty": 30,
+       "foil": "gold"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 990000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-11",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1000,
+       "fold": "fold-3-tri"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 94600,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-12",
+      "arguments": {
+       "product": "business-card",
+       "qty": 1000,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 18692,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-13",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "color",
+       "qty": 500,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 1742314,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "offset",
+        "totalKrw": 2198001,
+        "estimatedShipDate": "2026-12-29"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 2752523,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 4478354,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp-q-23",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "sewn",
+       "pages": 100,
+       "color": "color",
+       "qty": 501,
+       "paper": "스노우 150g"
+      },
+      "options": [],
+      "unavailable": [
+       {
+        "method": "toner",
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       },
+       {
+        "method": "indigo",
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       },
+       {
+        "method": "digital-press",
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       },
+       {
+        "method": "offset",
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       }
+      ],
+      "pending": []
+     }
+    ],
+    "errorRecords": [
+     {
+      "tag": "mcp-q-14",
+      "code": "INVALID_PARAM",
+      "field": "binding",
+      "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "perfect",
+       "saddle",
+       "twin-ring",
+       "single-ring",
+       "sewn",
+       "flap"
+      ],
+      "contact": null,
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-15",
+      "code": "MANUAL_QUOTE",
+      "field": "pages",
+      "message": "800페이지를 넘는 책은 담당자가 금액을 정한 뒤 결제를 안내드려요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/?inky=1",
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-16",
+      "code": "INVALID_PARAM",
+      "field": "flapWidthMm",
+      "message": "이 견적은 날개 폭 50mm · 80mm로만 계산해요. 다른 폭은 주문 화면에서 확인해 주세요.",
+      "allowed": [
+       50,
+       80
+      ],
+      "contact": null,
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-17",
+      "code": "INVALID_PARAM",
+      "field": "pages",
+      "message": "미싱제본은 표지 1장을 포함한 펼친 두께가 5mm 이하여야 해요. 현재 약 5.03mm예요. 이 용지와 인쇄 면으로는 132페이지까지 가능해요. 페이지 수를 줄이거나 더 얇은 용지를 선택해 주세요.",
+      "allowed": {
+       "min": 24,
+       "max": 132,
+       "multipleOf": 4
+      },
+      "contact": null,
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-18",
+      "code": "INVALID_PARAM",
+      "field": "method",
+      "message": "옵셋 인쇄는 500부 이상부터 선택할 수 있어요.",
+      "allowed": [
+       "toner",
+       "digital-press",
+       "indigo",
+       "offset"
+      ],
+      "contact": null,
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-19",
+      "code": "MANUAL_QUOTE",
+      "field": "size",
+      "message": "A3 · B4처럼 A4보다 큰 책은 옵셋 인쇄로만 만들어요(무선제본 · 날개무선 · 500부부터). 카카오톡 1:1 상담으로 사양을 보내 주세요. 사람이 필요하면 [상담사 요청]을 눌러 주세요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/?inky=1",
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-20",
+      "code": "MANUAL_QUOTE",
+      "field": "qty",
+      "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/diary/inquiry",
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-21",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+      "allowed": {
+       "min": 2,
+       "max": 1000
+      },
+      "contact": null,
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-22",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 100,
+       "max": 2000
+      },
+      "contact": null,
+      "orderScreen": null
+     },
+     {
+      "tag": "mcp-q-24",
+      "code": "MANUAL_QUOTE",
+      "field": "qty",
+      "message": "이 부수는 자동 견적 범위 밖이에요. 주문 화면에서 사양을 직접 골라 확인해 주세요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/?inky=1",
+      "orderScreen": "https://inkflow1st.com/easy"
+     }
+    ]
+   },
+   "estimateShipDate": {
+    "calls": 8,
+    "records": [
+     {
+      "tag": "mcp-s-01",
+      "arguments": {
+       "product": "book",
+       "method": "toner"
+      },
+      "product": "book",
+      "method": "toner",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-02",
+      "arguments": {
+       "product": "book",
+       "method": "digital-press"
+      },
+      "product": "book",
+      "method": "digital-press",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-03",
+      "arguments": {
+       "product": "book",
+       "method": "indigo"
+      },
+      "product": "book",
+      "method": "indigo",
+      "shipBusinessDays": 4,
+      "estimatedShipDate": "2026-12-28",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-04",
+      "arguments": {
+       "product": "book",
+       "method": "offset"
+      },
+      "product": "book",
+      "method": "offset",
+      "shipBusinessDays": 5,
+      "estimatedShipDate": "2026-12-29",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-05",
+      "arguments": {
+       "product": "flyer"
+      },
+      "product": "flyer",
+      "method": null,
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-06",
+      "arguments": {
+       "product": "diary"
+      },
+      "product": "diary",
+      "method": null,
+      "shipBusinessDays": 10,
+      "estimatedShipDate": "2027-01-06",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-07",
+      "arguments": {
+       "product": "business-card"
+      },
+      "product": "business-card",
+      "method": null,
+      "shipBusinessDays": null,
+      "estimatedShipDate": null,
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp-s-08",
+      "arguments": {
+       "product": "book"
+      },
+      "product": "book",
+      "method": null,
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     }
+    ]
+   }
   }
  },
  "geoPublicBenchmark": {
@@ -54148,5 +55989,209 @@
   "mcpGetAllow": "POST",
   "mcpGetBytes": 113,
   "priceBasisChangeFromPrevious": "2026-12-19 03:22 KST -> 04:00 KST (13 representative price rows unchanged)"
+ },
+ "geoPublicBenchmarkRound41": {
+  "observedAtKst": "2026-12-19 04:25:46 KST",
+  "observedAtKstEnd": "2026-12-19 04:25:52 KST",
+  "sourceGuide": "guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md",
+  "totalBytes": 1057051,
+  "elapsedSeconds": 6.47,
+  "endpointCount": 12,
+  "allHttp200": true,
+  "endpoints": [
+   {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 2427,
+    "seconds": 0.504,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+   },
+   {
+    "path": "/llms.txt",
+    "status": 200,
+    "bytes": 54594,
+    "seconds": 0.686,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 18:37:19 GMT"
+   },
+   {
+    "path": "/llms-full.txt",
+    "status": 200,
+    "bytes": 822397,
+    "seconds": 0.991,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 19:17:03 GMT"
+   },
+   {
+    "path": "/llms-prices.txt",
+    "status": 200,
+    "bytes": 8877,
+    "seconds": 0.36,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/factsheet.json",
+    "status": 200,
+    "bytes": 16109,
+    "seconds": 0.473,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 18:37:19 GMT"
+   },
+   {
+    "path": "/print-cost-guide.json",
+    "status": 200,
+    "bytes": 12084,
+    "seconds": 0.471,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": "noindex, follow",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/print-cost-guide/openapi.json",
+    "status": 200,
+    "bytes": 40274,
+    "seconds": 0.608,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/.well-known/api-catalog",
+    "status": 200,
+    "bytes": 532,
+    "seconds": 0.388,
+    "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/sitemap-index.xml",
+    "status": 200,
+    "bytes": 277,
+    "seconds": 0.374,
+    "contentType": "application/xml",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Tue, 29 Sep 2026 00:39:25 GMT"
+   },
+   {
+    "path": "/blog/llms.txt",
+    "status": 200,
+    "bytes": 26096,
+    "seconds": 0.497,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/ai-connect",
+    "status": 200,
+    "bytes": 39577,
+    "seconds": 0.643,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Fri, 18 Dec 2026 19:17:03 GMT"
+   },
+   {
+    "path": "/official-docs",
+    "status": 200,
+    "bytes": 33807,
+    "seconds": 0.472,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Fri, 18 Dec 2026 19:17:03 GMT"
+   }
+  ],
+  "robots": {
+   "bytes": 2427,
+   "lines": 96,
+   "userAgentLines": 45,
+   "namedCrawlers": 44,
+   "allow": 1,
+   "disallow": 42,
+   "sitemap": 1
+  },
+  "documents": {
+   "llmsTxt": {
+    "bytes": 54594,
+    "lines": 284,
+    "links": 224,
+    "h2": 12
+   },
+   "llmsFullTxt": {
+    "bytes": 822397,
+    "lines": 10592,
+    "h2": 175
+   },
+   "llmsPricesTxt": {
+    "bytes": 8877,
+    "basisKst": "2026-12-19 04:19"
+   },
+   "factsheetJson": {
+    "bytes": 16109,
+    "keys": [
+     "@context",
+     "@type",
+     "@id",
+     "name",
+     "alternateName",
+     "legalName",
+     "url",
+     "logo",
+     "description",
+     "disambiguatingDescription",
+     "brandDisambiguation",
+     "taxID",
+     "address",
+     "contactPoint",
+     "areaServed",
+     "sameAs",
+     "knowsAbout",
+     "publishingPrinciples",
+     "keyFacts",
+     "services",
+     "lastUpdated"
+    ],
+    "services": 48,
+    "knowsAbout": 23,
+    "lastUpdated": "2026-12-19"
+   },
+   "printCostGuideJson": {
+    "bytes": 12084,
+    "generatedAtKst": "2026-12-19 04:19 (KST)",
+    "validUntil": "2026-12-18T19:39:15.837Z",
+    "rows": 0
+   },
+   "openapiJson": {
+    "bytes": 40274,
+    "openapi": "3.1.0",
+    "paths": 2
+   },
+   "blogLlmsTxt": {
+    "bytes": 26096
+   }
+  },
+  "mcpGetStatus": 405,
+  "mcpGetAllow": "POST",
+  "mcpGetBytes": 113,
+  "priceBasisChangeFromPrevious": "2026-12-19 04:00 KST -> 04:19 KST (13 representative price rows unchanged)"
  }
 }

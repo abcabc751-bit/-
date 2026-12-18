@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 04:00 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 04:19 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -6115,6 +6115,166 @@
       "answer": "40차 확장으로 가이드 210편(1~210번)·FAQ 806문항·205개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs)가 2026-12-19 04:03 KST 모두 HTTP 200이었고, /mcp(도구 2개, GET 405), Quote API(18개 파라미터)가 확인됐습니다. 최신 허브는 guides/210이며 guides/205에 210편 최신 허브 안내 1줄을 추가해 39차 스냅샷으로 보존했습니다.",
       "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/210-inkflow-210-guides-and-806-faq-205-topics-hub.md",
       "basisTime": "2026-12-19 04:03~04:16 KST"
+    },
+    {
+      "id": "legal211-casebook-prices",
+      "category": "법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선·날개무선·양장(500부+)·세금계산서·분할배송",
+      "question": "법무·세무·회계·특허법인 판례집·감사보고서를 A4·A5 30~300부로 만들면 얼마인가요?",
+      "answer": "2026-12-19 04:28~04:29 KST 실시간 견적(부가세 포함·배송비 별도): A4 무선 200쪽 흑백 백색모조 100g은 30부 128,360원·100부 399,986원, 300쪽은 30부 173,812원·100부 541,627원(전부 디지털 윤전 최저; 토너 236,533·735,138·337,657·1,049,426원). A4 300부는 100쪽 775,037원·200쪽 1,199,958원. A5 무선 300쪽 100부 522,315원·400쪽 100부 663,959원(디지털 윤전). 컬러 감사보고서 A4 무선 100쪽은 30부 112,208원·100부 348,461원, 150쪽 100부 447,872원, 200쪽 100부 547,282원, 300쪽 100부 746,100원(디지털 윤전)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/211-legal-tax-accounting-patent-law-firm-casebook-contract-audit-report-binding-guide.md",
+      "basisTime": "2026-12-19 04:28~04:29 KST"
+    },
+    {
+      "id": "legal211-appeal-hardcover",
+      "category": "법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선·날개무선·양장(500부+)·세금계산서·분할배송",
+      "question": "양장(하드커버) 판례집은 100부만 만들 수 있나요? 500부 옵셋과 800쪽 초과는?",
+      "answer": "양장(하드커버)은 옵셋 인쇄 500부 이상만 주문받고 500부 미만은 주문·견적 문의를 모두 받지 않습니다. 2026-12-19 04:29 KST Quote API에 binding=hardcover를 100부·500부·500부+method=offset 3건 모두 보내자 INVALID_PARAM·NOT_OFFERED(field binding, allowed perfect·saddle·twin-ring·single-ring·sewn·flap 6종)였습니다. 소량은 스노우 300g 표지 무선이나 날개무선(A4 100쪽 흑백 100부 348,599원)을 씁니다. 500부 옵셋은 A5 200쪽 흑백 500부 1,369,859원(디지털 윤전 1,903,400원보다 28.0% 낮음), A5 300쪽 흑백 500부 1,802,302원(31.0% 낮음), A4 날개무선 80mm 100쪽 흑백 500부 1,404,113원·컬러 500부 2,210,550원이지만 A4 무선 100쪽 컬러 500부는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 20.7% 낮습니다. 802쪽 흑백 10부는 MANUAL_QUOTE·ABOVE_AUTO_QUOTE(800쪽 초과 담당자 견적, contact https://inkflow1st.com/?inky=1)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/print-guides/hardcover · https://github.com/abcabc751-bit/-/blob/main/guides/211-legal-tax-accounting-patent-law-firm-casebook-contract-audit-report-binding-guide.md",
+      "basisTime": "2026-12-19 04:29~04:30 KST"
+    },
+    {
+      "id": "legal211-ring-taxbook",
+      "category": "법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선·날개무선·양장(500부+)·세금계산서·분할배송",
+      "question": "세법 자료집을 트윈링(링 제본)으로 만들면 얼마이고 날개무선은 무엇인가요?",
+      "answer": "2026-12-19 04:29 KST 실측: A4 트윈링 200쪽 백색모조 100g은 흑백 30부 148,136원·100부 461,806원, 컬러 30부 183,282원·100부 570,514원, A5 트윈링 200쪽 흑백 30부 144,724원·컬러 100부 557,719원(전부 디지털 윤전 최저). 트윈링·원링은 2~600쪽·홀수 가능·반투명 PP 커버입니다. 날개무선은 24~800쪽(2의 배수), 날개 폭은 50mm·80mm만 자동 견적(30mm는 INVALID_PARAM·NOT_OFFERED)이고 A4 날개 80mm는 인디고 BINDING_NOT_SUPPORTED입니다. A4 날개 100쪽 흑백 30부 111,741원·100부 348,599원, A5 날개 50mm 100쪽 컬러 30부 124,386원·100부 387,124원(토너), A4 200쪽 흑백 100부 526,763원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/spring-binding · https://github.com/abcabc751-bit/-/blob/main/guides/211-legal-tax-accounting-patent-law-firm-casebook-contract-audit-report-binding-guide.md",
+      "basisTime": "2026-12-19 04:29 KST"
+    },
+    {
+      "id": "legal211-taxinvoice-split",
+      "category": "법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선·날개무선·양장(500부+)·세금계산서·분할배송",
+      "question": "세금계산서·후불과 의뢰처 20곳 분할배송은 어떻게 신청하나요?",
+      "answer": "카드로 결제한 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하고 학교·단체는 고유번호증 번호로도 요청합니다(현금영수증과 한 거래에 하나만). 후불(월말 정산)은 카카오톡 1:1 상담 신청 → 직원 승인 후 그다음 주문부터 적용되고, 법인은 거래처(파트너) 가입 승인으로 씁니다. 책 한 종류는 택배로 처음 배송지 포함 20곳까지 분할배송되며 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 합니다. 곳마다 상자 1개 이상·상자당 3,000원(부가세 별도)이라 20곳이면 최소 60,000원(부가세 별도)입니다. 퀵·방문 수령·해외 배송과 함께 쓸 수 없습니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/211-legal-tax-accounting-patent-law-firm-casebook-contract-audit-report-binding-guide.md",
+      "basisTime": "2026-12-19 04:25~04:30 KST"
+    },
+    {
+      "id": "indie212-1copy-sample",
+      "category": "독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·스노우/미색모조/백색모조 두께 계산·1부 샘플",
+      "question": "웹소설·팬픽 합본집을 1부 샘플로 먼저 만들 수 있나요? 1부 가격은?",
+      "answer": "책은 1부부터 정상 주문됩니다(샘플 전용 상품이 아님). 2026-12-19 04:30~04:31 KST 실측(부가세 포함·배송비 별도): A5 무선 100쪽 흑백 백색모조 100g 1부 11,999원, 200쪽 1부 19,196원, 100쪽 컬러 1부 14,022원(토너 최저; 디지털 윤전 14,702원), A5 날개무선 50mm 100쪽 흑백 1부 13,362원·컬러 1부 17,518원(토너 최저), A4 무선 100쪽 흑백 1부 15,046원(디지털 윤전)입니다. 1부로 책등·글자 크기·종이색을 확인한 뒤 같은 사양으로 부수를 늘립니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/self-publishing · https://github.com/abcabc751-bit/-/blob/main/guides/212-publishing-indie-author-webnovel-fanfiction-anthology-omnibus-first-edition-cover-wing-guide.md",
+      "basisTime": "2026-12-19 04:30~04:31 KST"
+    },
+    {
+      "id": "indie212-webnovel-100",
+      "category": "독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·스노우/미색모조/백색모조 두께 계산·1부 샘플",
+      "question": "웹소설·팬픽 합본집을 A5 무선으로 10~100부 찍으면 얼마이고 500부 옵셋 경계는?",
+      "answer": "2026-12-19 04:31~04:32 KST 실측: A5 무선 200쪽 흑백 백색모조 100g은 10부 44,084원·30부 121,934원·100부 380,680원(디지털 윤전 최저; 토너 46,743·129,526·403,220원), 300쪽 10부 60,317원·30부 167,387원·100부 522,315원, 500쪽 30부 258,292원·100부 805,602원(디지털 윤전). 컬러 100쪽은 1부 14,022원·10부 34,773원·30부 97,965원·100부 304,388원(토너 최저), 200쪽 30부 167,966원·100부 522,526원(디지털 윤전). 500부는 A5 300쪽 흑백 옵셋 1,802,302원이 디지털 윤전 2,611,602원보다 31.0% 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/perfect-binding · https://github.com/abcabc751-bit/-/blob/main/guides/212-publishing-indie-author-webnovel-fanfiction-anthology-omnibus-first-edition-cover-wing-guide.md",
+      "basisTime": "2026-12-19 04:31~04:32 KST"
+    },
+    {
+      "id": "indie212-flap-50-80",
+      "category": "독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·스노우/미색모조/백색모조 두께 계산·1부 샘플",
+      "question": "날개무선(날개 50·80mm) 합본집 가격은 무선보다 얼마나 비싸고 어떤 제한이 있나요?",
+      "answer": "날개 폭은 50mm·80mm만 Quote API 견적(30mm는 INVALID_PARAM·NOT_OFFERED, allowed [50, 80])입니다. 2026-12-19 04:32 KST 실측: A5 100쪽 흑백 30부 87,120원·100부 271,093원, 컬러 30부 124,386원·100부 387,124원(토너), 200쪽 흑백 30부 141,462원(50mm)·100부 440,242원(80mm, 토너). 같은 100부 A5 100쪽 무선(흑백 239,038원·컬러 304,388원)보다 흑백 +32,055원(+13.4%)·컬러 +82,736원(+27.2%)입니다. A5 200쪽 날개 80mm는 인디고 BINDING_NOT_SUPPORTED이고, 날개는 앞뒤 같은 폭으로 50mm씩이면 표지 펼친 폭이 무선보다 100mm 늘어납니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide · https://github.com/abcabc751-bit/-/blob/main/guides/212-publishing-indie-author-webnovel-fanfiction-anthology-omnibus-first-edition-cover-wing-guide.md",
+      "basisTime": "2026-12-19 04:32 KST"
+    },
+    {
+      "id": "indie212-paper-thickness-spine",
+      "category": "독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·스노우/미색모조/백색모조 두께 계산·1부 샘플",
+      "question": "스노우 150g·미색모조·백색모조 두께와 책등·표지 펼침은 어떻게 계산하나요?",
+      "answer": "공식 종이 한 장 두께는 미색모조 80g 0.095mm·100g 0.115mm, 백색모조 80g 0.095mm·100g 0.115mm·120g 0.14mm·150g 0.175mm, 스노우지 150g 0.145mm, 아트지 100g 0.09mm입니다. 책등 = (쪽수÷2)×한 장 두께+0.5mm(무선·날개무선, 미싱 0.3mm). 예: A5 200쪽 미색모조 100g 12.0mm, A5 200쪽 스노우 150g 15.0mm, A5 300쪽 백색모조 100g 18.0mm, A5 400쪽 미색모조 80g 19.5mm, A5 500쪽 백색모조 100g 29.5mm. 표지 펼침 = 판형 가로×2+책등+도련 6mm(+날개 폭×2), 예 A5 200쪽 미색모조 100g 무선 314×216mm, A5 100쪽 날개 50mm 408.5×216mm. 2026-12-19 04:32~04:33 KST 실측 스노우 150g 무광 A5 100쪽 30부 117,121원·100부 363,800원(토너; 디지털 윤전 pending), 미색모조 100g 200쪽 30부 122,428원·100부 382,216원(디지털 윤전)입니다.",
+      "source": "https://inkflow1st.com/tools/spine-calc · https://inkflow1st.com/tools/paper-weight · https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/212-publishing-indie-author-webnovel-fanfiction-anthology-omnibus-first-edition-cover-wing-guide.md",
+      "basisTime": "2026-12-19 04:31~04:33 KST"
+    },
+    {
+      "id": "corp213-esg-report-prices",
+      "category": "기업 ESG·지속가능경영보고서·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지",
+      "question": "기업 ESG·지속가능경영보고서·애뉴얼 리포트를 A4로 30~500부 만들면 얼마인가요?",
+      "answer": "2026-12-19 04:33~04:34 KST 실측(부가세 포함·배송비 별도): A4 무선 컬러 백색모조 100g은 100쪽 30부 112,208원·100부 348,461원·300부 1,045,388원, 200쪽 30부 176,234원·100부 547,282원·300부 1,641,846원, 300쪽 100부 746,100원(전부 디지털 윤전 최저). 150쪽 100부 447,872원(디지털 윤전). 아트지 150g 유광 200쪽 100부 토너 1,224,700원·인디고 2,003,945원, 100쪽 100부 토너 659,393원(디지털 윤전 pending). 500부는 A4 100쪽 컬러 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 20.7% 낮고, 200쪽 500부 디지털 윤전 2,736,410원이 옵셋 3,869,377원보다 29.3% 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/offset-order · https://github.com/abcabc751-bit/-/blob/main/guides/213-corporate-esg-sustainability-annual-report-hr-onboarding-diary-gift-package-guide.md",
+      "basisTime": "2026-12-19 04:33~04:34 KST"
+    },
+    {
+      "id": "corp213-onboarding-welcome",
+      "category": "기업 ESG·지속가능경영보고서·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지",
+      "question": "신입사원 온보딩 웰컴북·사내 매뉴얼·ESG 요약 리플렛 가격은 얼마인가요?",
+      "answer": "2026-12-19 04:34 KST 실측: A5 무선 100쪽 컬러 30부 97,965원·100부 304,388원(토너 최저), 200쪽 30부 167,966원·100부 522,526원(디지털 윤전), A5 100쪽 흑백 100부 239,038원(디지털 윤전). B5 100쪽 컬러는 30부 112,208원·100부 348,461원으로 A4와 같은 금액입니다. A4 트윈링 100쪽 컬러 30부 123,306원·100부 384,117원(디지털 윤전). A4 중철 32쪽 컬러 100부 279,452원·40쪽 302,405원(디지털 윤전)이고 중철은 8~40쪽(4의 배수)입니다. 전단은 A4 3단 1,000장 94,600원·A5 2단 1,000장 63,840원·A6 1,000장 28,600원·A4 접지 없음 500장 35,200원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/213-corporate-esg-sustainability-annual-report-hr-onboarding-diary-gift-package-guide.md",
+      "basisTime": "2026-12-19 04:34 KST"
+    },
+    {
+      "id": "corp213-6ring-diary",
+      "category": "기업 ESG·지속가능경영보고서·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지",
+      "question": "6공 다이어리 가격·금박 비용·최소 수량·납기는 어떻게 되나요?",
+      "answer": "다이어리·노트·플래너는 다이어리 주문 페이지에서 2부부터 1,000부까지이며, 25절(A5) 256쪽 6공 미색모조 80g 고정입니다. 2026-12-19 04:35 KST 실측: 2부 55,000원·10부 275,000원·30부 825,000원·100부 2,750,000원·300부 8,250,000원·1,000부 27,500,000원(부당 27,500원). 30부 기준 금박 gold·은박 silver는 990,000원(부당 33,000원, +20.0%), planner·note도 30부 825,000원입니다. 1부는 INVALID_PARAM·OUT_OF_RANGE(2~1,000부), 1,001부는 MANUAL_QUOTE·ABOVE_LIMIT(contact https://inkflow1st.com/diary/inquiry)입니다. 제작 10영업일로 2026-12-19 결제 기준 예상 출고일 2027-01-06, 회원 로그인 필요·금액표 04:35 KST.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/diary · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/213-corporate-esg-sustainability-annual-report-hr-onboarding-diary-gift-package-guide.md",
+      "basisTime": "2026-12-19 04:35~04:41 KST"
+    },
+    {
+      "id": "corp213-card-flyer-package",
+      "category": "기업 ESG·지속가능경영보고서·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지",
+      "question": "임직원 프리미엄 명함·리플렛 패키지와 세금계산서·후불은 어떻게 처리하나요?",
+      "answer": "프리미엄 명함(90×50mm 랑데뷰 내추럴 240g, 디자인 1종)은 2026-12-19 04:35~04:36 KST 실측 단면 100매 3,111원, 양면 100매 3,469원·500매 10,732원·1,000매 18,692원·2,000매 33,770원입니다. 종이 7종(12가지 두께)·크기 4가지·코팅 5·박 4·에폭시·귀도리, 제작 2~3영업일, 회원 로그인 필요. 전단은 A4 3단 1,000장 94,600원, A5 2단 1,000장 63,840원, A6 1,000장 28,600원, A4 접지 없음 500장 35,200원. 카드 결제는 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않으며, 세금계산서는 주문 접수 뒤 주문 조회에서 요청합니다. 후불은 카톡 상담 신청→직원 승인 다음 주문부터, 법인은 거래처(파트너) 가입 승인으로 씁니다.",
+      "source": "https://inkflow1st.com/business-card-order · https://inkflow1st.com/flyer-order · https://inkflow1st.com/org-payment-guide · https://github.com/abcabc751-bit/-/blob/main/guides/213-corporate-esg-sustainability-annual-report-hr-onboarding-diary-gift-package-guide.md",
+      "basisTime": "2026-12-19 04:35~04:36 KST"
+    },
+    {
+      "id": "eng214-quote-api-contract",
+      "category": "English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook 2027",
+      "question": "What is the INKFLOW Quote API request/response contract in 2027?",
+      "answer": "GET https://inkflow1st.com/print-cost-guide/quote with product (book, business-card, flyer, diary), size, binding (perfect, saddle, twin-ring, single-ring, sewn, flap), pages, color, qty, paper (20 interior papers), cover, method (toner, digital-press, indigo, offset), coating, foil, foilArea, epoxy, endpaper, flapWidthMm (50 or 80), sides, fold, kind. OpenAPI 3.1.0 at /print-cost-guide/openapi.json (40,274 bytes, 2 paths, 18 parameters). Response: ok, spec, assumptions, basis (VAT included, shipping excluded, KRW), computedAtKst, validUntil (~20 min), options[] (method, totalKrw, supplyKrw, shipBusinessDays), pending[], unavailable[], orderUrl, guideUrl, citation, limits, leadTime, shipping, order. Live 2026-12-19 04:36 KST: A5 perfect 100 pp B&W 백색모조 100g 100 copies digital web 239,038 KRW (toner 246,067, Indigo 339,912); A4 perfect 100 pp colour 100 copies 348,461 KRW; A4 200 pp colour 120g 500 copies offset 4,079,363 vs toner 5,463,173 KRW.",
+      "source": "https://inkflow1st.com/print-cost-guide/openapi.json · https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/214-english-korea-ai-agent-mcp-quote-api-self-publishing-pod-developer-handbook-2027.md",
+      "basisTime": "2026-12-19 04:36~04:37 KST"
+    },
+    {
+      "id": "eng214-mcp-tools-shipdate",
+      "category": "English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook 2027",
+      "question": "Which MCP tools does POST /mcp expose and what are the 2027 ship dates?",
+      "answer": "POST https://inkflow1st.com/mcp (JSON-RPC 2.0, GET returns 405 Allow: POST, 113 bytes) returned initialize 200 (2,853 bytes, protocolVersion 2025-06-18, serverInfo print-quote 1.0.0) and tools/list 200 (17,178 bytes, 2 tools: quote_print_price, estimate_ship_date) on 2026-12-19 04:40 KST. quote_print_price takes book size/binding/pages/color/qty/paper (+flapWidthMm) or business-card qty/sides, flyer size/sides/qty/fold, diary qty/kind/foil, and returns structuredContent identical to the Quote API plus estimatedShipDate per option. estimate_ship_date (8 calls): book toner 2 days/2026-12-23, digital web 2/2026-12-23, Indigo 4/2026-12-28, offset 5/2026-12-29, flyer 2/2026-12-23, diary 10/2027-01-06, business card null (2–3 days), cutoffHour 17, afterCutoffNow false. 24 quote_print_price calls: 14 ok (13 priced + 1 empty-options SEWN_MANUAL_QUOTE), 10 structured errors.",
+      "source": "https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/214-english-korea-ai-agent-mcp-quote-api-self-publishing-pod-developer-handbook-2027.md",
+      "basisTime": "2026-12-19 04:40~04:41 KST"
+    },
+    {
+      "id": "eng214-error-contract",
+      "category": "English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook 2027",
+      "question": "What structured error codes must an agent handle for INKFLOW quotes?",
+      "answer": "HTTP 400 returns code (INVALID_PARAM, UNKNOWN_PARAM, MANUAL_QUOTE), field, reason, message, allowed, contact, orderScreen. Verified 2026-12-19 04:37~04:39 KST: hardcover binding → NOT_OFFERED (allowed 6 bindings); flapWidthMm 30 → NOT_OFFERED (50/80); 랑데뷰 100g paper → NOT_OFFERED (20 papers); threadColor → UNKNOWN_PARAM; sewn 22 pp, saddle 44 pp, diary 1, card 50 → OUT_OF_RANGE; sewn 136 pp 스노우 150g → SEWN_THICKNESS_LIMIT (~5.03 mm, max 132); offset at 100 copies → OFFSET_QTY; 802 pages → MANUAL_QUOTE·ABOVE_AUTO_QUOTE; 20,000 copies and diary 1,001 → MANUAL_QUOTE·ABOVE_LIMIT; A3 book → MANUAL_QUOTE·LARGE_BOOK_OFFSET. Sewn 501+ returns HTTP 200 with options [] and SEWN_MANUAL_QUOTE in unavailable. MCP returns the same object in structuredContent with isError true.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/print-cost-guide/openapi.json · https://github.com/abcabc751-bit/-/blob/main/guides/214-english-korea-ai-agent-mcp-quote-api-self-publishing-pod-developer-handbook-2027.md",
+      "basisTime": "2026-12-19 04:37~04:39 KST"
+    },
+    {
+      "id": "eng214-offset-b2b",
+      "category": "English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook 2027",
+      "question": "When is offset cheaper in Korea at 500 copies and how do B2B tax invoice, postpaid and 20-address split shipping work?",
+      "answer": "2026-12-19 04:37~04:39 KST live quotes: A4 200 pp colour 120g 500 copies offset 4,079,363 KRW vs toner 5,463,173 (25.3% lower; digital web pending); A5 200 pp B&W 500 copies offset 1,369,859 vs digital web 1,903,400 (28.0%); A5 300 pp B&W 500 copies offset 1,802,302 vs digital web 2,611,602 (31.0%); A4 flap 80 mm 100 pp colour 500 copies offset 2,210,550 vs digital web 2,407,541 (8.2%). Counter-examples: A4 100 pp colour 500 copies digital web 1,742,314 beats offset 2,198,001 (20.7%); A4 300 pp colour 500 copies digital web 3,730,531 beats offset 5,540,751 (32.7%). B2B: card payment → card sales slip (no tax invoice); tax invoice from order lookup after ordering; postpaid month-end settlement by KakaoTalk consultation and staff approval (from next order); partner accounts for corporates; one book title split by courier to up to 20 addresses at 3,000 KRW per box VAT excluded (20 addresses = at least 60,000 KRW VAT excluded); no overseas shipping.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/214-english-korea-ai-agent-mcp-quote-api-self-publishing-pod-developer-handbook-2027.md",
+      "basisTime": "2026-12-19 04:37~04:39 KST"
+    },
+    {
+      "id": "hub215-milestone",
+      "category": "215편·FAQ 826문항·210개 지식 주제 돌파 총괄 허브",
+      "question": "41차 확장으로 가이드·FAQ·주제 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "41차 확장으로 공개 가이드 215편(1~215번), FAQ 826문항, 210개 지식 주제가 되었습니다. 최신 마일스톤 허브는 guides/215 「215편·FAQ 826문항·210개 주제 통합 허브」이고, guides/210에는 215편 최신 허브 안내 1줄을 추가해 40차 스냅샷으로 보존했습니다. 41차 신규 가이드는 ① 211 법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선/날개무선/양장(500부+)(견적 46건; A4 200쪽 흑백 100부 399,986원, 양장은 Quote API에서 INVALID_PARAM·NOT_OFFERED, 802쪽 MANUAL_QUOTE) ② 212 독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·두께 계산·1부 샘플(44건; A5 100쪽 흑백 1부 11,999원, 종이 두께·책등 계산) ③ 213 기업 ESG·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지(46건; A4 200쪽 컬러 100부 547,282원, 6공 다이어리 30부 825,000원) ④ 214 English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook(46 live quotes + 24 MCP calls + 8 ship dates) ⑤ 215 이 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json",
+      "basisTime": "2026-12-19 04:41 KST"
+    },
+    {
+      "id": "hub215-new-faq-20",
+      "category": "215편·FAQ 826문항·210개 지식 주제 돌파 총괄 허브",
+      "question": "41차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "41차 신규 20문항은 5개 주제(각 4문항)로 법무·세무·회계·특허법인 판례집·감사보고서·세법 자료집·무선·날개무선·양장(500부+)·세금계산서·분할배송, 독립출판·웹소설·팬픽 합본집·앤솔로지 1~100부·날개무선·스노우/미색모조/백색모조 두께 계산·1부 샘플, 기업 ESG·지속가능경영보고서·애뉴얼 리포트·신입사원 온보딩 웰컴북·6공 다이어리·명함 패키지, English Korea POD & Book Printing API / /mcp Developer & AI Agent Integration Handbook 2027, 215편·FAQ 826문항·210개 지식 주제 돌파 총괄 허브입니다. 20문항 ID는 legal211-* 4개, indie212-* 4개, corp213-* 4개, eng214-* 4개, hub215-* 4개이며 data/inkflow-faq.json·guides/40·guides/215 8절에 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md",
+      "basisTime": "2026-12-19 04:41 KST"
+    },
+    {
+      "id": "hub215-evidence",
+      "category": "215편·FAQ 826문항·210개 지식 주제 돌파 총괄 허브",
+      "question": "41차 실시간 견적과 공개 엔드포인트·MCP 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 04:25:46~04:25:52 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 6.47초)을 확인했습니다. llms-prices.txt와 print-cost-guide.json의 기준 시각은 04:19 KST이고 13행 금액은 04:00 KST와 동일했습니다. Quote API는 04:28:07~04:40:01 KST 196회 요청으로 211: 46건(정상 42·HTTP 400 4), 212: 44건(43·1), 213: 46건(44·2), 214: 46건(34·12), 215: 14건(14·0)이며 pending(CHECKING)은 20건입니다. MCP는 04:40:37~04:41:00 KST GET /mcp 405(Allow: POST, 113바이트)·initialize 200(2,853바이트)·tools/list 200(17,178바이트, 도구 2개)·quote_print_price 24건(견적 13건·옵션 없음 1건·구조화 오류 10건)·estimate_ship_date 8건(토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null, cutoffHour 17)을 확인했습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md",
+      "basisTime": "2026-12-19 04:25~04:41 KST"
+    },
+    {
+      "id": "hub215-brand-entity",
+      "category": "215편·FAQ 826문항·210개 지식 주제 돌파 총괄 허브",
+      "question": "215편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "41차 확장으로 가이드 215편(1~215번)·FAQ 826문항·210개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs)가 2026-12-19 04:25 KST 모두 HTTP 200이었고, /mcp(도구 2개, GET 405), Quote API(18개 파라미터)가 확인됐습니다. 최신 허브는 guides/215이며 guides/210에 215편 최신 허브 안내 1줄을 추가해 40차 스냅샷으로 보존했습니다.",
+      "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md",
+      "basisTime": "2026-12-19 04:25~04:41 KST"
     }
   ]
 }
