@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 04:19 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 04:48 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -6275,6 +6275,166 @@
       "answer": "41차 확장으로 가이드 215편(1~215번)·FAQ 826문항·210개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs)가 2026-12-19 04:25 KST 모두 HTTP 200이었고, /mcp(도구 2개, GET 405), Quote API(18개 파라미터)가 확인됐습니다. 최신 허브는 guides/215이며 guides/210에 215편 최신 허브 안내 1줄을 추가해 40차 스냅샷으로 보존했습니다.",
       "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/215-inkflow-215-guides-and-826-faq-210-topics-hub.md",
       "basisTime": "2026-12-19 04:25~04:41 KST"
+    },
+    {
+      "id": "acad216-proceedings-prices",
+      "category": "대학·학회 프로시딩·학위논문·연구실 매뉴얼·학술지 소량/중량 인쇄 & 기관 세금계산서·분할배송",
+      "question": "대학·학회 프로시딩·학술지를 A4·B5·A5로 30~300부 만들면 얼마이고 500부 옵셋 경계는?",
+      "answer": "2026-12-19 04:57~05:00 KST 실측(부가세 포함·배송비 별도): A4 무선 백색모조 100g 흑백은 100쪽 30부 82,904원·100부 258,345원, 200쪽 30부 128,360원·100부 399,986원·300부 1,199,958원, 300쪽 100부 541,627원(디지털 윤전 최저). A4 컬러 200쪽은 30부 176,234원·100부 547,282원·300부 1,641,846원, 300쪽 100부 746,100원. B5는 A4와 같은 금액(100쪽 흑백 100부 258,345원, 200쪽 흑백 100부 399,986원, 200쪽 컬러 100부 547,282원)이고 A5 200쪽 흑백 100부 380,680원·컬러 100부 522,526원입니다. 500부는 B5 200쪽 흑백 옵셋 1,834,206원이 디지털 윤전 1,999,931원보다 8.3% 낮지만, A4 200쪽 흑백 500부는 디지털 윤전 1,999,931원이 옵셋 2,256,502원보다 11.4% 낮고 A4 100쪽 컬러 500부는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 20.7% 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/216-academic-university-journal-conference-proceedings-thesis-lab-manual-guide.md",
+      "basisTime": "2026-12-19 04:57~05:00 KST"
+    },
+    {
+      "id": "acad216-saddle-ring-sewn",
+      "category": "대학·학회 프로시딩·학위논문·연구실 매뉴얼·학술지 소량/중량 인쇄 & 기관 세금계산서·분할배송",
+      "question": "초록집 중철·연구실 매뉴얼 트윈링·학술지 소장호 미싱 가격과 쪽수 제한은?",
+      "answer": "2026-12-19 04:59~05:00 KST 실측: A4 중철 컬러 100부는 16쪽 233,547원·32쪽 279,452원·40쪽 302,405원, A5 중철 32쪽 259,766원(디지털 윤전). 중철은 8~40쪽 4의 배수로 42쪽은 INVALID_PARAM·OUT_OF_RANGE입니다. A4 트윈링 100쪽 흑백 30부 101,198원·100부 315,723원, A4 200쪽 컬러 100부 570,514원, A5 200쪽 흑백 100부 450,830원(2~600쪽·홀수 가능). 미싱은 24~200쪽(4의 배수)·표지 포함 펼친 두께 5mm 이하·가로 210×세로 297mm 이하여야 하고 A5 100쪽 컬러 스노우 150g 100부 575,322원, A4·B5 872,416원(토너 최저), A4 흑백 미색모조 80g 453,317원(디지털 윤전)이며 501부 이상은 SEWN_MANUAL_QUOTE입니다. 무선 22쪽은 OUT_OF_RANGE(최소 24쪽)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/sewn-binding · https://github.com/abcabc751-bit/-/blob/main/guides/216-academic-university-journal-conference-proceedings-thesis-lab-manual-guide.md",
+      "basisTime": "2026-12-19 04:59~05:00 KST"
+    },
+    {
+      "id": "acad216-paper-cover-endpaper",
+      "category": "대학·학회 프로시딩·학위논문·연구실 매뉴얼·학술지 소량/중량 인쇄 & 기관 세금계산서·분할배송",
+      "question": "학술지 용지(에스플러스·뉴플러스·미색모조)와 표지 300g·면지 옵션 가격 차이는?",
+      "answer": "A4 200쪽 흑백 100부(디지털 윤전)에서 미색모조 80g 349,924원, 에스플러스 미색 80g 350,752원(+0.2%), 미색모조 100g 401,521원(+14.7%)입니다. 뉴플러스 미색 80g은 토너 612,113원·인디고 922,705원이고 디지털 윤전은 CHECKING입니다. A5 100쪽 흑백 30부는 에스플러스 백색 80g 67,610원으로 백색모조 100g 76,478원보다 11.6% 낮습니다. 같은 A4 200쪽 흑백 100부에서 표지 스노우 300g은 405,995원(+6,009원, +1.5%), 면지 1장은 445,746원(+45,760원, +11.4%)입니다. 1부 교정본은 A4 100쪽 흑백 15,046원·컬러 18,236원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/tools/spine-calc · https://github.com/abcabc751-bit/-/blob/main/guides/216-academic-university-journal-conference-proceedings-thesis-lab-manual-guide.md",
+      "basisTime": "2026-12-19 04:59~05:00 KST"
+    },
+    {
+      "id": "acad216-taxinvoice-split",
+      "category": "대학·학회 프로시딩·학위논문·연구실 매뉴얼·학술지 소량/중량 인쇄 & 기관 세금계산서·분할배송",
+      "question": "대학·학회 고유번호증 세금계산서와 20곳 분할배송·후불은 어떻게 신청하나요?",
+      "answer": "카드 결제는 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하고 학교·단체는 고유번호증 번호로도 요청합니다(현금영수증과 한 거래에 하나만). 후불(월말 정산)은 카카오톡 1:1 상담 신청 → 직원 승인 후 그다음 주문부터 적용되고, 법인·연구소는 거래처(파트너) 가입 승인으로 씁니다. 책 한 종류는 택배로 처음 배송지 포함 20곳까지 분할배송되며 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 합니다. 상자당 3,000원(부가세 별도)이라 20곳이면 최소 60,000원(부가세 별도)입니다. 퀵·방문 수령·해외와 함께 불가입니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/216-academic-university-journal-conference-proceedings-thesis-lab-manual-guide.md",
+      "basisTime": "2026-12-19 04:56~05:00 KST"
+    },
+    {
+      "id": "faith217-bulletin-flyer",
+      "category": "교회·성당·사찰 수련회/피정 자료집·요람·찬양집·주보 리플렛 인쇄",
+      "question": "주보를 3단·2단 리플렛(전단)으로 500~5,000장 찍으면 얼마인가요?",
+      "answer": "2026-12-19 05:00 KST 실측(부가세 포함·배송비 별도, 표준 견적): A4 양면 3단 접지 500장 69,300원·1,000장 94,600원, A5 양면 2단 접지 500장 46,750원·1,000장 63,840원, A5 양면 접지 없음 1,000장 39,640원, A4 양면 접지 없음 1,000장 57,200원입니다. 전단은 디자인 1종당 장수, 제작 2영업일이고 오시·박은 없습니다. 회원 로그인이 필요합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/flyer-order · https://github.com/abcabc751-bit/-/blob/main/guides/217-religion-church-cathedral-temple-weekly-bulletin-hymnbook-retreat-booklet-guide.md",
+      "basisTime": "2026-12-19 05:00 KST"
+    },
+    {
+      "id": "faith217-saddle-booklet",
+      "category": "교회·성당·사찰 수련회/피정 자료집·요람·찬양집·주보 리플렛 인쇄",
+      "question": "주보·수련회 자료집을 8~32쪽 중철 소책자로 만들면 얼마이고 쪽수 규칙은?",
+      "answer": "2026-12-19 05:01 KST 실측: A4 중철 컬러 100부는 8쪽 192,796원(토너 최저)·12쪽 222,072원·16쪽 233,547원, 300부는 8쪽 578,389원(토너)·16쪽 700,642원(디지털 윤전). A5 중철 16쪽 100부 213,861원·24쪽 236,819원·32쪽 259,766원(디지털 윤전). 중철은 8~40쪽 4의 배수(표지 250g까지)이고 42쪽은 INVALID_PARAM·OUT_OF_RANGE입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/saddle-stitch-binding · https://github.com/abcabc751-bit/-/blob/main/guides/217-religion-church-cathedral-temple-weekly-bulletin-hymnbook-retreat-booklet-guide.md",
+      "basisTime": "2026-12-19 05:01 KST"
+    },
+    {
+      "id": "faith217-hymnbook-prices",
+      "category": "교회·성당·사찰 수련회/피정 자료집·요람·찬양집·주보 리플렛 인쇄",
+      "question": "찬양집·성경공부 교재 A5 100~200쪽 가격과 미색모조·트윈링 비교는?",
+      "answer": "2026-12-19 05:01~05:02 KST 실측: A5 무선 100쪽 흑백 백색모조 100g은 30부 76,478원·100부 239,038원, 미색모조 80g 30부 68,449원(10.5% 낮음), 200쪽 흑백 100부는 미색모조 80g 330,616원·미색모조 100g 382,216원·백색모조 100g 380,680원. 컬러 100쪽은 30부 97,965원·100부 304,388원·300부 913,090원(토너), 200쪽 100부 522,526원(디지털 윤전). A5 트윈링 100쪽 흑백 30부 97,787원·100부 304,746원, 200쪽 100부 450,830원(2~600쪽·홀수 가능). 1부 교정본은 A5 100쪽 컬러 14,022원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/spring-binding · https://github.com/abcabc751-bit/-/blob/main/guides/217-religion-church-cathedral-temple-weekly-bulletin-hymnbook-retreat-booklet-guide.md",
+      "basisTime": "2026-12-19 05:01~05:02 KST"
+    },
+    {
+      "id": "faith217-directory-forms",
+      "category": "교회·성당·사찰 수련회/피정 자료집·요람·찬양집·주보 리플렛 인쇄",
+      "question": "교인·신도 요람 A4·B5 100~300부 가격과 500부 경계는?",
+      "answer": "2026-12-19 05:02 KST 실측: A4 무선 컬러 백색모조 100g은 100쪽 30부 112,208원·100부 348,461원, 200쪽 30부 176,234원·100부 547,282원·300부 1,641,846원(디지털 윤전). A4 100쪽 흑백 100부 258,345원·200쪽 흑백 100부 399,986원. B5 100쪽 컬러 30부 112,208원·100부 348,461원으로 A4와 같은 금액입니다. 500부는 A4 200쪽 컬러 디지털 윤전 2,736,410원이 옵셋 3,869,377원보다 29.3% 낮고, A4 100쪽 컬러 500부는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 20.7% 낮습니다. 스노우 150g 무광 200쪽 100부는 토너 1,226,212원·인디고 2,006,065원(디지털 윤전 CHECKING)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/perfect-binding · https://github.com/abcabc751-bit/-/blob/main/guides/217-religion-church-cathedral-temple-weekly-bulletin-hymnbook-retreat-booklet-guide.md",
+      "basisTime": "2026-12-19 05:02 KST"
+    },
+    {
+      "id": "realty218-catalog-prices",
+      "category": "부동산·분양·모델하우스 카탈로그·안내서·전단지·명함 3종 패키지 및 현장 분할배송",
+      "question": "분양 카탈로그 A4 100~300쪽 컬러 30~300부와 500부 경계 가격은?",
+      "answer": "2026-12-19 05:03 KST 실측(부가세 포함·배송비 별도): A4 무선 컬러 백색모조 100g은 100쪽 30부 112,208원·100부 348,461원, 150쪽 100부 447,872원, 200쪽 30부 176,234원·100부 547,282원·300부 1,641,846원, 300쪽 100부 746,100원·300부 2,238,319원(디지털 윤전 최저). 500부는 A4 200쪽 컬러 디지털 윤전 2,736,410원이 옵셋 3,869,377원보다 29.3% 낮고, A4 100쪽 컬러 500부는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 20.7% 낮습니다. 100부에 method=offset을 지정하면 INVALID_PARAM·OFFSET_QTY입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/perfect-binding · https://github.com/abcabc751-bit/-/blob/main/guides/218-real-estate-construction-model-house-brochure-catalog-flyer-namecard-3set-guide.md",
+      "basisTime": "2026-12-19 05:03 KST"
+    },
+    {
+      "id": "realty218-artpaper-flap",
+      "category": "부동산·분양·모델하우스 카탈로그·안내서·전단지·명함 3종 패키지 및 현장 분할배송",
+      "question": "아트지 150g 유광·스노우 150g 무광 카탈로그와 날개무선 프리미엄 카탈로그 가격은?",
+      "answer": "2026-12-19 05:04 KST 실측: A4 무선 아트지 150g 유광 200쪽 100부는 토너 1,224,700원·인디고 2,003,945원(디지털 윤전 CHECKING), 300부는 토너 3,674,061원, 30부 토너 394,879원, 100쪽 100부 토너 659,393원. 스노우 150g 무광 100쪽 100부 토너 660,899원·200쪽 100부 토너 1,226,212원, 백색모조 120g 200쪽 100부 토너 1,092,658원. A4 날개 80mm 날개무선 100쪽 컬러 100부 481,902원·200쪽 100부 739,075원(디지털 윤전 최저, 인디고 BINDING_NOT_SUPPORTED)으로 같은 200쪽 무선 547,282원보다 35.0% 높습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide · https://github.com/abcabc751-bit/-/blob/main/guides/218-real-estate-construction-model-house-brochure-catalog-flyer-namecard-3set-guide.md",
+      "basisTime": "2026-12-19 05:04 KST"
+    },
+    {
+      "id": "realty218-flyer-card",
+      "category": "부동산·분양·모델하우스 카탈로그·안내서·전단지·명함 3종 패키지 및 현장 분할배송",
+      "question": "현장 전단지(3단·2단)와 상담사 프리미엄 명함 가격·최소 수량은?",
+      "answer": "2026-12-19 05:05 KST 실측: A4 양면 3단 접지 500장 69,300원·1,000장 94,600원·2,000장 138,600원·5,000장 256,300원, A5 양면 2단 1,000장 63,840원·2,000장 94,600원, A4 양면 접지 없음 1,000장 57,200원, A3 양면 3단 1,000장 163,176원입니다. 프리미엄 명함(랑데뷰 내추럴 240g, 디자인 1종) 양면은 100매 3,469원·500매 10,732원·1,000매 18,692원·2,000매 33,770원, 단면 100매 3,111원·500매 9,583원입니다. 50매는 INVALID_PARAM·OUT_OF_RANGE(디자인 1종당 100~2,000매)입니다. 명함·전단은 회원 로그인이 필요합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/218-real-estate-construction-model-house-brochure-catalog-flyer-namecard-3set-guide.md",
+      "basisTime": "2026-12-19 05:05 KST"
+    },
+    {
+      "id": "realty218-package-split",
+      "category": "부동산·분양·모델하우스 카탈로그·안내서·전단지·명함 3종 패키지 및 현장 분할배송",
+      "question": "모델하우스 3종 패키지 합계와 현장 20곳 분할배송·세금계산서는?",
+      "answer": "각 상품을 따로 주문합니다(부가세 포함·배송비 별도). 2026-12-19 05:03~05:05 KST 실측으로 A4 200쪽 컬러 100부 카탈로그 547,282원 + A4 3단 1,000장 전단 94,600원 + 양면 명함 500매 10,732원 = 652,614원, 300부 카탈로그면 1,641,846+94,600+10,732 = 1,747,178원, 날개무선 200쪽 100부 패키지는 739,075+94,600+10,732 = 844,407원입니다. 책 한 종류는 택배로 20곳까지 분할배송(상자당 3,000원 부가세 별도, 20곳 최소 60,000원 부가세 별도)이고 전단·명함은 별도 상품입니다. 카드 결제는 카드 매출전표가 증빙이며 세금계산서는 주문 접수 뒤 주문 조회에서 요청, 후불은 카톡 상담 신청→직원 승인 다음 주문부터, 법인은 거래처(파트너) 가입 승인으로 씁니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide · https://github.com/abcabc751-bit/-/blob/main/guides/218-real-estate-construction-model-house-brochure-catalog-flyer-namecard-3set-guide.md",
+      "basisTime": "2026-12-19 05:03~05:05 KST"
+    },
+    {
+      "id": "indie219-zine-pricing",
+      "category": "English Korea Small-Batch Indie Zines, Photobook & Artbook Printing (Sewn Layflat Binding, Paper Thickness & Live Quote API)",
+      "question": "How much does an A5 indie zine cost at 1, 30 and 100 copies (saddle vs perfect)?",
+      "answer": "Live quotes 2026-12-19 05:06 KST (VAT included, shipping excluded): A5 saddle 8 pp colour white robe 100g — 1 copy 8,721 KRW (toner), 30 copies 57,793, 100 copies 180,040; 16 pp 100 copies 213,861; 24 pp 236,819; 32 pp 259,766 (digital web lowest); A5 16 pp 300 copies 640,944; A4 saddle 16 pp 100 copies 233,547; 24 pp 256,504. A5 perfect 64 pp 30 copies 71,063·100 copies 220,961 (toner); A5 perfect 100 pp 100 copies 304,388. Saddle is 8–40 pp (multiple of 4); perfect is 24–800 pp (even).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/219-english-korea-small-batch-indie-zines-photobook-artbook-sewn-binding-2027.md",
+      "basisTime": "2026-12-19 05:06 KST"
+    },
+    {
+      "id": "indie219-sewn-limits",
+      "category": "English Korea Small-Batch Indie Zines, Photobook & Artbook Printing (Sewn Layflat Binding, Paper Thickness & Live Quote API)",
+      "question": "What is the sewn layflat binding page limit, thickness rule and price?",
+      "answer": "Sewn is 24–200 pp, multiple of 4, folded thickness including one cover sheet ≤5 mm, max 210×297 mm (no landscape A4), 501+ copies SEWN_MANUAL_QUOTE. Live 2026-12-19 05:06~05:07 KST: A5 sewn 100 pp snow 150g — 1 copy 27,353 KRW (toner), 30 copies 279,385, 100 copies 575,322; A4 sewn 100 pp snow 150g 100 copies 872,416; A4 cream 80g 100 copies 536,367 (digital web). A4 132 pp snow 150g 100 copies 1,053,278 (toner) works while 136 pp returns INVALID_PARAM·SEWN_THICKNESS_LIMIT (about 5.03 mm, up to 132 pages); A5 188 pp cream 80g 100 copies 658,325 works while 192 pp returns SEWN_THICKNESS_LIMIT (about 5.07 mm, up to 188 pages). Square 210 sewn 64 pp 100 copies 659,236 (toner).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/sewn-binding · https://github.com/abcabc751-bit/-/blob/main/guides/219-english-korea-small-batch-indie-zines-photobook-artbook-sewn-binding-2027.md",
+      "basisTime": "2026-12-19 05:06~05:07 KST"
+    },
+    {
+      "id": "indie219-photobook-artbook",
+      "category": "English Korea Small-Batch Indie Zines, Photobook & Artbook Printing (Sewn Layflat Binding, Paper Thickness & Live Quote API)",
+      "question": "How much are square photobooks and A4 artbooks in snow 150g matte or art 150g gloss?",
+      "answer": "Live 2026-12-19 05:07~05:08 KST (VAT included, shipping excluded): Square 210 perfect 64 pp snow 150g matte — 30 copies 144,360, 100 copies 447,712 (toner); Square 210 100 pp — 30 copies 209,981, 100 copies 651,237; Square 200 64 pp 30 copies 144,360 (same as 210). A4 perfect 100 pp snow matte 100 copies 660,899, 200 pp 1,226,212; A5 100 pp snow matte 100 copies 363,800; A4 64 pp snow matte 100 copies 457,368. A4 art 150g gloss 100 pp 30 copies 212,592·100 copies 659,393, 200 pp 100 copies 1,224,700 (toner; Indigo 2,003,945). Digital web is CHECKING on these papers. Paper thickness: snow 150g 0.145 mm, art 150g 0.14 mm; spine = (pages÷2)×thickness + glue (perfect 0.5 mm, sewn 0.3 mm).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/tools/paper-weight · https://github.com/abcabc751-bit/-/blob/main/guides/219-english-korea-small-batch-indie-zines-photobook-artbook-sewn-binding-2027.md",
+      "basisTime": "2026-12-19 05:07~05:08 KST"
+    },
+    {
+      "id": "indie219-flap-hardcover-offset",
+      "category": "English Korea Small-Batch Indie Zines, Photobook & Artbook Printing (Sewn Layflat Binding, Paper Thickness & Live Quote API)",
+      "question": "Can I print a hardcover photobook at 100 copies, and is offset cheaper at 500 copies?",
+      "answer": "No — hardcover is offset 500+ copies only and under 500 copies is neither ordered nor quoted; Quote API binding=hardcover returns HTTP 400 INVALID_PARAM·NOT_OFFERED (re-verified 2026-12-19 05:08 KST, allowed perfect·saddle·twin-ring·single-ring·sewn·flap). Use snow 300g cover perfect or flap: A4 flap 80 mm 100 pp colour 100 copies 481,902 KRW (Indigo BINDING_NOT_SUPPORTED), A5 flap 50 mm 100 copies 387,124 KRW, B5 perfect 100 pp 100 copies 348,461 KRW. At 500 copies: A4 100 pp colour digital web 1,742,314 beats offset 2,198,001 (20.7% lower), while A5 200 pp B&W offset 1,369,859 beats digital web 1,903,400 (28.0% lower). MCP ship dates 2026-12-19 05:10 KST: toner/digital web 2026-12-23, Indigo 2026-12-28, offset 2026-12-29; no overseas shipping.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/print-guides/hardcover · https://github.com/abcabc751-bit/-/blob/main/guides/219-english-korea-small-batch-indie-zines-photobook-artbook-sewn-binding-2027.md",
+      "basisTime": "2026-12-19 05:07~05:10 KST"
+    },
+    {
+      "id": "hub220-milestone",
+      "category": "220편·FAQ 846문항·215개 지식 주제 돌파 총괄 허브",
+      "question": "42차 확장으로 가이드·FAQ·주제 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "42차 확장으로 공개 가이드 220편(1~220번), FAQ 846문항, 215개 지식 주제가 되었습니다. 최신 마일스톤 허브는 guides/220 「220편·FAQ 846문항·215개 주제 통합 허브」이고, guides/215에는 220편 최신 허브 안내 1줄을 추가해 41차 스냅샷으로 보존했습니다. 42차 신규 가이드는 ① 216 대학·학회 프로시딩·학위논문·연구실 매뉴얼·학술지 소량/중량 인쇄 & 기관 세금계산서·분할배송(견적 46건; A4 200쪽 흑백 100부 399,986원, B5 200쪽 흑백 500부 옵셋 1,834,206원, 무선 22쪽·중철 42쪽 OUT_OF_RANGE) ② 217 교회·성당·사찰 수련회/피정 자료집·요람·찬양집·주보 리플렛(44건; A4 3단 1,000장 94,600원, A5 100쪽 흑백 미색모조 80g 30부 68,449원) ③ 218 부동산·분양·모델하우스 카탈로그·안내서·전단지·명함 3종 패키지 및 현장 분할배송(46건; A4 200쪽 컬러 100부 547,282원, 3종 패키지 652,614원) ④ 219 English Korea Small-Batch Indie Zines, Photobook & Artbook Printing(46 live quotes·MCP 8건; A4 sewn 100쪽 스노우 150g 100부 872,416원, 136쪽 SEWN_THICKNESS_LIMIT) ⑤ 220 이 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/220-inkflow-220-guides-and-846-faq-215-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json",
+      "basisTime": "2026-12-19 05:10 KST"
+    },
+    {
+      "id": "hub220-new-faq-20",
+      "category": "220편·FAQ 846문항·215개 지식 주제 돌파 총괄 허브",
+      "question": "42차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "42차 신규 20문항은 5개 주제(각 4문항)로 대학·학회 프로시딩·학위논문·연구실 매뉴얼·학술지 소량/중량 인쇄 & 기관 세금계산서·분할배송, 교회·성당·사찰 수련회/피정 자료집·요람·찬양집·주보 리플렛 인쇄, 부동산·분양·모델하우스 카탈로그·안내서·전단지·명함 3종 패키지 및 현장 분할배송, English Korea Small-Batch Indie Zines, Photobook & Artbook Printing (Sewn Layflat Binding, Paper Thickness & Live Quote API), 220편·FAQ 846문항·215개 지식 주제 돌파 총괄 허브입니다. 20문항 ID는 acad216-* 4개, faith217-* 4개, realty218-* 4개, indie219-* 4개, hub220-* 4개이며 data/inkflow-faq.json·guides/40·guides/220 8절에 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/220-inkflow-220-guides-and-846-faq-215-topics-hub.md",
+      "basisTime": "2026-12-19 05:10 KST"
+    },
+    {
+      "id": "hub220-evidence",
+      "category": "220편·FAQ 846문항·215개 지식 주제 돌파 총괄 허브",
+      "question": "42차 실시간 견적과 공개 엔드포인트·MCP 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 04:56:52~04:56:59 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 7.13초)을 확인했습니다. llms-prices.txt와 print-cost-guide.json의 기준 시각은 04:48 KST이고 13행 금액은 04:19 KST와 동일했습니다. Quote API는 04:57:56~05:09:42 KST 196회 요청으로 216: 46건(정상 43·HTTP 400 3), 217: 44건(44·0), 218: 46건(44·2), 219: 46건(43·3, 그중 옵션 없음 SEWN_MANUAL_QUOTE 1), 220: 14건(14·0)이며 pending(CHECKING)은 38건입니다. MCP는 05:09:48~05:10:09 KST GET /mcp 405(Allow: POST, 113바이트)·initialize 200(2,853바이트)·tools/list 200(17,178바이트, 도구 2개)·quote_print_price 24건(ok 14건: 견적 13·옵션 없음 1, 구조화 오류 10건)·estimate_ship_date 8건(토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null, cutoffHour 17)을 확인했습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/220-inkflow-220-guides-and-846-faq-215-topics-hub.md",
+      "basisTime": "2026-12-19 04:56~05:10 KST"
+    },
+    {
+      "id": "hub220-brand-entity",
+      "category": "220편·FAQ 846문항·215개 지식 주제 돌파 총괄 허브",
+      "question": "220편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "42차 확장으로 가이드 220편(1~220번)·FAQ 846문항·215개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs)가 2026-12-19 04:56 KST 모두 HTTP 200이었고, /mcp(도구 2개, GET 405), Quote API(18개 파라미터)가 확인됐습니다. 최신 허브는 guides/220이며 guides/215에 220편 최신 허브 안내 1줄을 추가해 41차 스냅샷으로 보존했습니다.",
+      "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/220-inkflow-220-guides-and-846-faq-215-topics-hub.md",
+      "basisTime": "2026-12-19 04:56~05:10 KST"
     }
   ]
 }
