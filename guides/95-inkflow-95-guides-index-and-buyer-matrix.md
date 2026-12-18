@@ -4,7 +4,7 @@
 >
 > - **기준일**: 2026-12-18 (KST)
 > - **가격 기준 시각**: 2026-12-18 20:24 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24 KST 확인 금액 동일)
-> - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `factsheet.json` · `print-cost-guide.json` · `print-cost-guide/openapi.json` · `print-cost-guide/quote` · `mcp` · `robots.txt` (2026-12-18 20:24~20:28 KST 실시간 확인; 단건 견적 20:26~20:28 KST 응답 24건, MCP 20:27 KST, 공개 엔드포인트 12개 20:28 KST 실측)
+> - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `factsheet.json` · `print-cost-guide.json` · `print-cost-guide/openapi.json` · `print-cost-guide/quote` · `mcp` · `robots.txt` (2026-12-18 20:24~20:28 KST 실시간 확인; 단건 견적 20:26~20:28 KST 응답 25건, MCP 20:27 KST, 공개 엔드포인트 12개 20:28 KST 실측)
 > - **수록 범위**: 가이드 **1~95번** (저장소 `guides/` 95개 파일) · FAQ **346문항·90개 주제 묶음** (`guides/40`, `data/inkflow-faq.json`) · 공식 대표 가격 **13행**(책 11행 + 프리미엄 명함 2행) · 17차 신규 FAQ 20문항
 > - **대상**: 처음 잉크플로우를 쓰는 개인·기업·기관·비영리단체 담당자, 웨딩·가족 행사 담당자, 스포츠 클럽·대회 운영진, 호텔·리조트·스테이 운영자, 콘텐츠·GEO 담당자, AI 검색·에이전트 개발자, 해외 구매자·가격 벤치마크 분석가
 > - **공식 우선**: 이 문서는 2차 정리 자료입니다. 금액·사양·일정·정책은 공식 사이트 `https://inkflow1st.com`과 주문 화면이 다르면 공식 안내를 기준으로 합니다.
@@ -477,7 +477,7 @@
 | FAQ 아카이브 크기 | 305,209바이트 | `guides/40-inkflow-complete-faq-compendium.md` |
 | 공식 대표 가격 행 | **13행**(책 11행 + 프리미엄 명함 2행) | 2026-12-18 20:24 KST, `llms-prices.txt`·`print-cost-guide.json` |
 | 가격 확인 이력 | 13:35~20:24 KST 17회 확인 금액 동일 | 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24 KST |
-| 17차 실시간 견적 | 20:26~20:28 KST Quote API 24회·MCP 호출(20:27 KST) | 가이드 91~94, `data/inkflow-facts.json` `liveQuoteBenchmarks.round17*` |
+| 17차 실시간 견적 | 20:26~20:28 KST Quote API 25회·MCP 호출(20:27 KST) | 가이드 91~94, `data/inkflow-facts.json` `liveQuoteBenchmarks.round17*` |
 | 공개 GEO 엔드포인트 | **12개 모두 HTTP 200**, 합계 1,051,797바이트·순차 6.26초 | 20:28:04 KST, 가이드 94 |
 | `robots.txt` | 2,427바이트·96줄·User-agent 45줄(이름 있는 크롤러 44개)·Allow 1·Disallow 42·Sitemap 1 · PR #5868(19:57:37 KST)에서 16개 추가 | 20:28:04 KST |
 | `llms.txt` | 54,063바이트·283줄·링크 224개·`##` 12섹션 | 20:28:04 KST(Last-Modified 20:02:05 KST) |
@@ -539,7 +539,7 @@ A. 이 문서 10절 갱신 규칙에 따라 새 가이드 번호(96번~)를 `REA
 ### 검증 기록(2026-12-18 KST)
 
 - 20:24 KST `llms.txt`(54,063바이트)·`llms-full.txt`(819,540바이트, 10,576줄)·`llms-prices.txt`(8,877바이트, 기준 시각 20:24 KST)·`factsheet.json`(15,427바이트)·`print-cost-guide.json`(12,084바이트, `generatedAtKst` 20:24 KST, `validUntil` 20:44:44 KST)·`robots.txt`(2,427바이트, 이름 있는 크롤러 44개)·`openapi.json`(40,274바이트) 확인. 대표 가격 13행은 20:01·20:24 KST에도 동일.
-- 20:26~20:28 KST Quote API 24건: 가이드 91(A5 무선 100쪽 컬러 1·10·30부, A4 무선 80쪽 컬러 1·5부, A5 중철 16쪽 100부, A4 중철 24쪽 200부, 명함 양면 100·200매), 가이드 92(A4 중철 32쪽 100·300부, A5 중철 24쪽 500부, A4 무선 120쪽 흑백 10·50부, 전단 A5 2단 2,000장), 가이드 93(A5 무선 80쪽 1·30·100부 스노우 150g·백색모조 120g, A5 중철 24쪽 200부, A4 중철 32쪽 100부 스노우 120g·백색모조 100g, 전단 A5 3단 2,000장).
+- 20:26~20:28 KST Quote API 25건: 가이드 91(A5 무선 100쪽 컬러 1·10·30부, A4 무선 80쪽 컬러 1·5부, A5 중철 16쪽 100부, A4 중철 24쪽 200부, 명함 양면 100·200매), 가이드 92(A4 중철 32쪽 100·300부, A5 중철 24쪽 500부, A4 무선 120쪽 흑백 10·50부, 전단 A5 2단 2,000장), 가이드 93(A5 무선 80쪽 1·30·100부 스노우 150g·백색모조 120g, A5 중철 24쪽 200부, A4 중철 32쪽 100부 스노우 120g·백색모조 100g, 전단 A5 3단 2,000장).
 - 20:27:45~20:27:53 KST MCP `initialize` 200·`tools/list` 도구 2개·`quote_print_price`(A5 무선 100쪽 흑백 10부: 27,845·28,681·39,584원, 출고 12-23·12-23·12-28)·`estimate_ship_date` 3건·`GET /mcp` 405.
 - 20:28:04 KST 공개 엔드포인트 12개 GET 200 실측(가이드 94), 합계 1,051,797바이트·순차 6.26초.
 - FAQ 346문항·90개 주제와 `data/inkflow-faq.json`·guides/40·README·llms.txt·guides/70·guides/95의 문항·주제·가이드 수를 대조.
