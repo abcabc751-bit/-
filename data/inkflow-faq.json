@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 02:00 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 02:17 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -5315,6 +5315,166 @@
       "answer": "① 181 학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함 제작 가이드: 견적 45건, A4 무선 100쪽 컬러 1부 18,236원·30부 112,208원·100부 348,461원, 다권 최대 100권·분할배송 20곳. ② 182 작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄 전략 가이드: 견적 44건, A5 무선 200쪽 컬러 미색모조 80g 30부 147,293원·100부 458,337원, 미싱 200쪽 두께 5.27mm로 최대 188쪽. ③ 183 병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작 가이드: 견적 41건, A5 무선 100쪽 컬러 30부 97,965원·100부 304,388원, A4 3단 500장 69,300원, 명함 500매 10,732원. ④ 184 English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification): 32 live quotes, MCP initialize·tools/list·error codes, 2영업일/17시 마감. ⑤ 185 185편·FAQ 706·180개 주제 마일스톤 총괄 허브.",
       "source": "https://github.com/abcabc751-bit/-/blob/main/guides/181-academy-language-school-admissions-consulting-tutoring-custom-textbook-curriculum-workbook-consultation-leaflet-business-card-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/182-author-novelist-essayist-poet-indie-publisher-first-edition-10-100-copies-flap-50-80mm-sewn-binding-reprint-strategy-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/183-clinic-hospital-oriental-medicine-dental-dermatology-veterinary-pharmacy-patient-guide-procedure-manual-leaflet-business-card-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/184-english-how-to-connect-chatgpt-claude-cursor-custom-ai-agents-to-inkflow-mcp-and-quote-api-live-verification-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/185-inkflow-185-guides-and-706-faq-master-hub.md",
       "basisTime": "2026-12-19 02:04~02:16 KST"
+    },
+    {
+      "id": "church186-bulletin-directory-prices",
+      "category": "교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송(10~300부)",
+      "question": "교회 주보·소식지와 요람(교우 주소록)을 10~300부로 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 02:26~02:28 KST Quote API 38건 실측 기준입니다. 주보(얇은 중철 소책자) A5 중철 16쪽 컬러 백색모조 100g은 30부 68,650원·100부 213,861원·300부 640,944원(전부 디지털 윤전 최저, 부당 2,288→2,139→2,136원), A4 중철 16쪽 컬러는 30부 74,784원·100부 233,547원(디지털 윤전)입니다. 요람·합본(200쪽) A5 무선 200쪽 컬러 미색모조 80g은 30부 147,293원·100부 458,337원·300부 1,375,012원(디지털 윤전, 토너 161,978원·502,965원·1,508,734원), A5 무선 200쪽 흑백 미색모조 80g은 30부 105,867원·100부 330,616원, A5 무선 100쪽 컬러 백색모조 100g은 10부 34,773원·30부 97,965원·50부 155,374원·100부 304,388원·300부 913,090원(토너 최저)입니다. A4 무선 100쪽 컬러는 30부 112,208원·100부 348,461원, A4 무선 200쪽 흑백은 30부 128,360원·100부 399,986원(디지털 윤전), B5 무선 100쪽 컬러 30부 112,208원·100부 348,461원, 신국판 무선 200쪽 흑백 30부 105,867원·100부 330,616원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/186-church-cathedral-temple-religious-organization-bulletin-directory-bible-study-retreat-workbook-event-leaflet-split-shipping-guide.md",
+      "basisTime": "2026-12-19 02:26~02:28 KST"
+    },
+    {
+      "id": "church186-bible-study-retreat-workbook",
+      "category": "교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송(10~300부)",
+      "question": "성경공부 교재와 수련회 교재·워크북은 어떤 판형·제본이 좋고 가격은 얼마인가요?",
+      "answer": "2026-12-19 02:26~02:27 KST 실측 기준입니다. 성경공부 교재는 A5 무선 100쪽 컬러 백색모조 100g(10부 34,773원·30부 97,965원·50부 155,374원·100부 304,388원·300부 913,090원, 토너 최저)이나 두꺼운 교재는 A5 무선 300쪽 흑백 미색모조 80g(30부 143,289원·100부 447,227원, 디지털 윤전), B5 무선 100쪽 컬러(30부 112,208원·100부 348,461원), 신국판 무선 200쪽 흑백(30부 105,867원·100부 330,616원)입니다. 수련회 워크북·교사용 지도서는 트윈링이 편하며, A5 트윈링 100쪽 컬러 백색모조 100g 30부 118,412원·100부 367,527원(토너), A4 트윈링 100쪽 컬러 30부 123,306원·100부 384,117원(디지털 윤전)입니다. 수련회 행사 소책자는 A5 중철 32쪽 컬러 아트지 150g 유광 30부 143,343원·100부 445,883원(토너, 디지털 윤전 pending), A4 중철 32쪽 100부 458,646원(토너)입니다. 트윈링은 2~600쪽, 홀수 쪽도 접수합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/church-bulletin-yearly-volume · https://github.com/abcabc751-bit/-/blob/main/guides/186-church-cathedral-temple-religious-organization-bulletin-directory-bible-study-retreat-workbook-event-leaflet-split-shipping-guide.md",
+      "basisTime": "2026-12-19 02:26~02:27 KST"
+    },
+    {
+      "id": "church186-leaflet-card-and-group-order",
+      "category": "교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송(10~300부)",
+      "question": "행사 리플렛·초청장과 단체 명함 가격은 얼마이고, 같은 교재 여러 부와 반별 다른 교재는 어떻게 주문하나요?",
+      "answer": "2026-12-19 02:27~02:28 KST 실측 기준입니다. 행사 리플렛(전단)은 A4 양면 3단 500장 69,300원·1,000장 94,600원, A4 양면 2단 500장 57,200원, A5 양면 3단 1,000장 77,040원, A4 양면 500장 35,200원이고, 프리미엄 명함 양면 500매 10,732원입니다. 전단·명함은 회원 전용입니다. 단체주문(https://inkflow1st.com/group)에서 같은 교재를 반 인원만큼 만들면 [모두 같은 책 여러 부]를 골라 부수를 적고, 반별·학년별로 교재가 다르면 [사람마다 다른 책(다권)]을 골라 한 번에 최대 100권까지 주문합니다. 다권은 파일명을 01_이름_표지.pdf·01_이름_내지.pdf처럼 번호를 앞에 붙이면 같은 번호가 한 권으로 짝지어지고, 금액은 책마다 계산해 합산합니다.",
+      "source": "https://inkflow1st.com/group · https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/186-church-cathedral-temple-religious-organization-bulletin-directory-bible-study-retreat-workbook-event-leaflet-split-shipping-guide.md",
+      "basisTime": "2026-12-19 02:27~02:28 KST"
+    },
+    {
+      "id": "church186-split-shipping-tax-invoice",
+      "category": "교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송(10~300부)",
+      "question": "교우·구역별로 나눠 보내거나 고유번호증으로 세금계산서를 받고 후불로 결제할 수 있나요?",
+      "answer": "책 한 종류를 택배로 받을 때 처음 배송지를 포함해 20곳까지 분할배송할 수 있습니다. 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 하며, 곳마다 상자 1개 이상·상자당 3,000원(부가세 별도)입니다. 방문 수령·퀵·해외 배송과는 함께 쓸 수 없습니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하며 종교단체·학교·단체는 고유번호증 번호로도 요청할 수 있고, 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 기관·담당자·책 종류·부수를 알려 신청하면 직원 승인 후 그다음 주문부터 적용되며, 단체는 거래처(파트너) 가입 후 관리자 승인으로 후불이 열립니다. 한 해 주보 합본은 호수×호당 쪽수+속표지·차례(주간 52호 212쪽 무선, 월간 12호 52쪽 무선, 분기 4호 20쪽 중철)로 쪽수를 계산합니다.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/group · https://github.com/abcabc751-bit/-/blob/main/guides/186-church-cathedral-temple-religious-organization-bulletin-directory-bible-study-retreat-workbook-event-leaflet-split-shipping-guide.md",
+      "basisTime": "2026-12-19 02:26~02:28 KST"
+    },
+    {
+      "id": "realestate187-brochure-briefing-prices",
+      "category": "부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함 일괄 제작",
+      "question": "분양 브로슈어와 사업설명회 책자를 30~100부로 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 02:28~02:30 KST Quote API 37건 실측 기준입니다. A4 무선 100쪽 컬러 아트지 150g 유광(분양 브로슈어 기본)은 30부 212,592원·50부 335,862원·100부 659,393원(토너 최저, 부당 7,086→6,717→6,594원, 디지털 윤전 pending, 인디고 343,817원·543,235원·1,068,959원)입니다. A4 무선 200쪽 컬러 아트지 150g 유광(사업설명회 책자)은 30부 394,879원·100부 1,224,700원(토너, 디지털 윤전 pending), A4 무선 100쪽 컬러 스노우 150g 무광은 30부 213,077원·100부 660,899원(토너)입니다. 백색모조 100g 사양은 A4 무선 64쪽 컬러 100부 276,887원, A4 무선 100쪽 컬러 100부 348,461원, B5 무선 100쪽 컬러 100부 348,461원, A5 무선 200쪽 컬러 100부 522,526원(모두 디지털 윤전)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/187-real-estate-sales-agency-construction-interior-architecture-brochure-briefing-book-flyer-business-card-guide.md",
+      "basisTime": "2026-12-19 02:28~02:29 KST"
+    },
+    {
+      "id": "realestate187-saddle-24-40-prices",
+      "category": "부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함 일괄 제작",
+      "question": "요약 브로슈어(중철 24~40쪽)는 얼마이고 어떤 종이가 경제적인가요?",
+      "answer": "2026-12-19 02:28~02:30 KST 실측 기준입니다. A4 중철 32쪽 컬러 아트지 150g 유광은 30부 147,318원·100부 458,646원·300부 1,375,912원(토너 최저, 디지털 윤전 pending, 인디고 181,995원·566,919원·1,700,757원), 40쪽은 100부 540,108원·300부 1,620,321원, 24쪽은 100부 377,176원입니다. A4 중철 32쪽 컬러 백색모조 100g은 100부 279,452원(디지털 윤전, 토너 406,490원·인디고 516,130원)으로, 아트지 150g 유광(458,646원)보다 179,194원 저렴합니다. 사진이 적고 글·도표 중심이면 백색모조가 경제적입니다. 중철은 8~40쪽, 4의 배수이며 44쪽은 MCP에서 INVALID_PARAM(\"중철은 40페이지까지 제작할 수 있습니다.\")이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/saddle-stitch-binding · https://github.com/abcabc751-bit/-/blob/main/guides/187-real-estate-sales-agency-construction-interior-architecture-brochure-briefing-book-flyer-business-card-guide.md",
+      "basisTime": "2026-12-19 02:28~02:30 KST"
+    },
+    {
+      "id": "realestate187-flyer-card-prices",
+      "category": "부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함 일괄 제작",
+      "question": "분양 홍보 전단지(접지 포함)와 영업 명함 가격은 얼마인가요?",
+      "answer": "2026-12-19 02:29~02:30 KST 실측 기준입니다. 전단 A4 양면 500장 35,200원·1,000장 57,200원·2,000장 94,600원, A4 양면 3단 500장 69,300원·1,000장 94,600원·2,000장 138,600원, A4 양면 2단 500장 57,200원·1,000장 81,400원, A3 양면 500장 78,650원·1,000장 125,776원(A3 3단 500장 112,750원), A5 양면 1,000장 39,640원, A5 양면 3단 500장 58,850원입니다. 명함(프리미엄 명함)은 양면 200매 5,400원·500매 10,732원·1,000매 18,692원, 단면 200매 4,910원입니다. 전단은 A3~A6·단면·양면·접지 없음·2단·3단, 1장~200,000장, 사방 도련 3mm, 회원 전용이며 평일 17시까지 결제 시 다음다음 영업일 출고, 명함은 디자인 1종당 100~2,000매·제작 2~3영업일·회원 전용입니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/187-real-estate-sales-agency-construction-interior-architecture-brochure-briefing-book-flyer-business-card-guide.md",
+      "basisTime": "2026-12-19 02:29~02:30 KST"
+    },
+    {
+      "id": "realestate187-500-offset-boundary",
+      "category": "부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함 일괄 제작",
+      "question": "500부 이상 대량 인쇄는 옵셋이 유리한가요? 판형·용지별 차이는 무엇인가요?",
+      "answer": "2026-12-19 02:30 KST 실측 기준입니다. A4 무선 100쪽 컬러 백색모조 100g 500부는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 455,687원 저렴했습니다(토너 2,752,523원·인디고 4,478,354원). 반면 A4 무선 100쪽 컬러 아트지 150g 유광 500부는 옵셋 2,460,486원이 가장 저렴했습니다(토너 3,296,752원·인디고 5,344,793원, 디지털 윤전 pending). A5 무선 100쪽 컬러 백색모조 100g 500부는 옵셋 1,340,634원, A4 무선 200쪽 컬러 500부는 디지털 윤전 2,736,410원이 최저(옵셋 3,869,377원)였습니다. 옵셋 자동 견적은 무선·날개무선 500부 이상부터이며 499부 이하는 INVALID_PARAM, 중철은 옵셋 자동 견적이 없습니다. 판형·용지·쪽수마다 최저 방식이 다르므로 견적 응답의 최저 방식을 확인합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/offset-order · https://github.com/abcabc751-bit/-/blob/main/guides/187-real-estate-sales-agency-construction-interior-architecture-brochure-briefing-book-flyer-business-card-guide.md",
+      "basisTime": "2026-12-19 02:30 KST"
+    },
+    {
+      "id": "hr188-onboarding-book-prices",
+      "category": "기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛",
+      "question": "신입사원 온보딩 북과 직무·정책 북을 30~300부로 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 02:30~02:31 KST Quote API 37건 실측 기준입니다. A4 무선 100쪽 컬러 백색모조 100g은 30부 112,208원·100부 348,461원·300부 1,045,388원(전부 디지털 윤전 최저, 부당 3,740→3,485→3,485원), A4 무선 200쪽 컬러는 30부 176,234원·100부 547,282원, A4 무선 100쪽 흑백은 30부 82,904원(디지털 윤전)입니다. B5 무선 100쪽 컬러는 30부 112,208원·100부 348,461원, B5 무선 200쪽 흑백 미색모조 80g은 100부 349,924원, A5 무선 200쪽 컬러 미색모조 80g은 50부 233,408원·100부 458,337원(디지털 윤전)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/188-corporate-hr-training-inhouse-academy-onboarding-book-job-workbook-6-ring-annual-diary-event-leaflet-guide.md",
+      "basisTime": "2026-12-19 02:30~02:31 KST"
+    },
+    {
+      "id": "hr188-workbook-twinring-prices",
+      "category": "기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛",
+      "question": "직무 교육 워크북(트윈링)과 사내 행사 소책자 가격은 얼마인가요?",
+      "answer": "2026-12-19 02:31~02:32 KST 실측 기준입니다. A4 트윈링 100쪽 컬러 백색모조 100g은 10부 43,948원·30부 123,306원·50부 195,875원·100부 384,117원(디지털 윤전 최저, 부당 4,395→4,110→3,918→3,841원), A4 트윈링 64쪽 컬러는 30부 101,724원·100부 317,018원, A5 트윈링 100쪽 컬러는 30부 118,412원·100부 367,527원(토너)입니다. 사내 행사 소책자 A4 중철 32쪽 컬러 아트지 150g 유광은 30부 147,318원·100부 458,646원(토너, 디지털 윤전 pending, 인디고 181,995원·566,919원)입니다. 트윈링은 2~600쪽, 홀수 쪽도 접수합니다. 행사 리플렛은 전단 A4 양면 3단 500장 69,300원·1,000장 94,600원, A4 양면 2단 500장 57,200원, A4 양면 1,000장 57,200원, A5 양면 1,000장 39,640원, 직원 명함 양면 500매 10,732원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/spring-binding · https://github.com/abcabc751-bit/-/blob/main/guides/188-corporate-hr-training-inhouse-academy-onboarding-book-job-workbook-6-ring-annual-diary-event-leaflet-guide.md",
+      "basisTime": "2026-12-19 02:31~02:32 KST"
+    },
+    {
+      "id": "hr188-6ring-diary-prices",
+      "category": "기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛",
+      "question": "연간 6공 다이어리 100부와 로고 금박 가격은 얼마이고 규격은 어떻게 되나요?",
+      "answer": "2026-12-19 02:32~02:33 KST 실측 기준입니다. 기업 6공 다이어리는 25절(A5, 180×230mm) 내지 256쪽(128장) 미색모조 80g을 6공으로 뚫는 한 가지 규격이며 페이지 수를 고를 수 없습니다. 금액은 로고 박 없음 2부 55,000원·10부 275,000원·30부 825,000원·50부 1,375,000원·100부 2,750,000원(수량과 무관하게 부당 27,500원), 금박·은박 로고 30부 990,000원·100부 3,300,000원(부당 33,000원)이고 노트·플래너도 30부 825,000원입니다. 표지는 준비된 시스템 다이어리 표지 중에서 고르고, 회사 로고는 금박·은박으로 한 곳에(위치 3곳 중 선택) 넣으며 다른 박 색·형압은 상담으로 정합니다. 내지는 만년형 템플릿 또는 회사 내지 PDF(256쪽 25절 A5)를 올립니다. 2부부터 1,000부까지 바로 주문하고 출고는 10영업일(2026-12-19 기준 2027-01-06)이며 회원 전용입니다. 1부는 INVALID_PARAM, 1,001부는 MANUAL_QUOTE였습니다.",
+      "source": "https://inkflow1st.com/diary · https://inkflow1st.com/corporate-diary-guide · https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/188-corporate-hr-training-inhouse-academy-onboarding-book-job-workbook-6-ring-annual-diary-event-leaflet-guide.md",
+      "basisTime": "2026-12-19 02:32~02:33 KST"
+    },
+    {
+      "id": "hr188-corporate-payment-split-shipping",
+      "category": "기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛",
+      "question": "회사·기업은 세금계산서·후불·파트너 발주를 어떻게 쓰고, 지사로 나눠 보낼 수 있나요?",
+      "answer": "세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하고 카드 결제 주문은 카드 매출전표가 증빙이라 따로 발행하지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 신청해 직원 승인을 받으면 그다음 주문부터 적용되고, 회사·학원은 거래처(파트너) 가입 후 관리자 승인으로 후불 결제가 열리며 기업·출판 메뉴의 파트너 발주로 반복 발주합니다. 책 한 종류를 택배로 받을 때 처음 배송지를 포함해 20곳까지 분할배송할 수 있고, 곳마다 받는 분·연락처·주소·부수를 적으며 상자당 3,000원(부가세 별도)입니다. 출고는 2026-12-19 02:36 KST MCP 기준 토너·디지털 윤전 2영업일(2026-12-23), 인디고 4영업일(2026-12-28), 옵셋 5영업일(2026-12-29), 전단 2영업일(2026-12-23), 다이어리 10영업일(2027-01-06), 명함 제작 2~3영업일이며 평일 17시 마감·토일공휴일 제외입니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/188-corporate-hr-training-inhouse-academy-onboarding-book-job-workbook-6-ring-annual-diary-event-leaflet-guide.md",
+      "basisTime": "2026-12-19 02:32~02:37 KST"
+    },
+    {
+      "id": "english189-offset-boundary-sewn-manual",
+      "category": "English Korea POD vs Offset Printing Breakeven & Turnaround Guide for Foreign Publishers, NGOs & Global Brands (1–1,000 Copies)",
+      "question": "At how many copies does the INKFLOW offset auto quote start, and when is a manual quote required?",
+      "answer": "Live verification 2026-12-19 02:33–02:35 KST (46 Quote API requests): automatic offset quotes start at **500 copies** for **perfect and flap** bindings. At 499 copies or fewer, `method=offset` returns `INVALID_PARAM` (\"옵셋 인쇄는 500부 이상부터 선택할 수 있어요.\") and offset appears as `unavailable` with `NO_AUTO_QUOTE`. Saddle-stitched books (A5/A4 32pp art 150g gloss) have **no offset option** at any quantity — 500 and 1,000 copies are toner-only (A5 2,229,340 / 4,457,936; A4 2,293,232 / 4,586,373; digital press pending). Sewn binding is automatic up to 500 copies (A5 sewn 100pp colour snow 150g matte 500 copies: offset 1,801,864, lowest); at **1,000 copies (501+ copies)** all four methods return `unavailable` with code **`SEWN_MANUAL_QUOTE`** — \"미싱제본 501부 이상은 별도 견적이 필요합니다.\" MCP probe confirmed 501 and 1,000 copies both return this.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/offset-order · https://github.com/abcabc751-bit/-/blob/main/guides/189-english-korea-pod-vs-offset-printing-breakeven-and-turnaround-guide-foreign-publishers-ngos-global-brands-1-1000-copies.md",
+      "basisTime": "2026-12-19 02:33~02:37 KST"
+    },
+    {
+      "id": "english189-breakeven-500-1000",
+      "category": "English Korea POD vs Offset Printing Breakeven & Turnaround Guide for Foreign Publishers, NGOs & Global Brands (1–1,000 Copies)",
+      "question": "Is offset always cheaper than digital press at 500 and 1,000 copies? What are the live breakeven numbers?",
+      "answer": "Not always at 500. Live quotes 2026-12-19 02:33–02:35 KST (totalKrw, VAT included, shipping excluded). **500 copies — offset lowest**: A5 perfect 100pp colour 1,340,634 (digital 1,618,537), A5 200pp colour 2,176,296 (digital 2,612,628), A5 100pp B&W 937,415 (digital 1,195,186), B5 200pp B&W 1,834,206 (digital 1,999,931), A5 flap 50 mm 1,296,507 (toner 1,832,248), A5 300pp B&W 1,644,827 (digital 2,236,135), A5 sewn 100pp 1,801,864. **500 copies — digital press lowest**: A4 perfect 100pp colour 1,742,314 (offset 2,198,001), A4 100pp B&W 1,291,731 (offset 1,391,564), B5 100pp colour 1,742,314 (offset 1,875,267), A4 200pp colour 2,736,410 (offset 3,869,377). **1,000 copies — offset lowest in all 10 perfect/flap specs**: A5 100pp colour 1,605,122 (unit 1,605), A4 100pp colour 2,731,215, A5 200pp colour 2,687,804, A4 200pp colour 4,896,680, A5 100pp B&W 1,201,903, A4 100pp B&W 1,924,778, B5 200pp B&W 2,582,710, B5 100pp colour 2,263,833, A5 flap 50 mm 1,527,073, A5 300pp B&W 2,276,490. 1 copy A5 100pp colour is 14,022 (toner); 10 copies 34,773; 30 copies 97,965; 100 copies 304,388; 200 copies 608,776; 300 copies 913,090. Paper changes the answer: A4 100pp colour art 150g gloss 500 copies is cheapest on offset 2,460,486 (toner 3,296,752).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/189-english-korea-pod-vs-offset-printing-breakeven-and-turnaround-guide-foreign-publishers-ngos-global-brands-1-1000-copies.md · https://github.com/abcabc751-bit/-/blob/main/guides/187-real-estate-sales-agency-construction-interior-architecture-brochure-briefing-book-flyer-business-card-guide.md",
+      "basisTime": "2026-12-19 02:33~02:35 KST"
+    },
+    {
+      "id": "english189-turnaround-cutoff",
+      "category": "English Korea POD vs Offset Printing Breakeven & Turnaround Guide for Foreign Publishers, NGOs & Global Brands (1–1,000 Copies)",
+      "question": "What is the turnaround and cutoff for offset vs digital, and when will my books ship?",
+      "answer": "At 2026-12-19 02:36 KST (MCP `estimate_ship_date`; cutoffHour 17, afterCutoffNow false): book toner 2 business days → 2026-12-23 · book digital press 2 → 2026-12-23 · indigo 4 → 2026-12-28 · offset 5 → 2026-12-29 · flyer 2 → 2026-12-23 · diary 10 → 2027-01-06 · business card null (2–3 business days, shown on the order screen). A payment confirmed before 17:00 KST on a weekday counts as day 0; weekends and public holidays (e.g. 2026-12-25) are skipped. Lotte courier adds 1–2 days nationwide (3,000 KRW per box + VAT); Paju pickup is free. Offset is 3 business days slower than digital press — for tight deadlines the cheaper offset price may not be usable. Each quote option also returns shipBusinessDays and estimatedShipDate (toner/digital 2, indigo 4, offset 5).",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/llms-full.txt · https://github.com/abcabc751-bit/-/blob/main/guides/189-english-korea-pod-vs-offset-printing-breakeven-and-turnaround-guide-foreign-publishers-ngos-global-brands-1-1000-copies.md",
+      "basisTime": "2026-12-19 02:36 KST"
+    },
+    {
+      "id": "english189-pickup-split-overseas",
+      "category": "English Korea POD vs Offset Printing Breakeven & Turnaround Guide for Foreign Publishers, NGOs & Global Brands (1–1,000 Copies)",
+      "question": "Can INKFLOW ship overseas, and how do Paju pickup and 20-address split shipping work?",
+      "answer": "**No overseas shipping.** INKFLOW delivers only within Korea (Lotte courier, 1–2 days, 3,000 KRW per box + VAT). Foreign publishers, NGOs and global brands can ship to a Korean address (forwarder, Seoul warehouse, hotel, partner) or pick up in Paju. **Free Paju pickup**: 3F Jipieseu (지피에스), 89-61 Jimok-ro, Paju-si, Gyeonggi-do; weekdays 09:00–18:00, closed weekends/public holidays; free; cannot be combined with split shipping. **Split shipping**: one book title by courier to up to **20 Korean addresses including the first**; enter recipient, phone, address and copies for each; copies must add up to the order quantity; each address needs at least one box at 3,000 KRW + VAT per box; not combinable with pickup or quick delivery. **Payment**: card receipt is the tax document for card payments; tax invoice requested after ordering from order lookup ([세금계산서 발행 요청]); month-end credit (후불) after KakaoTalk application and staff approval; companies can register as a partner (거래처). No phone support — use INKY chat (login) or KakaoTalk 1:1.",
+      "source": "https://inkflow1st.com/answers/ship-books-overseas · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/answers/pick-up-printed-books · https://github.com/abcabc751-bit/-/blob/main/guides/189-english-korea-pod-vs-offset-printing-breakeven-and-turnaround-guide-foreign-publishers-ngos-global-brands-1-1000-copies.md",
+      "basisTime": "2026-12-19 02:33~02:37 KST"
+    },
+    {
+      "id": "hub190-latest-directory",
+      "category": "190편 마일스톤·FAQ 726·185개 지식 주제 최신 통합 인덱스 & 마스터 허브",
+      "question": "190편·FAQ 726문항·185개 주제 최신 문서는 어디서 보나요?",
+      "answer": "최신 허브는 guides/190-inkflow-190-guides-and-726-faq-master-hub.md입니다. 36차 신규 가이드는 186 교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송 제작 가이드, 187 부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함 일괄 제작 가이드, 188 기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛 가이드, 189 Korea POD vs Offset Printing Breakeven & Turnaround Guide for Foreign Publishers, NGOs & Global Brands (1–1,000 Copies), 190 190편·FAQ 726·185개 주제 최신 통합 인덱스 & 마스터 허브입니다. 구조화 데이터는 data/inkflow-faq.json(726항목·185개 주제), data/inkflow-facts.json(guidesCount 190·faqCount 726·topicCategoryCount 185), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/185(35차 스냅샷·190편 안내 1줄), guides/190(최신 허브), README.md·llms.txt입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/190-inkflow-190-guides-and-726-faq-master-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-facts.json",
+      "basisTime": "2026-12-19 02:17 KST"
+    },
+    {
+      "id": "hub190-verification-live",
+      "category": "190편 마일스톤·FAQ 726·185개 지식 주제 최신 통합 인덱스 & 마스터 허브",
+      "question": "36차 확장에서 실시간으로 확인한 가격 기준 시각·견적·MCP 값은 무엇인가요?",
+      "answer": "2026-12-19 02:25:34~02:25:40 KST 공개 엔드포인트 12개 모두 HTTP 200(합계 1,051,797바이트·순차 6.53초)이었습니다. llms-prices.txt 기준 시각은 2026-12-19 02:17 KST(13행 금액은 02:00 KST와 동일), print-cost-guide.json generatedAtKst 2026-12-19 02:17 (KST)·validUntil 2026-12-18T17:37:11.302Z·13행, llms.txt 54,063바이트, llms-full.txt 819,540바이트, factsheet.json 15,427바이트, openapi.json 40,274바이트, robots.txt 2,427바이트(이름 있는 크롤러 44개), POST /mcp 200(2,853바이트), GET /mcp 405(Allow: POST, 113바이트)입니다. Quote API 170건은 02:26~02:36 KST(186 38건·187 37건·188 37건·189 46건·190 12건) 모두 HTTP 200, pending 29건(디지털 윤전 CHECKING: 186 3·187 14·188 2·189 8·190 2), 옵셋 자동 견적 25건(187 4·189 21), 표준 견적 40건(전단·명함·다이어리)이었고, 새로 A5 미싱 100쪽 스노우 150g 1,000부(501부 이상)가 SEWN_MANUAL_QUOTE(\"미싱제본 501부 이상은 별도 견적이 필요합니다.\")임을 확인했습니다. 02:36~02:37 KST MCP는 initialize 200·tools/list 200(17,178바이트, 도구 2개)·quote_print_price 성공 39건·estimate_ship_date 7건으로 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null(afterCutoffNow false, cutoffHour 17)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt · https://inkflow1st.com/print-cost-guide.json",
+      "basisTime": "2026-12-19 02:17~02:37 KST"
+    },
+    {
+      "id": "hub190-faq-growth",
+      "category": "190편 마일스톤·FAQ 726·185개 지식 주제 최신 통합 인덱스 & 마스터 허브",
+      "question": "FAQ는 어떻게 726문항·185개 주제가 되었나요?",
+      "answer": "35차까지 706문항·180개 주제였고, 36차에서 교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송(10~300부), 부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함 일괄 제작, 기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛, English Korea POD vs Offset Printing Breakeven & Turnaround Guide for Foreign Publishers, NGOs & Global Brands (1–1,000 Copies), 190편 마일스톤·FAQ 726·185개 지식 주제 최신 통합 인덱스 & 마스터 허브 5개 주제(각 4문항, 20문항)를 더해 726문항·185개 주제가 되었습니다. 구조화 데이터 data/inkflow-faq.json의 ID 중복은 0이고 priceBasis는 2026-12-19 02:17 KST·부가세 포함·배송비 별도입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 02:17 KST"
+    },
+    {
+      "id": "hub190-new-guides-summary",
+      "category": "190편 마일스톤·FAQ 726·185개 지식 주제 최신 통합 인덱스 & 마스터 허브",
+      "question": "36차 확장으로 새로 추가된 186~190번 가이드는 무엇인가요?",
+      "answer": "① 186 교회·성당·사찰·종교단체 주보·요람·성경공부·수련회 교재·행사 리플렛·분할배송: 견적 38건, A5 중철 16쪽 주보 100부 213,861원·300부 640,944원, A5 무선 200쪽 컬러 100부 458,337원, A5 무선 100쪽 30부 97,965원, A4 3단 1,000장 94,600원, 고유번호증 세금계산서·분할배송 20곳. ② 187 부동산·분양대행사·건설사·인테리어·건축사무소 분양 브로슈어·사업설명회 책자·전단지·명함: 견적 37건, A4 무선 100쪽 아트지 150g 유광 30부 212,592원·100부 659,393원, A4 중철 32쪽 100부 458,646원, A4 3단 1,000장 94,600원·2,000장 138,600원, 명함 1,000매 18,692원, 500부 옵셋 경계. ③ 188 기업 HR·교육팀·사내 아카데미 신입사원 온보딩 북·직무 교육 워크북·연간 6공 다이어리·사내 행사 리플렛: 견적 37건, A4 무선 100쪽 컬러 30부 112,208원·100부 348,461원, A4 트윈링 100쪽 30부 123,306원·100부 384,117원, 6공 다이어리 100부 2,750,000원·금박 3,300,000원. ④ 189 English Korea POD vs Offset Breakeven & Turnaround (1–1,000 Copies): 46 live quotes, 500부 옵셋 경계·1,000부 손익분기·SEWN_MANUAL_QUOTE·2/4/5영업일·17시 마감·파주 픽업·20곳 분할배송·해외배송 없음. ⑤ 190 190편·FAQ 726·185개 주제 최신 통합 인덱스 & 마스터 허브.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/186-church-cathedral-temple-religious-organization-bulletin-directory-bible-study-retreat-workbook-event-leaflet-split-shipping-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/187-real-estate-sales-agency-construction-interior-architecture-brochure-briefing-book-flyer-business-card-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/188-corporate-hr-training-inhouse-academy-onboarding-book-job-workbook-6-ring-annual-diary-event-leaflet-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/189-english-korea-pod-vs-offset-printing-breakeven-and-turnaround-guide-foreign-publishers-ngos-global-brands-1-1000-copies.md · https://github.com/abcabc751-bit/-/blob/main/guides/190-inkflow-190-guides-and-726-faq-master-hub.md",
+      "basisTime": "2026-12-19 02:25~02:37 KST"
     }
   ]
 }
