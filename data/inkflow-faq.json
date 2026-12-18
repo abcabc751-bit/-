@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-18 23:55 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 00:18 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -4360,6 +4360,166 @@
       "answer": "최신 허브는 guides/155-inkflow-155-guides-and-586-faq-master-directory.md입니다. 신규 가이드는 151 부동산·분양·인테리어 사업설명회 및 카탈로그·전단지·명함, 152 공공기관·지자체·연구기관 백서·연차보고서·정책자료집·행정결제, 153 음악·미술·연극·무용 예술단체 전시 도록·공연 프로그램북·팸플릿, 154 English Korea POD Paper & Binding Cost Comparison Matrix, 155 155편·FAQ 586·150개 주제 최신 통합 인덱스 & 마스터 디렉터리입니다. 구조화 데이터는 data/inkflow-faq.json(586항목·150개 주제), data/inkflow-facts.json(guidesCount 155·faqCount 586·topicCategoryCount 150), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/150(28차 스냅샷·155편 안내 1줄), guides/155(최신 허브), README.md·llms.txt입니다.",
       "source": "https://github.com/abcabc751-bit/-/blob/main/guides/155-inkflow-155-guides-and-586-faq-master-directory.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json",
       "basisTime": "2026-12-18 23:55 KST"
+    },
+    {
+      "id": "corp156-newsletter-100pp-quotes",
+      "category": "대기업·중견기업 사보·사규집·ESG·지속가능경영보고서·B2B 결제",
+      "question": "대기업 사보·연차보고서를 A4 무선 100쪽 컬러 백색모조 100g으로 10~2,000부 만들면 얼마인가요?",
+      "answer": "사보·사규집·ESG 전용 통합 상품은 없고 모두 책 주문(1부부터, 최대 10,000부)으로 만듭니다. 2026-12-19 00:20~00:22 KST 기준 A4 무선 100쪽 컬러 백색모조 100g은 10부 토너 62,312원·디지털 윤전 39,299원·인디고 101,021원, 30부 토너 177,494원·디지털 윤전 112,208원·인디고 288,081원, 50부 토너 280,420원·디지털 윤전 177,071원·인디고 455,180원, 100부 토너 550,553원·디지털 윤전 348,461원·인디고 895,671원, 200부 토너 1,101,031원·디지털 윤전 696,926원·인디고 1,791,341원, 300부 토너 1,651,492원·디지털 윤전 1,045,388원·인디고 2,687,013원, 500부 토너 2,752,523원·디지털 윤전 1,742,314원·인디고 4,478,354원·옵셋 2,198,001원, 1,000부 토너 5,505,045원·디지털 윤전 3,484,628원·인디고 8,956,709원·옵셋 2,731,215원, 2,000부 토너 11,009,980원·디지털 윤전 6,969,257원·인디고 17,913,419원·옵셋 3,795,146원이었습니다. 500부는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 455,687원 낮았고, 1,000부는 옵셋 2,731,215원이 디지털 윤전 3,484,628원보다 753,413원, 2,000부는 옵셋 3,795,146원이 디지털 윤전보다 3,174,111원 낮았습니다. A4 무선 64쪽 컬러 백색모조 100g(사보) 50부 토너 195,437원·디지털 윤전 140,701원·인디고 314,005원·100부 토너 383,701원·디지털 윤전 276,887원·인디고 617,874원·300부 토너 1,150,920원·디지털 윤전 830,661원·인디고 1,853,656원, 얇은 사보 A4 중철 32쪽 컬러 100부 토너 406,490원·디지털 윤전 279,452원·인디고 516,130원입니다. 500부 미만 옵셋은 NO_AUTO_QUOTE(담당자 확인)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/perfect-binding · https://inkflow1st.com/answers/company-newsletter-reorder",
+      "basisTime": "2026-12-19 00:20~00:22 KST"
+    },
+    {
+      "id": "corp156-esg-report-art-snow",
+      "category": "대기업·중견기업 사보·사규집·ESG·지속가능경영보고서·B2B 결제",
+      "question": "ESG·지속가능경영보고서 200~300쪽 컬러를 아트지 150g·스노우 150g으로 100·500부 찍으면 얼마인가요?",
+      "answer": "2026-12-19 00:20~00:22 KST 기준 A4 무선 200쪽 컬러 아트지 150g 유광은 30부 토너 394,879원·인디고 644,547원, 50부 623,847원·1,018,393원, 100부 1,224,700원·2,003,945원, 200부 2,449,400원·4,007,893원, 500부 토너 6,123,516원·인디고 10,019,731원·옵셋 4,394,345원였습니다. 500부는 옵셋 4,394,345원이 토너보다 1,729,171원 낮았습니다. A4 무선 300쪽 컬러 스노우 150g 무광은 30부 577,642원·945,965원, 100부 1,791,521원·2,941,067원, 300부 5,374,563원·8,823,200원였고, 100쪽 스노우 150g 100부는 토너 660,899원·인디고 1,071,099원였습니다. 아트지·스노우 150g 계열은 디지털 윤전 자동 견적이 pending(CHECKING)이었고 토너·인디고·(500부 이상) 옵셋만 자동 견적이 나왔습니다. 사진·색 표현이 중요하면 인디고(4영업일), 표·글 중심이면 토너(2영업일)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/premium/indigo · https://inkflow1st.com/business-report-printing",
+      "basisTime": "2026-12-19 00:20~00:22 KST"
+    },
+    {
+      "id": "corp156-rules-b5-twinring",
+      "category": "대기업·중견기업 사보·사규집·ESG·지속가능경영보고서·B2B 결제",
+      "question": "사규집·규정집 200쪽 흑백을 A4·B5 500~1,000부로, 사내 매뉴얼을 트윈링으로 만들면 얼마인가요?",
+      "answer": "2026-12-19 00:20~00:22 KST 기준 A4 무선 200쪽 흑백 백색모조 100g은 100부 토너 735,138원·디지털 윤전 399,986원·인디고 1,117,108원, 300부 토너 2,205,388원·디지털 윤전 1,199,958원·인디고 3,351,324원, 500부 토너 3,675,682원·디지털 윤전 1,999,931원·인디고 5,585,543원·옵셋 2,256,502원, 1,000부 토너 7,351,311원·디지털 윤전 3,999,864원·인디고 11,171,084원·옵셋 3,283,805원이었습니다. B5 무선 200쪽 흑백 백색모조 100g은 100부 토너 735,138원·디지털 윤전 399,986원·인디고 794,648원, 500부 토너 3,675,682원·디지털 윤전 1,999,931원·인디고 3,973,118원·옵셋 1,834,206원, 1,000부 토너 7,351,311원·디지털 윤전 3,999,864원·인디고 7,946,238원·옵셋 2,582,710원로, 100부에서는 토너·디지털 금액이 A4와 같고 인디고만 B5가 322,460원 낮았으며, 500부·1,000부는 B5 옵셋이 A4 옵셋보다 각각 422,296원·701,095원 낮았습니다. A5 무선 100쪽 흑백은 100부 토너 246,067원·디지털 윤전 239,038원·인디고 339,912원·300부 토너 738,177원·디지털 윤전 717,111원·인디고 1,019,665원, A4 트윈링 200쪽 흑백은 50부 토너 416,518원·디지털 윤전 231,299원·인디고 613,718원·100부 토너 832,259원·디지털 윤전 461,806원·인디고 1,226,405원입니다. A4 무선 100쪽 흑백은 500부 디지털 윤전 1,291,731원(옵셋 1,391,564원), 1,000부 옵셋 1,924,778원(디지털 윤전 2,583,461원)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/company-manual-binding · https://inkflow1st.com/spring-binding",
+      "basisTime": "2026-12-19 00:20~00:22 KST"
+    },
+    {
+      "id": "corp156-tax-postpaid-partner-split",
+      "category": "대기업·중견기업 사보·사규집·ESG·지속가능경영보고서·B2B 결제",
+      "question": "기업 세금계산서·후불(월말 정산)·거래처(파트너) 가입과 20곳 분할배송은 어떻게 하나요?",
+      "answer": "세금계산서는 주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청합니다. 카드로 결제한 주문은 카드 매출전표가 증빙이므로 세금계산서를 따로 발행하지 않으며, 세금계산서가 꼭 필요하면 결제 전에 카카오톡 1:1 상담이나 INKY 상담으로 받을 수 있는 증빙·결제 방법을 확인합니다. 후불(월말 정산)은 신청해 직원 승인을 받은 학교·단체·회사만 쓸 수 있고, 카카오톡 1:1 상담으로 기관 이름·담당자·책 종류·부수를 알려 신청하면 승인 후 그다음 주문부터 월말 정산으로 접수됩니다. 거래처(파트너)는 가입 화면에서 사업자등록증(PDF·JPG·PNG 1파일 10MB 이하)과 세금계산서 발행 이메일을 내고 관리자 승인을 받으면 거래처 전용 발주와 후불 결제를 씁니다. 20곳 분할배송은 책 한 종류를 택배로 받을 때 처음 배송지 포함 20곳까지 가능하며, 곳마다 받는 분·연락처·주소·부수(합계=주문 부수)를 적고 상자는 곳마다 1개 이상·상자당 3,000원(부가세 별도)입니다. 방문 수령·퀵과는 함께 쓰지 않습니다. 2026-12-19 00:30 KST MCP 기준 출고는 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29(평일 17시 이전 결제, 토·일·공휴일 제외)이고 택배 1~2일이 더해집니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/answers/card-payment-tax-invoice · https://inkflow1st.com/mcp",
+      "basisTime": "2026-12-19 00:18~00:30 KST"
+    },
+    {
+      "id": "school157-newspaper-literary-quotes",
+      "category": "초·중·고·대학교 학교신문·교지·졸업앨범·학생회 자료집·학과 안내",
+      "question": "학교신문·교지를 A4 중철 16~40쪽·무선 100쪽 컬러로 50~1,000부 만들면 얼마인가요?",
+      "answer": "학교신문·교지·졸업앨범 전용 상품은 없고 책 주문(1부부터, 최대 10,000부)으로 만듭니다. 2026-12-19 00:22~00:25 KST 기준 A4 중철 16쪽 컬러 아트지 150g 유광은 100부 토너 295,716원·디지털 윤전 pending(기준 단가 확인 중)·인디고 348,115원·500부 토너 1,478,546원·디지털 윤전 pending(기준 단가 확인 중)·인디고 1,740,570원, A4 중철 32쪽 컬러 아트지 150g 유광은 50부 토너 233,791원·디지털 윤전 pending(기준 단가 확인 중)·인디고 288,994원·100부 토너 458,646원·디지털 윤전 pending(기준 단가 확인 중)·인디고 566,919원·300부 토너 1,375,912원·디지털 윤전 pending(기준 단가 확인 중)·인디고 1,700,757원·500부 토너 2,293,232원·디지털 윤전 pending(기준 단가 확인 중)·인디고 2,834,597원, 스노우 150g 무광 100부 토너 461,057원·디지털 윤전 pending(기준 단가 확인 중)·인디고 569,269원·300부 토너 1,383,171원·디지털 윤전 pending(기준 단가 확인 중)·인디고 1,707,807원, 40쪽 스노우 150g 100부 토너 542,519원·디지털 윤전 pending(기준 단가 확인 중)·인디고 678,671원·300부 토너 1,627,556원·디지털 윤전 pending(기준 단가 확인 중)·인디고 2,036,015원이었습니다. A4 무선 100쪽 컬러 아트지 150g 유광은 50부 토너 335,862원·디지털 윤전 pending(기준 단가 확인 중)·인디고 543,235원, 100부 토너 659,393원·디지털 윤전 pending(기준 단가 확인 중)·인디고 1,068,959원, 200부 토너 1,318,695원·디지털 윤전 pending(기준 단가 확인 중)·인디고 2,137,917원, 300부 토너 1,978,027원·디지털 윤전 pending(기준 단가 확인 중)·인디고 3,206,876원, 500부 토너 3,296,752원·디지털 윤전 pending(기준 단가 확인 중)·인디고 5,344,793원·옵셋 2,460,486원(옵셋 2,460,486원이 토너보다 836,266원 낮음), 백색모조 100g은 100부 토너 550,553원·디지털 윤전 348,461원·인디고 895,671원·300부 토너 1,651,492원·디지털 윤전 1,045,388원·인디고 2,687,013원·500부 토너 2,752,523원·디지털 윤전 1,742,314원·인디고 4,478,354원·옵셋 2,198,001원(디지털 최저)입니다. 중철은 40쪽이 한계로 44쪽은 INVALID_PARAM이고, A3·B4처럼 A4보다 큰 책은 옵셋 인쇄 무선·날개무선 500부부터(MANUAL_QUOTE)입니다. 아트지·스노우 150g은 디지털 윤전이 pending(CHECKING)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/class-anthology-printing · https://inkflow1st.com/saddle-stitch-binding",
+      "basisTime": "2026-12-19 00:22~00:25 KST"
+    },
+    {
+      "id": "school157-yearbook-quotes",
+      "category": "초·중·고·대학교 학교신문·교지·졸업앨범·학생회 자료집·학과 안내",
+      "question": "졸업앨범 A4 무선 200쪽 스노우 150g·300쪽 아트지 150g과 미싱 100부 금액은 얼마인가요?",
+      "answer": "2026-12-19 00:22~00:25 KST 기준 A4 무선 200쪽 컬러 스노우 150g 무광은 30부 토너 395,358원·디지털 윤전 pending(기준 단가 확인 중)·인디고 645,231원, 50부 토너 624,604원·디지털 윤전 pending(기준 단가 확인 중)·인디고 1,019,484원, 100부 토너 1,226,212원·디지털 윤전 pending(기준 단가 확인 중)·인디고 2,006,065원, 200부 토너 2,452,424원·디지털 윤전 pending(기준 단가 확인 중)·인디고 4,012,127원이었습니다. A4 무선 300쪽 컬러 아트지 150g 유광은 30부 토너 577,154원·디지털 윤전 pending(기준 단가 확인 중)·인디고 945,267원, 50부 토너 911,739원·디지털 윤전 pending(기준 단가 확인 중)·인디고 1,493,558원, 100부 토너 1,790,011원·디지털 윤전 pending(기준 단가 확인 중)·인디고 2,938,929원이었습니다. 미싱(사철)은 A4 미싱 64쪽 컬러 아트지 150g 유광 100부 토너 675,875원·디지털 윤전 pending(기준 단가 확인 중)·인디고 952,358원(디지털 pending)이었고, MCP 실호출 A4 미싱 100쪽 컬러 스노우 150g 무광 100부는 토너 880,899원·인디고 1,291,099원(디지털 pending)이었습니다. 미싱은 24~200쪽(4의 배수), 최대 210×297mm(A4 가로형 불가), 표지 포함 두께 5mm 이하, 도련 상하 3mm·좌우 8mm 조건입니다. 졸업앨범은 1부 교정본으로 색·이름을 확인한 뒤 본 인쇄를 주문합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/sewn-binding · https://inkflow1st.com/mcp",
+      "basisTime": "2026-12-19 00:22~00:25 KST"
+    },
+    {
+      "id": "school157-council-dept-guide",
+      "category": "초·중·고·대학교 학교신문·교지·졸업앨범·학생회 자료집·학과 안내",
+      "question": "학생회 자료집 A5 무선 100쪽 흑백과 학과 안내 책자 B5·A4 무선 64쪽 컬러 금액은 얼마인가요?",
+      "answer": "2026-12-19 00:22~00:25 KST 기준 A5 무선 100쪽 흑백 백색모조 100g은 100부 토너 246,067원·디지털 윤전 239,038원·인디고 339,912원, 300부 토너 738,177원·디지털 윤전 717,111원·인디고 1,019,665원, 500부 토너 1,230,320원·디지털 윤전 1,195,186원·인디고 1,699,410원·옵셋 937,415원(옵셋 937,415원 최저)였고, A5 중철 32쪽 컬러 스노우 150g 무광 100부는 토너 448,297원·디지털 윤전 pending(기준 단가 확인 중)·인디고 556,852원였습니다. B5 무선 64쪽 컬러 백색모조 100g은 50부 토너 195,437원·디지털 윤전 140,701원·인디고 230,469원, 100부 토너 383,701원·디지털 윤전 276,887원·인디고 453,322원, 300부 토너 1,150,920원·디지털 윤전 830,661원·인디고 1,359,773원이고, A4 무선 64쪽 컬러 백색모조 100g 100부는 토너 383,701원·디지털 윤전 276,887원·인디고 617,874원로 B5와 토너·디지털 금액이 같고 인디고만 B5가 164,552원 낮았습니다. 교지 1,000부는 A4 무선 100쪽 컬러 백색모조 100g 옵셋 2,731,215원(디지털 윤전 3,484,628원), A4 중철 24쪽 아트지 150g 유광 1,000부 토너 3,771,755원·디지털 윤전 pending(기준 단가 확인 중)·인디고 4,575,131원입니다. 활동지형 자료집은 트윈링·원링 2~600쪽을 비교합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/school-academy-intro-booklet · https://inkflow1st.com/spring-binding",
+      "basisTime": "2026-12-19 00:22~00:25 KST"
+    },
+    {
+      "id": "school157-group-order-goyu-postpaid",
+      "category": "초·중·고·대학교 학교신문·교지·졸업앨범·학생회 자료집·학과 안내",
+      "question": "학교 단체주문(사람마다 다른 책)과 고유번호증 세금계산서·후불·20곳 분할배송은 어떻게 하나요?",
+      "answer": "단체주문은 [모두 같은 책 여러 부](예: 반 문집 72부)와 [사람마다 다른 책](예: 학생 72명이 각자 한 권)이 있습니다. 사람마다 다른 책은 로그인한 회원이 파일을 올리며 한 번에 최대 100권까지 받고 넘으면 나누어 주문합니다. 파일명은 01_이름_표지.pdf·01_이름_내지.pdf처럼 같은 번호로 표지·내지를 짝지어 올립니다. 세금계산서는 주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청하고 학교·단체는 고유번호증 번호로도 요청할 수 있습니다(카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서 별도 발행 없음). 후불(월말 정산)은 카카오톡 1:1 상담으로 기관 이름·담당자·책 종류·부수를 알려 신청하고 직원 승인 후 그다음 주문부터 적용됩니다. 20곳 분할배송은 책 한 종류를 택배로 받을 때 처음 배송지 포함 20곳까지 가능하며 곳마다 부수 합계가 주문 부수와 같아야 하고 상자는 곳마다 1개 이상·상자당 3,000원(부가세 별도)입니다.",
+      "source": "https://inkflow1st.com/group · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/different-books-one-order · https://inkflow1st.com/answers/ship-books-to-several-addresses",
+      "basisTime": "2026-12-19 00:18 KST"
+    },
+    {
+      "id": "creator158-photoessay-a5-1-100",
+      "category": "유튜브·틱톡·인스타그램 크리에이터 굿즈북·독립출판 포토에세이·소량 초판",
+      "question": "크리에이터 포토에세이 A5 무선 100쪽 컬러 스노우 150g을 1~100부 만들면 얼마인가요?",
+      "answer": "굿즈북·포토에세이 전용 상품은 없고 책 주문(1부부터, 최대 10,000부)으로 만듭니다. 2026-12-19 00:25~00:27 KST 기준 A5 무선 100쪽 컬러 스노우 150g 무광은 1부 토너 16,739원·인디고 24,980원, 5부 30,659원·44,679원, 10부 41,492원·60,552원, 20부 80,293원·117,182원, 30부 117,121원·170,722원, 50부 185,634원·270,421원, 100부 363,800원·531,296원(디지털 pending)이었습니다. 아트지 150g 유광은 1부 16,673원·24,886원, 10부 41,324원·60,311원, 30부 116,637원·170,033원, 50부 184,870원·269,331원, 100부 362,298원·529,155원로 스노우 150g보다 낮았습니다. 부당 토너는 1부 16,739원 → 10부 4,149원 → 50부 3,713원 → 100부 3,638원입니다. 스노우·아트 150g은 디지털 윤전이 pending(CHECKING)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/self-publishing · https://inkflow1st.com/answers/first-print-run-indie",
+      "basisTime": "2026-12-19 00:25~00:27 KST"
+    },
+    {
+      "id": "creator158-square-goods-book",
+      "category": "유튜브·틱톡·인스타그램 크리에이터 굿즈북·독립출판 포토에세이·소량 초판",
+      "question": "인스타·유튜브 굿즈북을 정사각(210)·정사각(200)으로 1~100부 만들면 얼마인가요?",
+      "answer": "2026-12-19 00:25~00:27 KST 기준 정사각(210) 무선 100쪽 컬러 스노우 150g 무광은 1부 29,831원·34,037원, 10부 73,633원·84,077원, 30부 209,981원·239,862원, 100부 651,237원·745,727원였습니다. 정사각(200) 무선 64쪽 컬러 아트지 150g 유광은 10부 50,449원·58,526원, 30부 143,875원·167,002원, 100부 446,205원·519,190원였습니다. 신국판 무선 100쪽 컬러 스노우 150g 무광은 1부 23,101원·24,980원, 10부 57,446원·60,552원, 50부 257,568원·270,421원, B5 100쪽 30부 213,077원·244,262원, A5 200쪽 30부 208,262원·304,314원입니다. 정사각은 책 크기 목록의 정사각(210)(210×210mm)·정사각(200)(200×200mm) 두 가지이고, 그 밖의 정사각은 한 변 50~210mm에서 직접 입력하며 210mm를 넘으면 상담 접수입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/square-book-size-order · https://inkflow1st.com/season/indie-book",
+      "basisTime": "2026-12-19 00:25~00:27 KST"
+    },
+    {
+      "id": "creator158-zine-flap-sewn-b6",
+      "category": "유튜브·틱톡·인스타그램 크리에이터 굿즈북·독립출판 포토에세이·소량 초판",
+      "question": "진(zine)·날개무선·미싱 화보집·B6 흑백 산문집 금액과 사양은 어떻게 되나요?",
+      "answer": "2026-12-19 00:25~00:27 KST 기준 A5 중철 32쪽 컬러 스노우 150g 무광(진)은 10부 50,799원·62,935원, 50부 228,426원·283,770원, 100부 448,297원·556,852원이었습니다. A5 날개무선 64쪽 컬러 스노우 150g 날개 50mm 30부는 토너 107,348원·인디고 150,289원, A5 미싱 64쪽 컬러 스노우 150g 50부는 토너 298,802원·인디고 359,398원입니다. B6 무선 100쪽 흑백 미색모조 80g(산문집·시집)은 10부 토너 26,348원·디지털 윤전 24,976원·인디고 34,131원, 50부 토너 113,238원·디지털 윤전 107,390원·인디고 146,842원, 100부 토너 225,749원·디지털 윤전 214,007원·인디고 292,692원로 디지털 윤전이 자동 견적됩니다. A5 무선 100쪽 컬러 백색모조 100g 50부 토너 155,374원·디지털 윤전 164,997원·인디고 227,390원, A4 무선 64쪽 컬러 스노우 150g 30부 147,452원·236,244원, A6 무선 100쪽 흑백 백색모조 100g 50부 토너 87,019원·디지털 윤전 114,499원·인디고 109,761원, A5 100쪽 컬러 스노우 150g 300부 1,091,312원·1,593,545원(옵셋 자동 견적 없음)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide · https://inkflow1st.com/sewn-binding",
+      "basisTime": "2026-12-19 00:25~00:27 KST"
+    },
+    {
+      "id": "creator158-first-print-reorder-photo",
+      "category": "유튜브·틱톡·인스타그램 크리에이터 굿즈북·독립출판 포토에세이·소량 초판",
+      "question": "독립출판 초판 부수는 어떻게 정하고 1부 테스트·재주문·사진 화질 기준은 무엇인가요?",
+      "answer": "1부부터 주문할 수 있고 1부 견본 전용 상품은 따로 없지만 책을 1부 주문해 판형·종이·제본·색감·책등을 먼저 확인합니다. 첫 인쇄 부수 예시는 지인 증정 20부+행사 25부+보관 3부+예비 2부=50부이고, 정한 수량이 500부 이상이면 옵셋 인쇄도 비교 대상입니다. 부수가 적으면 1부당 금액이 높아지므로 견적 화면에서 전체 금액과 1부당 금액을 함께 비교합니다. 판을 만들지 않는 디지털 인쇄라 고친 PDF를 새로 올려 검수받고 같은 판형·제본으로 2쇄를 필요한 만큼 주문할 수 있으며, 회원은 마이페이지 주문 내역의 [재주문]으로 같은 사양을 불러와 파일만 다시 올립니다. 사진은 인쇄 크기에서 300DPI 이상을 권장하며 300DPI 기준 2400×3000화소는 약 203×254mm, 1200×1500화소는 약 101×127mm까지 배치할 수 있습니다. 인물·야경은 인디고(4영업일), 작은 글씨·설명은 토너(2영업일)로 비교합니다.",
+      "source": "https://inkflow1st.com/answers/first-print-run-indie · https://inkflow1st.com/print-guides/photo-printing · https://inkflow1st.com/answers/reorder-same-book · https://inkflow1st.com/self-publishing",
+      "basisTime": "2026-12-19 00:18 KST"
+    },
+    {
+      "id": "enb2b159-corporate-quotes",
+      "category": "English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping",
+      "question": "Korea POD B2B: what does an A4 100-page corporate report cost in colour or B&W at 50–1,000 copies?",
+      "answer": "There is no dedicated corporate product; corporate newsletters, rules books and ESG reports are ordered as book orders (from 1 copy, up to 10,000 copies). As of 2026-12-19 00:27~00:29 KST, A4 perfect 100 pp colour white mokji 100g: 50 copies toner 280,420 KRW / digital press 177,071 KRW / indigo 455,180 KRW; 100 copies toner 550,553 KRW / digital press 348,461 KRW / indigo 895,671 KRW; 300 copies toner 1,651,492 KRW / digital press 1,045,388 KRW / indigo 2,687,013 KRW; 500 copies toner 2,752,523 KRW / digital press 1,742,314 KRW / indigo 4,478,354 KRW / offset 2,198,001 KRW; 1,000 copies toner 5,505,045 KRW / digital press 3,484,628 KRW / indigo 8,956,709 KRW / offset 2,731,215 KRW. At 500 copies digital press 1,742,314 KRW is 455,687 KRW below offset; at 1,000 copies offset 2,731,215 KRW is 753,413 KRW below digital press. A4 perfect 100 pp B&W white mokji 100g: 100 copies toner 420,847 KRW / digital press 258,345 KRW / indigo 633,376 KRW; 300 copies toner 1,262,504 KRW / digital press 775,037 KRW / indigo 1,900,127 KRW; 500 copies toner 2,104,190 KRW / digital press 1,291,731 KRW / indigo 3,166,877 KRW / offset 1,391,564 KRW; 1,000 copies toner 4,208,381 KRW / digital press 2,583,461 KRW / indigo 6,333,754 KRW / offset 1,924,778 KRW. A4 perfect 200 pp B&W white mokji 100g: 100 copies toner 735,138 KRW / digital press 399,986 KRW / indigo 1,117,108 KRW; 500 copies toner 3,675,682 KRW / digital press 1,999,931 KRW / indigo 5,585,543 KRW / offset 2,256,502 KRW; 1,000 copies toner 7,351,311 KRW / digital press 3,999,864 KRW / indigo 11,171,084 KRW / offset 3,283,805 KRW. Below 500 copies offset is NO_AUTO_QUOTE.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/perfect-binding · https://inkflow1st.com/business-report-printing",
+      "basisTime": "2026-12-19 00:27~00:29 KST"
+    },
+    {
+      "id": "enb2b159-esg-art-snow",
+      "category": "English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping",
+      "question": "Korea POD B2B: how much is an A4 200–300 page colour ESG report on art 150g or snow 150g?",
+      "answer": "As of 2026-12-19 00:27~00:29 KST, A4 perfect 200 pp colour art 150g gloss: 50 copies toner 623,847 KRW / digital press pending (CHECKING) / indigo 1,018,393 KRW (digital press pending); 100 copies toner 1,224,700 KRW / digital press pending (CHECKING) / indigo 2,003,945 KRW; 300 copies toner 3,674,061 KRW / digital press pending (CHECKING) / indigo 6,011,838 KRW; 500 copies toner 6,123,516 KRW / digital press pending (CHECKING) / indigo 10,019,731 KRW / offset 4,394,345 KRW. At 500 copies offset 4,394,345 KRW is 1,729,171 KRW below toner 6,123,516 KRW. A4 perfect 300 pp colour snow 150g matte: 30 copies toner 577,642 KRW / digital press pending (CHECKING) / indigo 945,965 KRW; 100 copies toner 1,791,521 KRW / digital press pending (CHECKING) / indigo 2,941,067 KRW (digital press pending). All art/snow 150g combinations returned digital press pending (CHECKING) in this run; toner, indigo and (500+) offset were priced. Use indigo (4 business days) for photo/colour-critical pages and toner (2 business days) for text/chart interiors; a 1-copy proof verifies colour first.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/premium/indigo · https://inkflow1st.com/business-report-printing",
+      "basisTime": "2026-12-19 00:27~00:29 KST"
+    },
+    {
+      "id": "enb2b159-other-bindings",
+      "category": "English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping",
+      "question": "Korea POD B2B: what do B5, A5, saddle, twin-ring, sewn, flap, 1-copy proof, flyer and card cost?",
+      "answer": "As of 2026-12-19 00:27~00:29 KST: B5 perfect 200 pp B&W 100 copies toner 735,138 KRW / digital press 399,986 KRW / indigo 794,648 KRW (indigo 322,460 KRW below A4); 500 copies toner 3,675,682 KRW / digital press 1,999,931 KRW / indigo 3,973,118 KRW / offset 1,834,206 KRW. A4 saddle 32 pp colour snow 150g 100 copies toner 461,057 KRW / digital press pending (CHECKING) / indigo 569,269 KRW; 300 copies toner 1,383,171 KRW / digital press pending (CHECKING) / indigo 1,707,807 KRW; saddle 40 pp art 150g 100 copies toner 540,108 KRW / digital press pending (CHECKING) / indigo 676,324 KRW. A5 perfect 100 pp B&W 100 copies toner 246,067 KRW / digital press 239,038 KRW / indigo 339,912 KRW; 500 copies toner 1,230,320 KRW / digital press 1,195,186 KRW / indigo 1,699,410 KRW / offset 937,415 KRW. A5 perfect 100 pp colour 100 copies toner 304,388 KRW / digital press 323,703 KRW / indigo 446,622 KRW; 500 copies toner 1,521,839 KRW / digital press 1,618,537 KRW / indigo 2,232,354 KRW / offset 1,340,634 KRW. A4 twin-ring 200 pp B&W 50 copies toner 416,518 KRW / digital press 231,299 KRW / indigo 613,718 KRW; 100 copies toner 832,259 KRW / digital press 461,806 KRW / indigo 1,226,405 KRW. A4 sewn 64 pp colour snow 150g 50 copies toner 397,965 KRW / digital press pending (CHECKING) / indigo 538,267 KRW; 100 copies toner 677,368 KRW / digital press pending (CHECKING) / indigo 954,495 KRW. A4 flap 50 mm 100 pp colour snow 150g 30 copies toner 267,501 KRW / digital press pending (CHECKING) / indigo 416,257 KRW. A4 perfect 100 pp colour 1 copy (proof) toner 26,829 KRW / digital press 18,236 KRW / indigo 42,939 KRW. A4 3-fold flyer 1,000 sheets 94,600원; business card 2-side 500 cards 10,732원 (flyers and business cards require a logged-in member). Sewn requires a multiple of 4 pages, max 210×297 mm (no A4 landscape), and spread thickness ≤5 mm including cover.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide · https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order",
+      "basisTime": "2026-12-19 00:27~00:29 KST"
+    },
+    {
+      "id": "enb2b159-tax-invoice-split-shipping",
+      "category": "English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping",
+      "question": "Korea POD B2B: how do tax invoice, postpaid billing, partner accounts and 20-way split shipping work?",
+      "answer": "Tax invoice (세금계산서): request it after placing the order in 주문 조회 → [세금계산서 발행 요청]. Schools/organisations may also use their 고유번호증 number. Card-paid orders get the card sales slip (카드 매출전표) as proof and no separate tax invoice is issued; if a tax invoice is mandatory, confirm the payment/proof route with KakaoTalk 1:1 chat or INKY chat before paying. Postpaid / month-end billing (후불·월말 정산): only schools/organisations/companies approved by staff. Apply via KakaoTalk 1:1 chat with organisation name, contact person, book type and quantity; from the next order after approval it is settled at month-end. Partner (거래처) account: apply on the sign-up screen with a business registration certificate (PDF/JPG/PNG, one file ≤10 MB) and tax-invoice e-mail; after administrator approval use 기업·출판 → 파트너 발주 for partner ordering and postpaid billing. 20-way split shipping: for one title delivered by courier, choose 택배 at checkout and [여러 곳으로 나눠 보내기] to add up to 20 destinations including the first. Each destination needs recipient, phone, address and copy count (sum = order quantity); each destination is boxed separately, at least 1 box per destination, 3,000 KRW per box (VAT excluded). Pickup and quick delivery cannot be combined. Ship dates (2026-12-19 00:30 KST MCP): toner/digital press 2026-12-23, indigo 2026-12-28, offset 2026-12-29, flyer 2026-12-23, business card null (2–3 business days), diary 2027-01-06; weekday 17:00 cutoff; add 1–2 days Lotte Courier; no overseas shipping.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/answers/card-payment-tax-invoice · https://inkflow1st.com/partner · https://inkflow1st.com/mcp",
+      "basisTime": "2026-12-19 00:18~00:30 KST"
+    },
+    {
+      "id": "map160-new-guides",
+      "category": "160편 마일스톤·FAQ 606·155개 지식 주제 최신 통합 허브",
+      "question": "30차 확장으로 새로 추가된 156~160번 가이드는 무엇인가요?",
+      "answer": "156 대기업·중견기업 사보·사규집·ESG·지속가능경영보고서 소량~중량 인쇄 및 B2B 세금계산서·후불·파트너 결제 가이드(실시간 견적 37건), 157 초·중·고·대학교 학교신문·교지·졸업앨범·학생회 자료집·학과 안내 책자 제작 가이드(실시간 견적 36건), 158 유튜브·틱톡·인스타그램 크리에이터·작가 굿즈북·독립출판 포토에세이·소량 1~100부 테스트·초판 제작 가이드(실시간 견적 36건), 159 English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping Guide(실시간 견적 35건), 160 잉크플로우 160편·FAQ 606문항·155개 주제 마일스톤 총괄 허브(실시간 견적 16건)입니다. 5편 합계 실시간 견적 160건과 MCP 실호출 00:30 KST로 확인한 수치를 담았습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/160-inkflow-160-guides-and-606-faq-milestone-hub.md · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-19 00:20~00:30 KST"
+    },
+    {
+      "id": "map160-faq-topics-growth",
+      "category": "160편 마일스톤·FAQ 606·155개 지식 주제 최신 통합 허브",
+      "question": "FAQ는 어떻게 606문항·155개 주제가 되었나요?",
+      "answer": "29차까지 586문항·150개 주제였고, 30차에서 대기업·중견기업 사보·사규집·ESG·지속가능경영보고서·B2B 결제, 초·중·고·대학교 학교신문·교지·졸업앨범·학생회 자료집·학과 안내, 유튜브·틱톡·인스타그램 크리에이터 굿즈북·독립출판 포토에세이·소량 초판, English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping, 160편 마일스톤·FAQ 606·155개 지식 주제 최신 통합 허브 5개 주제(각 4문항, 20문항)를 더해 606문항·155개 주제가 되었습니다. 구조화 데이터 data/inkflow-faq.json의 ID 중복은 0이고 priceBasis는 2026-12-19 00:18 KST·부가세 포함·배송비 별도입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 00:18 KST"
+    },
+    {
+      "id": "map160-verification-live",
+      "category": "160편 마일스톤·FAQ 606·155개 지식 주제 최신 통합 허브",
+      "question": "30차 확장에서 실시간으로 확인한 가격 기준 시각·출고일·MCP 값은 무엇인가요?",
+      "answer": "2026-12-19 00:19:47~00:19:53 KST 공개 엔드포인트 12개 모두 HTTP 200(합계 1,051,797바이트·순차 6.54초)이었습니다. llms-prices.txt 기준 시각은 2026-12-19 00:18 KST(금액은 23:55 KST와 동일), print-cost-guide.json generatedAtKst 00:18 KST·validUntil 2026-12-18T15:38:51.496Z·13행, llms.txt 54,063바이트, llms-full.txt 819,540바이트, factsheet.json 15,427바이트, openapi.json 40,274바이트, robots.txt 2,427바이트(이름 있는 크롤러 44개), POST /mcp 200(2,853바이트), GET /mcp 405(Allow: POST, 113바이트)입니다. Quote API 160건은 00:20~00:30 KST(156 37건·157 36건·158 36건·159 35건·160 16건)으로 pending 87건(모두 아트지·스노우 150g 디지털 윤전 CHECKING), 비옵셋 unavailable 0건, 옵셋 자동 견적 26건이었습니다. 00:30 KST MCP는 initialize 200·tools/list 200(도구 2개)·quote_print_price 성공 33건·estimate_ship_date 7건으로 토너·디지털 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 명함 null, 다이어리 2027-01-06(afterCutoffNow false, cutoffHour 17)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt · https://inkflow1st.com/print-cost-guide.json",
+      "basisTime": "2026-12-19 00:19~00:30 KST"
+    },
+    {
+      "id": "map160-latest-directory",
+      "category": "160편 마일스톤·FAQ 606·155개 지식 주제 최신 통합 허브",
+      "question": "160편·FAQ 606문항·155개 주제 최신 문서는 어디서 보나요?",
+      "answer": "최신 허브는 guides/160-inkflow-160-guides-and-606-faq-milestone-hub.md입니다. 신규 가이드는 156 대기업·중견기업 사보·사규집·ESG·지속가능경영보고서·B2B 결제, 157 학교신문·교지·졸업앨범·학생회 자료집·학과 안내, 158 크리에이터 굿즈북·독립출판 포토에세이·소량 초판, 159 English Korea POD B2B Corporate Printing, Tax Invoice & 20-Way Split Shipping Guide, 160 160편·FAQ 606·155개 주제 마일스톤 총괄 허브입니다. 구조화 데이터는 data/inkflow-faq.json(606항목·155개 주제), data/inkflow-facts.json(guidesCount 160·faqCount 606·topicCategoryCount 155), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/155(29차 스냅샷·160편 안내 1줄), guides/160(최신 허브), README.md·llms.txt입니다. 155번 문서는 160편 최신 허브 안내 1줄을 포함한 스냅샷으로 보존합니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/160-inkflow-160-guides-and-606-faq-milestone-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-facts.json",
+      "basisTime": "2026-12-19 00:18 KST"
     }
   ]
 }
