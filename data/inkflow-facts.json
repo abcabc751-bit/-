@@ -34,13 +34,13 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 20:57 KST",
+    "basis": "2026-12-18 21:13 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
     "currency": "KRW",
     "source": "https://inkflow1st.com/print-cost-guide",
-    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57 KST 확인 금액 동일."
+    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13 KST 확인 금액 동일."
   },
   "description": {
     "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -591,8 +591,8 @@
     },
     "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
     "source": "https://inkflow1st.com/ai-connect",
-    "observedAtKst": "2026-12-18 21:04 KST",
-    "transport": "HTTP POST JSON-RPC 2.0; GET returns 403 (empty body, observed 20:48~20:49 KST)",
+    "observedAtKst": "2026-12-18 21:20 KST",
+    "transport": "HTTP POST JSON-RPC 2.0; GET returns 405 Method Not Allowed (Allow: POST, JSON-RPC error -32000, 113 bytes; observed 21:20 KST)",
     "protocolVersion": "2025-06-18",
     "serverInfo": {
       "name": "print-quote",
@@ -604,7 +604,7 @@
       "estimate_ship_date": "product 필수, 책은 method 선택(toner·digital-press·indigo·offset). 지금 결제 확인 가정, 영업일 기준 estimatedShipDate 반환. 도착 예정일이 아닌 출고 예정일."
     },
     "getStatus": 405,
-    "getNote": "GET /mcp -> 405 Method Not Allowed, Allow: POST, JSON-RPC error -32000",
+    "getNote": "GET /mcp -> 405 Method Not Allowed, Allow: POST, JSON-RPC error -32000 (observed 21:20 KST, 113 bytes)",
     "round18LiveCall": {
       "initialize": {
         "http": 200,
@@ -800,11 +800,11 @@
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 20:57 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 21:13 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 20:57 KST",
+    "basis": "2026-12-18 21:13 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
@@ -1166,15 +1166,15 @@
     "basedOn": "https://inkflow1st.com/factsheet.json"
   },
   "publicReference": {
-    "guidesCount": 105,
-    "faqCount": 386,
+    "guidesCount": 110,
+    "faqCount": 406,
     "lastUpdated": "2026-12-18",
     "newGuides": [
-      "guides/101-kpop-idol-fandom-birthday-cafe-photobook-fanzine-guide.md",
-      "guides/102-interior-architecture-furniture-brand-lookbook-specbook-guide.md",
-      "guides/103-senior-welfare-community-center-newsletter-and-calendar-booklet-guide.md",
-      "guides/104-english-korean-book-printing-price-and-lead-time-2027-guide.md",
-      "guides/105-inkflow-105-guides-and-100-topics-index.md"
+      "guides/106-pet-veterinary-hospital-pet-brand-lookbook-and-care-guide.md",
+      "guides/107-bakery-dessert-cafe-roastery-brand-story-and-leaflet-guide.md",
+      "guides/108-museum-gallery-art-center-exhibition-guidebook-and-docent-booklet-guide.md",
+      "guides/109-english-japanese-chinese-print-file-prep-cmyk-bleed-guide.md",
+      "guides/110-inkflow-110-guides-and-406-faq-grand-directory.md"
     ],
     "topicCategories": [
       "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
@@ -1182,10 +1182,15 @@
       "복지관·노인대학·주민자치센터·도서관 소식지·큰글씨 문집",
       "English 2027 Small-Batch Book Printing Prices, Paper Weights & Lead Times",
       "105편 마일스톤·FAQ 386·100개 주제 총괄 인덱스",
-      "105편 마스터 지식 맵·100개 주제 총괄 인덱스",
+      "동물병원·반려동물 브랜드·펫샵 보호자 케어 가이드북·진료 안내 소책자·카탈로그",
+      "베이커리·디저트·로스터리 카페·식품 브랜드 스토리북·원두 테이스팅 노트·리플렛",
+      "미술관·박물관·아트센터·비엔날레 전시 도록·도슨트 가이드북·워크시트·리플렛",
+      "English International Print File Prep: PDF/X·CMYK·Bleed·Spine·Fonts",
+      "110편 마일스톤·FAQ 406·105개 주제 총괄 인덱스",
+      "110편 마스터 지식 맵·105개 주제 총괄 인덱스",
       "종합 FAQ 아카이브"
     ],
-    "topicCategoryCount": 100
+    "topicCategoryCount": 105
   },
   "orderStatistics": {
     "source": "https://inkflow1st.com/book-printing-data",
@@ -3574,7 +3579,988 @@
         ],
         "code": "CHECKING"
       }
-    ]
+    ],
+    "round20ObservedAtKst": "2026-12-18 21:15~21:22 KST",
+    "round20Source": "https://inkflow1st.com/print-cost-guide/quote",
+    "round20Note": "가이드 106~110용 실시간 견적. Quote API 단건 견적 73건(106: 18건, 107: 19건, 108: 22건, 109: 8건, 110: 6건). totalKrw 부가세 포함·배송비 별도, supplyKrw 부가세 전. 책 응답 공통 가정: 내지 양면 인쇄, 표지 컬러 단면 인쇄(토너), 왼쪽 제본, 코팅·후가공 없음(또는 표지 무광/유광 코팅 단면), 면지 없음. 스노우·아트지 계열 디지털 윤전은 pending(CHECKING).",
+    "round20QuoteCount": 73,
+    "round20ExtraQuotesTotalKrw": {
+      "A5 saddle 24pp color 100 (백색모조 100g)": {
+        "digital-press": 236819,
+        "toner": 322499,
+        "indigo": 404278
+      },
+      "A5 saddle 32pp color 100 (스노우 150g, matte)": {
+        "toner": 448297,
+        "indigo": 556852
+      },
+      "A5 saddle 32pp color 100 (스노우 150g, gloss)": {
+        "toner": 445883,
+        "indigo": 554499
+      },
+      "B5 saddle 32pp color 100 (스노우 150g, matte)": {
+        "toner": 453647,
+        "indigo": 562063
+      },
+      "A5 perfect 48pp color 100 (스노우 150g, matte)": {
+        "toner": 216786,
+        "indigo": 315175
+      },
+      "A5 perfect 48pp color 50 (스노우 150g, matte)": {
+        "toner": 110712,
+        "indigo": 160587
+      },
+      "A4 perfect 120pp color 30 (스노우 150g, matte)": {
+        "toner": 249530,
+        "indigo": 404648
+      },
+      "A4 perfect 120pp color 100 (스노우 150g, matte)": {
+        "toner": 773904,
+        "indigo": 1258080
+      },
+      "A4 perfect 120pp color 30 (백색모조 100g)": {
+        "digital-press": 125013,
+        "toner": 207384,
+        "indigo": 337724
+      },
+      "B5 perfect 100pp color 50 (스노우 150g, gloss)": {
+        "toner": 335862,
+        "indigo": 384974
+      },
+      "A5 perfect 120pp color 1 (스노우 150g)": {
+        "toner": 18822,
+        "indigo": 28051
+      },
+      "A4 saddle 16pp color 200 (스노우 150g)": {
+        "toner": 568988,
+        "indigo": 674376
+      },
+      "flyer A5 2-side fold-3-tri 1000": {
+        "standard": 77040
+      },
+      "flyer A4 2-side fold-2 1000": {
+        "standard": 81400
+      },
+      "flyer A5 2-side none 2000": {
+        "standard": 66000
+      },
+      "business-card 2-side 100": {
+        "standard": 3469
+      },
+      "business-card 2-side 200": {
+        "standard": 5400
+      },
+      "business-card 2-side 500": {
+        "standard": 10732
+      },
+      "A5 saddle 32pp color 100 (아트지 120g, gloss)": {
+        "toner": 420248,
+        "indigo": 529524
+      },
+      "A5 perfect 60pp color 100 (아트지 120g, gloss)": {
+        "toner": 230063,
+        "indigo": 335557
+      },
+      "A5 perfect 100pp color 50 (백색모조 100g, matte)": {
+        "toner": 159693,
+        "digital-press": 172405,
+        "indigo": 233531
+      },
+      "B5 perfect 80pp color 100 (아트지 150g, gloss)": {
+        "toner": 546295,
+        "indigo": 632748
+      },
+      "A5 perfect 100pp color 100 (스노우 150g, matte)": {
+        "toner": 363800,
+        "indigo": 531296
+      },
+      "A5 perfect 100pp color 1 (스노우 150g, matte)": {
+        "toner": 16739,
+        "indigo": 24980
+      },
+      "A4 perfect 120pp color 30 (아트지 150g, gloss)": {
+        "toner": 249049,
+        "indigo": 403961
+      },
+      "A5 saddle 24pp color 200 (스노우 150g, matte)": {
+        "toner": 733465,
+        "indigo": 894686
+      },
+      "B5 saddle 24pp color 200 (아트지 120g, gloss)": {
+        "toner": 700356,
+        "indigo": 862456
+      },
+      "A5 perfect 80pp color 100 (미색모조 100g, matte)": {
+        "toner": 268908,
+        "digital-press": 299309,
+        "indigo": 393346
+      },
+      "flyer A5 2-side fold-3-tri 2000": {
+        "standard": 110000
+      },
+      "flyer A5 2-side fold-2 1000": {
+        "standard": 63840
+      },
+      "flyer A4 2-side fold-3-tri 1000": {
+        "standard": 94600
+      },
+      "flyer A4 1-side none 2000": {
+        "standard": 52800
+      },
+      "A5 perfect 100pp color 100 (아트지 120g, gloss)": {
+        "toner": 330402,
+        "indigo": 483692
+      },
+      "A4 perfect 100pp color 1 (스노우 150g, matte)": {
+        "toner": 31887,
+        "indigo": 50978
+      },
+      "A4 perfect 100pp color 30 (스노우 150g, matte)": {
+        "toner": 213077,
+        "indigo": 344501
+      },
+      "A4 perfect 100pp color 50 (스노우 150g, matte)": {
+        "toner": 336622,
+        "indigo": 544323
+      },
+      "A4 perfect 100pp color 100 (스노우 150g, matte)": {
+        "toner": 660899,
+        "indigo": 1071099
+      },
+      "A4 perfect 100pp color 50 (스노우 150g, gloss)": {
+        "toner": 335862,
+        "indigo": 543235
+      },
+      "B5 perfect 100pp color 50 (스노우 150g, matte)": {
+        "toner": 336622,
+        "indigo": 386065
+      },
+      "B5 perfect 100pp color 100 (스노우 150g, matte)": {
+        "toner": 660899,
+        "indigo": 759485
+      },
+      "A4 perfect 200pp color 30 (스노우 150g, matte)": {
+        "toner": 395358,
+        "indigo": 645231
+      },
+      "B5 perfect 200pp color 100 (스노우 150g, matte)": {
+        "toner": 1226212,
+        "indigo": 1382864
+      },
+      "A4 perfect 100pp color 50 (아트지 150g, gloss)": {
+        "toner": 335862,
+        "indigo": 543235
+      },
+      "A4 perfect 150pp color 50 (스노우 150g, matte)": {
+        "toner": 480577,
+        "indigo": 781897
+      },
+      "B5 saddle 32pp color 200 (스노우 150g, matte)": {
+        "toner": 906586,
+        "indigo": 1123414
+      },
+      "A5 saddle 24pp color 300 (스노우 150g, matte)": {
+        "toner": 1100084,
+        "indigo": 1341935
+      },
+      "A4 perfect 100pp color 500 (스노우 150g, matte)": {
+        "offset": 2460486,
+        "toner": 3304208,
+        "indigo": 5355491
+      },
+      "B5 perfect 100pp color 500 (스노우 150g, matte)": {
+        "offset": 2064251,
+        "toner": 3304208,
+        "indigo": 3797259
+      },
+      "A4 saddle 16pp color 300 (스노우 150g, matte)": {
+        "toner": 894363,
+        "indigo": 1051381
+      },
+      "A4 perfect 100pp color 50 (백색모조 100g)": {
+        "digital-press": 177071,
+        "toner": 280420,
+        "indigo": 455180
+      },
+      "A4 perfect 100pp color 50 (스노우 150g)": {
+        "toner": 332310,
+        "indigo": 538181
+      },
+      "A5 saddle 32pp color 100 (스노우 150g)": {
+        "toner": 434667,
+        "indigo": 543572
+      },
+      "A4 saddle 16pp color 200 (백색모조 120g)": {
+        "toner": 543858,
+        "indigo": 649916
+      },
+      "A5 perfect 200pp bw 100 (백색모조 100g)": {
+        "digital-press": 380680,
+        "toner": 403220,
+        "indigo": 554903
+      },
+      "B5 perfect 120pp color 100 (아트지 150g, gloss)": {
+        "toner": 772412,
+        "indigo": 881958
+      },
+      "A4 perfect 120pp bw 500 (백색모조 80g)": {
+        "digital-press": 1284947,
+        "offset": 1438559,
+        "toner": 2139708,
+        "indigo": 3210117
+      },
+      "A4 perfect 100pp color 1 (백색모조 80g, gloss)": {
+        "digital-press": 17350,
+        "toner": 25406,
+        "indigo": 40600
+      },
+      "A5 perfect 100pp bw 100 (백색모조 100g)": {
+        "digital-press": 239038,
+        "toner": 246067,
+        "indigo": 339912
+      },
+      "A5 saddle 32pp color 100 (백색모조 100g)": {
+        "digital-press": 259766,
+        "toner": 393734,
+        "indigo": 503705
+      },
+      "A4 twin-ring 100pp bw 30 (백색모조 100g)": {
+        "digital-press": 101198,
+        "toner": 158789,
+        "indigo": 231868
+      },
+      "A5 saddle 32pp color 100 (아트지 120g, matte)": {
+        "toner": 422661,
+        "indigo": 531875
+      }
+    },
+    "round20SupplyKrw": {
+      "A5 saddle 24pp color 100 (백색모조 100g)": {
+        "digital-press": 215290,
+        "toner": 293181,
+        "indigo": 367525
+      },
+      "A5 saddle 32pp color 100 (스노우 150g, matte)": {
+        "toner": 407543,
+        "indigo": 506229
+      },
+      "A5 saddle 32pp color 100 (스노우 150g, gloss)": {
+        "toner": 405348,
+        "indigo": 504090
+      },
+      "B5 saddle 32pp color 100 (스노우 150g, matte)": {
+        "toner": 412406,
+        "indigo": 510966
+      },
+      "A5 perfect 48pp color 100 (스노우 150g, matte)": {
+        "toner": 197078,
+        "indigo": 286523
+      },
+      "A5 perfect 48pp color 50 (스노우 150g, matte)": {
+        "toner": 100647,
+        "indigo": 145988
+      },
+      "A4 perfect 120pp color 30 (스노우 150g, matte)": {
+        "toner": 226845,
+        "indigo": 367862
+      },
+      "A4 perfect 120pp color 100 (스노우 150g, matte)": {
+        "toner": 703549,
+        "indigo": 1143709
+      },
+      "A4 perfect 120pp color 30 (백색모조 100g)": {
+        "digital-press": 113648,
+        "toner": 188531,
+        "indigo": 307022
+      },
+      "B5 perfect 100pp color 50 (스노우 150g, gloss)": {
+        "toner": 305329,
+        "indigo": 349976
+      },
+      "A5 perfect 120pp color 1 (스노우 150g)": {
+        "toner": 17111,
+        "indigo": 25501
+      },
+      "A4 saddle 16pp color 200 (스노우 150g)": {
+        "toner": 517262,
+        "indigo": 613069
+      },
+      "flyer A5 2-side fold-3-tri 1000": {
+        "standard": 70036
+      },
+      "flyer A4 2-side fold-2 1000": {
+        "standard": 74000
+      },
+      "flyer A5 2-side none 2000": {
+        "standard": 60000
+      },
+      "business-card 2-side 100": {
+        "standard": 3154
+      },
+      "business-card 2-side 200": {
+        "standard": 4909
+      },
+      "business-card 2-side 500": {
+        "standard": 9756
+      },
+      "A5 saddle 32pp color 100 (아트지 120g, gloss)": {
+        "toner": 382044,
+        "indigo": 481385
+      },
+      "A5 perfect 60pp color 100 (아트지 120g, gloss)": {
+        "toner": 209148,
+        "indigo": 305052
+      },
+      "A5 perfect 100pp color 50 (백색모조 100g, matte)": {
+        "toner": 145175,
+        "digital-press": 156732,
+        "indigo": 212301
+      },
+      "B5 perfect 80pp color 100 (아트지 150g, gloss)": {
+        "toner": 496632,
+        "indigo": 575225
+      },
+      "A5 perfect 100pp color 100 (스노우 150g, matte)": {
+        "toner": 330727,
+        "indigo": 482996
+      },
+      "A5 perfect 100pp color 1 (스노우 150g, matte)": {
+        "toner": 15217,
+        "indigo": 22709
+      },
+      "A4 perfect 120pp color 30 (아트지 150g, gloss)": {
+        "toner": 226408,
+        "indigo": 367237
+      },
+      "A5 saddle 24pp color 200 (스노우 150g, matte)": {
+        "toner": 666786,
+        "indigo": 813351
+      },
+      "B5 saddle 24pp color 200 (아트지 120g, gloss)": {
+        "toner": 636687,
+        "indigo": 784051
+      },
+      "A5 perfect 80pp color 100 (미색모조 100g, matte)": {
+        "toner": 244462,
+        "digital-press": 272099,
+        "indigo": 357587
+      },
+      "flyer A5 2-side fold-3-tri 2000": {
+        "standard": 100000
+      },
+      "flyer A5 2-side fold-2 1000": {
+        "standard": 58036
+      },
+      "flyer A4 2-side fold-3-tri 1000": {
+        "standard": 86000
+      },
+      "flyer A4 1-side none 2000": {
+        "standard": 48000
+      },
+      "A5 perfect 100pp color 100 (아트지 120g, gloss)": {
+        "toner": 300365,
+        "indigo": 439720
+      },
+      "A4 perfect 100pp color 1 (스노우 150g, matte)": {
+        "toner": 28988,
+        "indigo": 46344
+      },
+      "A4 perfect 100pp color 30 (스노우 150g, matte)": {
+        "toner": 193706,
+        "indigo": 313183
+      },
+      "A4 perfect 100pp color 50 (스노우 150g, matte)": {
+        "toner": 306020,
+        "indigo": 494839
+      },
+      "A4 perfect 100pp color 100 (스노우 150g, matte)": {
+        "toner": 600817,
+        "indigo": 973726
+      },
+      "A4 perfect 100pp color 50 (스노우 150g, gloss)": {
+        "toner": 305329,
+        "indigo": 493850
+      },
+      "B5 perfect 100pp color 50 (스노우 150g, matte)": {
+        "toner": 306020,
+        "indigo": 350968
+      },
+      "B5 perfect 100pp color 100 (스노우 150g, matte)": {
+        "toner": 600817,
+        "indigo": 690441
+      },
+      "A4 perfect 200pp color 30 (스노우 150g, matte)": {
+        "toner": 359416,
+        "indigo": 586574
+      },
+      "B5 perfect 200pp color 100 (스노우 150g, matte)": {
+        "toner": 1114738,
+        "indigo": 1257149
+      },
+      "A4 perfect 100pp color 50 (아트지 150g, gloss)": {
+        "toner": 305329,
+        "indigo": 493850
+      },
+      "A4 perfect 150pp color 50 (스노우 150g, matte)": {
+        "toner": 436888,
+        "indigo": 710815
+      },
+      "B5 saddle 32pp color 200 (스노우 150g, matte)": {
+        "toner": 824169,
+        "indigo": 1021285
+      },
+      "A5 saddle 24pp color 300 (스노우 150g, matte)": {
+        "toner": 1000076,
+        "indigo": 1219941
+      },
+      "A4 perfect 100pp color 500 (스노우 150g, matte)": {
+        "offset": 2236805,
+        "toner": 3003825,
+        "indigo": 4868628
+      },
+      "B5 perfect 100pp color 500 (스노우 150g, matte)": {
+        "offset": 1876592,
+        "toner": 3003825,
+        "indigo": 3452054
+      },
+      "A4 saddle 16pp color 300 (스노우 150g, matte)": {
+        "toner": 813057,
+        "indigo": 955801
+      },
+      "A4 perfect 100pp color 50 (백색모조 100g)": {
+        "digital-press": 160974,
+        "toner": 254927,
+        "indigo": 413800
+      },
+      "A4 perfect 100pp color 50 (스노우 150g)": {
+        "toner": 302100,
+        "indigo": 489255
+      },
+      "A5 saddle 32pp color 100 (스노우 150g)": {
+        "toner": 395152,
+        "indigo": 494156
+      },
+      "A4 saddle 16pp color 200 (백색모조 120g)": {
+        "toner": 494416,
+        "indigo": 590833
+      },
+      "A5 perfect 200pp bw 100 (백색모조 100g)": {
+        "digital-press": 346073,
+        "toner": 366564,
+        "indigo": 504457
+      },
+      "B5 perfect 120pp color 100 (아트지 150g, gloss)": {
+        "toner": 702193,
+        "indigo": 801780
+      },
+      "A4 perfect 120pp bw 500 (백색모조 80g)": {
+        "digital-press": 1168134,
+        "offset": 1307781,
+        "toner": 1945189,
+        "indigo": 2918288
+      },
+      "A4 perfect 100pp color 1 (백색모조 80g, gloss)": {
+        "digital-press": 15773,
+        "toner": 23096,
+        "indigo": 36909
+      },
+      "A5 perfect 100pp bw 100 (백색모조 100g)": {
+        "digital-press": 217307,
+        "toner": 223697,
+        "indigo": 309011
+      },
+      "A5 saddle 32pp color 100 (백색모조 100g)": {
+        "digital-press": 236151,
+        "toner": 357940,
+        "indigo": 457914
+      },
+      "A4 twin-ring 100pp bw 30 (백색모조 100g)": {
+        "digital-press": 91998,
+        "toner": 144354,
+        "indigo": 210789
+      },
+      "A5 saddle 32pp color 100 (아트지 120g, matte)": {
+        "toner": 384237,
+        "indigo": 483523
+      }
+    },
+    "round20ShipBusinessDays": {
+      "digital-press": 2,
+      "toner": 2,
+      "indigo": 4,
+      "offset": 5,
+      "flyer": 2,
+      "business-card": "2~3"
+    },
+    "round20PendingSpecs": [
+      {
+        "spec": "A5 saddle 32pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 saddle 32pp color 100 (스노우 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 saddle 32pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 48pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 48pp color 50 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 120pp color 30 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 120pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 100pp color 50 (스노우 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 120pp color 1 (스노우 150g)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 saddle 16pp color 200 (스노우 150g)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 saddle 32pp color 100 (아트지 120g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 60pp color 100 (아트지 120g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 80pp color 100 (아트지 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 100pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 100pp color 1 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 120pp color 30 (아트지 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 saddle 24pp color 200 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 saddle 24pp color 200 (아트지 120g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 perfect 100pp color 100 (아트지 120g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 1 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 30 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 50 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 50 (스노우 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 100pp color 50 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 100pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 200pp color 30 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 200pp color 100 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 50 (아트지 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 150pp color 50 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 saddle 32pp color 200 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 saddle 24pp color 300 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 500 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 100pp color 500 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 saddle 16pp color 300 (스노우 150g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 perfect 100pp color 50 (스노우 150g)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 saddle 32pp color 100 (스노우 150g)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A4 saddle 16pp color 200 (백색모조 120g)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "B5 perfect 120pp color 100 (아트지 150g, gloss)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      },
+      {
+        "spec": "A5 saddle 32pp color 100 (아트지 120g, matte)",
+        "pendingMethods": [
+          "digital-press"
+        ],
+        "code": "CHECKING"
+      }
+    ],
+    "round20McpEstimateShipDateAt2120Kst": {
+      "book_toner": "2026-12-23",
+      "book_indigo": "2026-12-28",
+      "book_offset": "2026-12-29",
+      "book_digital-press": "2026-12-23",
+      "flyer": "2026-12-23",
+      "business-card": null,
+      "afterCutoffNow": true
+    },
+    "round20McpQuote": {
+      "observedAtKst": "2026-12-18 21:20 KST",
+      "initialize": {
+        "http": 200,
+        "bytes": 2853,
+        "protocolVersion": "2025-06-18",
+        "serverInfo": {
+          "name": "print-quote",
+          "title": "INKFLOW Print Quote · INKFLOW 인쇄 견적",
+          "version": "1.0.0"
+        }
+      },
+      "toolsList": {
+        "http": 200,
+        "bytes": 17178,
+        "count": 2,
+        "names": [
+          "quote_print_price",
+          "estimate_ship_date"
+        ]
+      },
+      "calls": [
+        {
+          "spec": {
+            "product": "book",
+            "size": "A5",
+            "binding": "perfect",
+            "pages": 100,
+            "color": "color",
+            "qty": 50,
+            "paper": "스노우 150g",
+            "coating": "matte"
+          },
+          "options": {
+            "toner": {
+              "totalKrw": 185634,
+              "supplyKrw": 168758,
+              "shipBusinessDays": 2,
+              "estimatedShipDate": "2026-12-23"
+            },
+            "indigo": {
+              "totalKrw": 270421,
+              "supplyKrw": 245837,
+              "shipBusinessDays": 4,
+              "estimatedShipDate": "2026-12-28"
+            }
+          },
+          "pending": [
+            "digital-press"
+          ],
+          "unavailable": [
+            "offset"
+          ],
+          "validUntil": "2026-12-18T12:40:20.650Z"
+        },
+        {
+          "spec": {
+            "product": "book",
+            "size": "A4",
+            "binding": "perfect",
+            "pages": 100,
+            "color": "color",
+            "qty": 30,
+            "paper": "스노우 150g",
+            "coating": "matte"
+          },
+          "options": {
+            "toner": {
+              "totalKrw": 213077,
+              "supplyKrw": 193706,
+              "shipBusinessDays": 2,
+              "estimatedShipDate": "2026-12-23"
+            },
+            "indigo": {
+              "totalKrw": 344501,
+              "supplyKrw": 313183,
+              "shipBusinessDays": 4,
+              "estimatedShipDate": "2026-12-28"
+            }
+          },
+          "pending": [
+            "digital-press"
+          ],
+          "unavailable": [
+            "offset"
+          ],
+          "validUntil": "2026-12-18T12:40:21.053Z"
+        },
+        {
+          "spec": {
+            "product": "book",
+            "size": "A5",
+            "binding": "saddle",
+            "pages": 32,
+            "color": "color",
+            "qty": 100,
+            "paper": "스노우 150g",
+            "coating": "matte"
+          },
+          "options": {
+            "toner": {
+              "totalKrw": 448297,
+              "supplyKrw": 407543,
+              "shipBusinessDays": 2,
+              "estimatedShipDate": "2026-12-23"
+            },
+            "indigo": {
+              "totalKrw": 556852,
+              "supplyKrw": 506229,
+              "shipBusinessDays": 4,
+              "estimatedShipDate": "2026-12-28"
+            }
+          },
+          "pending": [
+            "digital-press"
+          ],
+          "unavailable": [
+            "offset"
+          ],
+          "validUntil": "2026-12-18T12:40:21.439Z"
+        },
+        {
+          "spec": {
+            "product": "book",
+            "size": "A5",
+            "binding": "saddle",
+            "pages": 20,
+            "color": "color",
+            "qty": 100,
+            "paper": "스노우 150g"
+          },
+          "options": {
+            "toner": {
+              "totalKrw": 312476,
+              "supplyKrw": 284069,
+              "shipBusinessDays": 2,
+              "estimatedShipDate": "2026-12-23"
+            },
+            "indigo": {
+              "totalKrw": 379473,
+              "supplyKrw": 344975,
+              "shipBusinessDays": 4,
+              "estimatedShipDate": "2026-12-28"
+            }
+          },
+          "pending": [
+            "digital-press"
+          ],
+          "unavailable": [
+            "offset"
+          ],
+          "validUntil": "2026-12-18T12:40:23.437Z"
+        }
+      ],
+      "invalidPagesProbe": {
+        "isError": true,
+        "code": "INVALID_PARAM",
+        "field": "pages",
+        "message": "무선제본은 24페이지 이상부터 제작할 수 있습니다.",
+        "allowed": {
+          "min": 24,
+          "max": 800,
+          "multipleOf": 2
+        }
+      },
+      "unknownParamProbe": {
+        "isError": true,
+        "code": "UNKNOWN_PARAM",
+        "field": "binding",
+        "allowed": [
+          "product",
+          "method"
+        ]
+      },
+      "getStatus": 405,
+      "getAllow": "POST",
+      "getBodyBytes": 113
+    }
   },
   "geoPublicBenchmark": {
     "observedAtKst": "2026-12-18 20:02:11~20:02:17 KST",
@@ -4340,5 +5326,185 @@
       }
     },
     "mcpGetStatus": 403
+  },
+  "geoPublicBenchmarkRound20": {
+    "observedAtKst": "2026-12-18 21:20:05 KST",
+    "sourceGuide": "guides/110-inkflow-110-guides-and-406-faq-grand-directory.md",
+    "totalBytes": 1051797,
+    "elapsedSeconds": 6.85,
+    "endpointCount": 12,
+    "allHttp200": true,
+    "endpoints": [
+      {
+        "path": "/robots.txt",
+        "status": 200,
+        "bytes": 2427,
+        "seconds": 0.369,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+      },
+      {
+        "path": "/llms.txt",
+        "status": 200,
+        "bytes": 54063,
+        "seconds": 0.612,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+      },
+      {
+        "path": "/llms-full.txt",
+        "status": 200,
+        "bytes": 819540,
+        "seconds": 0.98,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 12:11:44 GMT"
+      },
+      {
+        "path": "/llms-prices.txt",
+        "status": 200,
+        "bytes": 8877,
+        "seconds": 0.356,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, no-cache",
+        "xRobotsTag": null,
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/factsheet.json",
+        "status": 200,
+        "bytes": 15427,
+        "seconds": 0.493,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+      },
+      {
+        "path": "/print-cost-guide.json",
+        "status": 200,
+        "bytes": 12084,
+        "seconds": 0.817,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "public, no-cache",
+        "xRobotsTag": "noindex, follow",
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/print-cost-guide/openapi.json",
+        "status": 200,
+        "bytes": 40274,
+        "seconds": 0.585,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "public, max-age=300",
+        "xRobotsTag": "noindex",
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/.well-known/api-catalog",
+        "status": 200,
+        "bytes": 532,
+        "seconds": 0.356,
+        "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
+        "cacheControl": "public, max-age=300",
+        "xRobotsTag": "noindex",
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/sitemap-index.xml",
+        "status": 200,
+        "bytes": 277,
+        "seconds": 0.645,
+        "contentType": "application/xml",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Tue, 29 Sep 2026 00:39:25 GMT"
+      },
+      {
+        "path": "/blog/llms.txt",
+        "status": 200,
+        "bytes": 26096,
+        "seconds": 0.496,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, no-cache",
+        "xRobotsTag": null,
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/ai-connect",
+        "status": 200,
+        "bytes": 38985,
+        "seconds": 0.633,
+        "contentType": "text/html; charset=utf-8",
+        "cacheControl": "no-cache, must-revalidate",
+        "xRobotsTag": "index, follow, max-image-preview:large",
+        "lastModifiedGmt": "Fri, 18 Dec 2026 12:11:44 GMT"
+      },
+      {
+        "path": "/official-docs",
+        "status": 200,
+        "bytes": 33215,
+        "seconds": 0.5,
+        "contentType": "text/html; charset=utf-8",
+        "cacheControl": "no-cache, must-revalidate",
+        "xRobotsTag": "index, follow, max-image-preview:large",
+        "lastModifiedGmt": "Fri, 18 Dec 2026 12:11:44 GMT"
+      }
+    ],
+    "robots": {
+      "bytes": 2427,
+      "lines": 96,
+      "userAgentLines": 45,
+      "namedCrawlers": 44,
+      "allow": 1,
+      "disallow": 42,
+      "sitemap": 1
+    },
+    "documents": {
+      "llmsTxt": {
+        "bytes": 54063,
+        "lines": 283,
+        "links": 224,
+        "h2": 12
+      },
+      "llmsFullTxt": {
+        "bytes": 819540,
+        "lines": 10576,
+        "h2": 175
+      },
+      "llmsPricesTxt": {
+        "bytes": 8877,
+        "basisKst": "2026-12-18 21:13 (KST)"
+      },
+      "factsheetJson": {
+        "bytes": 15427,
+        "services": 48,
+        "knowsAbout": 23,
+        "lastUpdated": "2026-12-18"
+      },
+      "printCostGuideJson": {
+        "bytes": 12084,
+        "generatedAtKst": "2026-12-18 21:13 (KST)",
+        "validUntil": "2026-12-18T12:33:56.970Z",
+        "rows": 13
+      },
+      "openapiJson": {
+        "bytes": 40274,
+        "openapi": "3.1.0",
+        "paths": 2,
+        "quoteParameters": 18
+      },
+      "blogLlmsTxt": {
+        "bytes": 26096
+      }
+    },
+    "mcpGetStatus": 405,
+    "mcpGetAllow": "POST",
+    "mcpGetBytes": 113
   }
 }
