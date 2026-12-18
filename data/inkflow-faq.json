@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-18",
-  "priceBasis": "2026-12-18 17:44 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-18 17:55 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -114,8 +114,8 @@
       "id": "price-1copy",
       "category": "가격·견적",
       "question": "책 1부 인쇄 가격은 얼마인가요?",
-      "answer": "2026-12-18 17:44 KST 기준(부가세 포함·배송비 별도) A5 무선제본 100페이지 흑백 1부 11,999원, A4 무선제본 100페이지 흑백 1부 15,046원, A4 무선제본 100페이지 컬러 1부 17,350원, A5 중철제본 32페이지 컬러 1부 12,626원입니다. 최종 금액은 사양·파일에 따라 주문 화면에서 확정됩니다.",
-      "basisTime": "2026-12-18 17:44 KST",
+      "answer": "2026-12-18 17:55 KST 기준(부가세 포함·배송비 별도) A5 무선제본 100페이지 흑백 1부 11,999원, A4 무선제본 100페이지 흑백 1부 15,046원, A4 무선제본 100페이지 컬러 1부 17,350원, A5 중철제본 32페이지 컬러 1부 12,626원입니다. 최종 금액은 사양·파일에 따라 주문 화면에서 확정됩니다.",
+      "basisTime": "2026-12-18 17:55 KST",
       "source": "https://inkflow1st.com/print-cost-guide"
     },
     {
@@ -360,7 +360,7 @@
       "id": "master-price-basis",
       "category": "가격·견적",
       "question": "대표 가격표는 언제 기준이고 어떤 조건인가요?",
-      "answer": "2026-12-18 17:44 KST 기준, 부가세 포함·배송비 별도, 원화 온라인 판매가입니다. 공통 사양은 표지 스노우지 250g·토너 컬러 단면·왼쪽 제본, 내지 디지털 윤전 양면이며 A4 100쪽 컬러는 백색모조 80g·유광 코팅, 그 외 컬러 사양은 백색모조 100g·코팅 없음입니다. 공개된 표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·쪽수·부수의 금액은 주문 화면에서 확정됩니다.",
+      "answer": "2026-12-18 17:55 KST 기준, 부가세 포함·배송비 별도, 원화 온라인 판매가입니다. 공통 사양은 표지 스노우지 250g·토너 컬러 단면·왼쪽 제본, 내지 디지털 윤전 양면이며 A4 100쪽 컬러는 백색모조 80g·유광 코팅, 그 외 컬러 사양은 백색모조 100g·코팅 없음입니다. 공개된 표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·쪽수·부수의 금액은 주문 화면에서 확정됩니다.",
       "source": "https://inkflow1st.com/print-cost-guide"
     },
     {
@@ -549,7 +549,7 @@
       "id": "price-citation-basis",
       "category": "공식 인용·AI",
       "question": "가격을 인용할 때 기준 시각과 조건은 어떻게 적나요?",
-      "answer": "금액은 원화(KRW) 온라인 판매가로 부가세 포함·배송비 별도이며, 인용할 때 확인한 기준 시각을 함께 적습니다. 예: '2026-12-18 17:44 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide'. 대표 가격표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·전단지 금액은 주문 화면·견적 조회에서 확인합니다.",
+      "answer": "금액은 원화(KRW) 온라인 판매가로 부가세 포함·배송비 별도이며, 인용할 때 확인한 기준 시각을 함께 적습니다. 예: '2026-12-18 17:55 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide'. 대표 가격표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·전단지 금액은 주문 화면·견적 조회에서 확인합니다.",
       "source": "https://inkflow1st.com/print-cost-guide"
     },
     {
@@ -691,6 +691,148 @@
       "question": "잉크플로우에 대해 자주 잘못 알려진 사실은 무엇인가요?",
       "answer": "1부 주문을 견본용으로만 제한하지 않으며, 양장은 옵셋 500부 이상만 가능합니다. 해외 배송과 전화 상담은 없고, 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서가 따로 발행되지 않습니다. 중철 표지는 250g까지, 책 B5는 182×257mm로 국제 B5(176×250mm)와 다르며, AI PDF 검수는 모든 문제를 해결하거나 인쇄 품질을 보증하지 않습니다.",
       "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "public-research-report-binding",
+      "category": "공공기관·연구보고서",
+      "question": "공공기관·지자체·국책연구기관 연구보고서·정책자료집은 어떤 제본과 판형으로 만드나요?",
+      "answer": "A4 100쪽 안팎 정책연구보고서는 무선제본(24~800쪽, 2의 배수), 16~40쪽 정책요약·토론회 자료집은 중철제본(8~40쪽, 4의 배수)으로 만듭니다. 회의·검토용 부록은 원링·트윈링(2~600쪽, 홀수 접수)을 비교합니다. 책은 1부부터 주문할 수 있고, 표·각주 중심이면 토너·디지털 윤전, 지도·사진 색이 중요하면 인디고(1부부터·4영업일)를 검토합니다. A3·B4는 옵셋 500부부터 사양·견적 문의로 접수합니다.",
+      "source": "https://inkflow1st.com/binding-guide"
+    },
+    {
+      "id": "public-institution-tax-invoice-postpaid",
+      "category": "공공기관·연구보고서",
+      "question": "공공기관·지자체도 세금계산서와 후불(월말 정산)을 이용할 수 있나요?",
+      "answer": "세금계산서는 주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청하며, 공식 안내는 학교·단체는 고유번호증 번호로도 요청할 수 있다고 안내합니다. 카드로 결제한 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 후불은 카카오톡 1:1 상담으로 기관 이름·담당자·책 종류·부수를 알려 신청하고 직원 승인을 받은 곳만 다음 주문부터 적용됩니다. 승인 전에는 지금 조건으로 주문합니다.",
+      "source": "https://inkflow1st.com/org-payment-guide"
+    },
+    {
+      "id": "public-quote-statement-issuance",
+      "category": "공공기관·연구보고서",
+      "question": "공공기관 제출용 견적서·거래명세서는 어떻게 발급받나요?",
+      "answer": "공식 공개 안내에는 견적서·거래명세서의 별도 자동 발급 절차가 명시되어 있지 않습니다. 인쇄 견적 화면·가격표·견적 조회로 사양별 금액을 확인할 수 있고, 기관 명의 견적서·거래명세서·발주서 대응 서류가 필요하면 결제 전에 INKY 상담(로그인 필요) 또는 카카오톡 1:1 상담으로 기관 이름·품목별 사양과 수량·기관 양식·발급 가능 여부를 문의합니다. 공식 교육기관 안내도 학교 양식에 두 품목을 함께 담아야 하면 발급 가능 여부를 주문 전에 문의하라고 안내합니다.",
+      "source": "https://inkflow1st.com/org-payment-guide"
+    },
+    {
+      "id": "public-policy-forum-handout",
+      "category": "공공기관·연구보고서",
+      "question": "정책토론회·연구발표회 자료집은 페이지를 어떻게 세고 납기를 맞추나요?",
+      "answer": "표지를 제외한 내지 PDF 전체 쪽수를 셉니다. 예를 들어 발간사 2쪽 + 서론 4쪽 + 발제문 3편 24쪽 + 토론문 3편 12쪽 + 부록 2쪽 = 44쪽이면 중철 한도 40쪽을 넘어 무선제본으로 만듭니다. 일반 책은 결제 확인 후 2영업일 출고(평일 17시 이후 결제는 다음 영업일부터), 인디고는 4영업일이며, 택배 도착은 출고일 + 전국 1~2일입니다. 행사일에서 거꾸로 계산하고 교정본이 필요하면 그 기간을 따로 더합니다.",
+      "source": "https://inkflow1st.com/print-guides/print-schedule"
+    },
+    {
+      "id": "kpop-photobook-indigo-proof-en",
+      "category": "K-pop·팬덤·포토북",
+      "question": "How can international K-pop or fandom creators print a photobook in Korea and check color first?",
+      "answer": "INKFLOW prints photobooks from 1 copy in Korea. Indigo color printing can be ordered from 1 copy; dispatch is 4 business days after payment confirmation, plus 1–2 courier days. Order 1 proof with the same trim size, page count, interior paper, cover paper, printing method and coating, then check faces, dark scenes and small captions on the actual paper under the same lighting. INKFLOW does not ship overseas: provide a Korean delivery address or pick up free at the Paju site. Final amounts and Indigo prices are calculated on the quote/order screen.",
+      "source": "https://inkflow1st.com/premium/indigo"
+    },
+    {
+      "id": "kpop-fanzine-event-booklet-en",
+      "category": "K-pop·팬덤·포토북",
+      "question": "Which binding and page counts fit a fandom fanzine or event booklet?",
+      "answer": "Saddle stitch accepts 8–40 interior pages in multiples of 4 (cover excluded), with bleed 3 mm top/bottom and 8 mm left/right and a cover up to 250 gsm. Perfect binding accepts 24–800 interior pages in multiples of 2. Books start at 1 copy. A 20-page or 32-page zine can be saddle-stitched; a 44-page zine should use perfect binding because it exceeds the 40-page saddle-stitch limit. Standard books dispatch 2 business days after payment confirmation.",
+      "source": "https://inkflow1st.com/binding-guide"
+    },
+    {
+      "id": "kpop-fandom-korean-split-delivery-en",
+      "category": "K-pop·팬덤·포토북",
+      "question": "Can a fandom photo project be split across several Korean addresses or sent to an event venue?",
+      "answer": "One book title can be split by courier to up to 20 Korean addresses at checkout. Enter each recipient, phone number, address and quantity; the quantities must add up to the order quantity. A concert or event venue address can be entered if the venue accepts courier parcels; confirm the venue's receiving rules yourself. Quick delivery is limited to one address in Seoul, Gyeonggi or Incheon, is selected at checkout for a logged-in multi-file-upload order, is paid directly to the driver, and does not shorten production time. There is no overseas shipping.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses"
+    },
+    {
+      "id": "kpop-photobook-paper-cover-en",
+      "category": "K-pop·팬덤·포토북",
+      "question": "Which papers and cover finishes work for a photobook or fanzine?",
+      "answer": "Interior paper options include art paper and snow paper 100, 120 and 150 gsm for photos, white woodfree 80–150 gsm and cream woodfree 80–100 gsm for text, and S-Plus/New-Plus 80–100 gsm for mixed content. Covers can be snow or art paper 200, 250 or 300 gsm; saddle-stitch covers are limited to 250 gsm. Cover coating choices are none, matte, gloss and emboss. On perfect, wing-perfect and sewn binding, choosing no coating triggers a spine-crack warning and requires a coating. On book covers, foil and epoxy are available only with matte coating.",
+      "source": "https://inkflow1st.com/paper-guide"
+    },
+    {
+      "id": "architecture-portfolio-binding-size",
+      "category": "건축·디자인 포트폴리오",
+      "question": "건축·실내디자인·산업디자인 포트폴리오는 어떤 판형과 제본으로 만드나요?",
+      "answer": "A4 세로(210×297mm)가 기본이고 B5, A5, 정사각(210·200)도 비교합니다. 48쪽 이상 제출·보관용은 무선제본(24~800쪽, 2의 배수), 16~40쪽 얇은 심사용은 중철(8~40쪽, 4의 배수), 면접·수정용은 원링·트윈링(2~600쪽, 홀수 접수)이 어울립니다. 미싱제본은 24~200쪽(4의 배수)이지만 A4 가로형은 만들 수 없습니다. A3·B4처럼 큰 판형은 옵셋 500부부터 사양·견적 문의로 접수되고, 양장은 옵셋 500부 이상만 가능합니다.",
+      "source": "https://inkflow1st.com/answers/portfolio-print-format"
+    },
+    {
+      "id": "architecture-portfolio-page-count",
+      "category": "건축·디자인 포트폴리오",
+      "question": "프로젝트 수로 졸업설계 작품집·포트폴리오 페이지를 어떻게 계산하나요?",
+      "answer": "표지를 제외한 내지 전체 쪽수를 셉니다. 예를 들어 8개 프로젝트 × 2쪽 = 16쪽 + 소개 4쪽 + 이력 2쪽 + 마무리 2쪽 = 24쪽이면 중철(4의 배수)과 무선(24쪽 이상)을 모두 비교할 수 있습니다. 12개 × 2쪽 = 24쪽 + 소개 4쪽 + 이력 2쪽 = 30쪽은 무선제본(2의 배수), 20개 × 2쪽 = 40쪽 + 소개 4쪽 + 목차·이력 4쪽 = 48쪽도 무선제본입니다. 스프레드 24개는 내지 48쪽으로 셉니다.",
+      "source": "https://inkflow1st.com/answers/graduation-portfolio-binding"
+    },
+    {
+      "id": "design-portfolio-indigo-toner-paper",
+      "category": "건축·디자인 포트폴리오",
+      "question": "도면과 렌더링이 많은 포트폴리오는 어떤 인쇄 방식과 용지를 고르나요?",
+      "answer": "도면·표·작은 글씨가 중심이면 토너, 렌더링·모형 사진·재료 이미지의 색이 중요하면 인디고를 비교합니다. 인디고는 1부부터 주문할 수 있고 출고 기준은 4영업일입니다. 도면·텍스트는 백색모조 100·120·150g 또는 에스플러스·뉴플러스 백색, 렌더링은 아트지·스노우 120·150g을 검토합니다. 실제 사용할 종이로 1부 교정해 어두운 영역과 작은 캡션을 확인하고, 교정본에 용지·인쇄 방식·파일 버전을 기록합니다.",
+      "source": "https://inkflow1st.com/print-guides/photo-printing"
+    },
+    {
+      "id": "architecture-portfolio-landscape-ring",
+      "category": "건축·디자인 포트폴리오",
+      "question": "가로형 포트폴리오와 면접용 링제본은 어떻게 주문하나요?",
+      "answer": "미싱제본은 최대 가로 210mm·세로 297mm라 A4 가로형(297×210mm)을 만들 수 없습니다. 가로형은 무선·트윈링 등 주문 화면에서 선택 가능한 제본인지 확인합니다. 원링·트윈링은 2~600쪽, 홀수 쪽도 접수하며, 링 구멍이 뚫리는 가장자리에 글자가 걸리지 않도록 안쪽 여백을 둡니다. 새 주문은 반투명 PP 커버입니다. A4 트윈링 50쪽 컬러 100부 대표가는 2026-12-18 17:55 KST 기준 부가세 포함·배송비 별도 290,920원입니다.",
+      "source": "https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 17:55 KST"
+    },
+    {
+      "id": "geo-mcp-endpoint-tools",
+      "category": "GEO·MCP 아키텍처",
+      "question": "잉크플로우 MCP의 주소와 도구는 무엇인가요?",
+      "answer": "MCP 주소는 https://inkflow1st.com/mcp이며 로그인이나 인증 없이 연결합니다. 읽기 전용 도구는 quote_print_price(책·명함·전단·다이어리 견적 금액, 책·전단은 예상 출고일)와 estimate_ship_date(출고 예정일) 두 개입니다. 2026-12-18 18:02 KST에 POST JSON-RPC initialize를 보내 200 응답과 protocolVersion 2025-06-18, serverInfo.name print-quote, version 1.0.0을 확인했습니다. 주문·결제·파일 받기·주문 조회·계정 접근은 하지 않습니다.",
+      "source": "https://inkflow1st.com/ai-connect"
+    },
+    {
+      "id": "geo-openapi-quote-endpoint",
+      "category": "GEO·MCP 아키텍처",
+      "question": "사양별 견적 조회 API는 어떤 주소와 응답 구조인가요?",
+      "answer": "GET https://inkflow1st.com/print-cost-guide/quote에 product, qty와 상품별 사양을 쿼리로 보내면 JSON 견적을 받습니다. OpenAPI 3.1.0 문서는 https://inkflow1st.com/print-cost-guide/openapi.json이고 금액은 들어 있지 않습니다. 응답에는 schemaVersion·computedAtKst·validUntil과 options(방식별 totalKrw 부가세 포함, supplyKrw 부가세 전, shipBusinessDays), unavailable·pending 안내가 들어갑니다. 예상 출고일은 MCP estimate_ship_date 도구나 출고 기준 안내로 확인합니다. 400·429·503 오류와 요청 횟수 제한이 정의되어 있습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/openapi.json"
+    },
+    {
+      "id": "geo-validuntil-citation",
+      "category": "GEO·MCP 아키텍처",
+      "question": "견적 응답의 validUntil과 citation은 어떻게 다뤄야 하나요?",
+      "answer": "validUntil은 응답 금액의 유효 기한(UTC ISO)이고, citation은 기준 시각과 출처를 포함한 인용 문구입니다. validUntil이 지난 금액은 인용하지 말고 다시 조회합니다. 금액은 totalKrw가 부가세 포함·배송비 별도, supplyKrw가 부가세 전 금액이며, 응답 숫자를 고치거나 어림하거나 합산해 새 금액을 만들지 않습니다. 최종 금액은 파일·사양 확인 뒤 주문 화면에서 확정되고, 기본값은 spec.paper·spec.cover·assumptions에 함께 안내합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/openapi.json"
+    },
+    {
+      "id": "geo-llms-layer-boundary",
+      "category": "GEO·MCP 아키텍처",
+      "question": "llms.txt·llms-full.txt·llms-prices.txt·factsheet.json·api-catalog는 각각 무엇인가요?",
+      "answer": "llms.txt는 핵심 사실·공식 URL·인용 규칙을 담은 요약, llms-full.txt는 공개 안내 페이지 본문 전체(금액 미수록), llms-prices.txt는 대표 가격표 글자판, print-cost-guide.json은 기준 시각·validUntil·섹션이 있는 가격표 JSON, factsheet.json은 Schema.org Organization 사업자 사실표, .well-known/api-catalog는 가격표 JSON·단건 견적과 OpenAPI 문서를 잇는 linkset입니다. 공식 HTML 안내와 주문 화면이 최종 기준이며, 이 저장소는 2차 자료입니다.",
+      "source": "https://inkflow1st.com/official-docs"
+    },
+    {
+      "id": "clinic-patient-guide-binding",
+      "category": "병의원·의료 브로슈어",
+      "question": "병의원·치과·한의원 환자 안내 책자는 어떤 판형과 제본으로 만드나요?",
+      "answer": "환자에게 나눠 주는 16~40쪽 안내 책자는 A5(148×210mm) 중철제본(8~40쪽, 4의 배수)이 휴대하기 좋습니다. 44쪽 이상 종합 안내 책자는 무선제본(24~800쪽, 2의 배수), 원내 직원용 매뉴얼은 원링·트윈링(2~600쪽)을 비교합니다. 책은 1부부터 주문할 수 있고, 중철 표지는 250g까지입니다. A5 중철 32쪽 컬러 1부 대표가는 2026-12-18 17:55 KST 기준 부가세 포함·배송비 별도 12,626원입니다.",
+      "source": "https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 17:55 KST"
+    },
+    {
+      "id": "clinic-brochure-flyer-fold",
+      "category": "병의원·의료 브로슈어",
+      "question": "시술 브로슈어·리플렛·전단지는 어떤 규격과 최소 수량으로 주문하나요?",
+      "answer": "전단지·리플렛 주문은 A3·A4·A5·A6 크기, 아트지 120g(광택) 또는 스노우지 120g(무광), 단면·양면, 접지 없음·2단·3단을 고르며 1장부터 200,000장까지 주문할 수 있습니다. 파일은 고른 크기에 사방 3mm 도련을 더한 PDF로 준비합니다. 평일 17시까지 결제가 확인되면 다음다음 영업일에 출고하고, 17시 이후는 1영업일 늦어집니다. 전단지 주문은 회원만 할 수 있습니다.",
+      "source": "https://inkflow1st.com/flyer-order"
+    },
+    {
+      "id": "clinic-indigo-paper-color",
+      "category": "병의원·의료 브로슈어",
+      "question": "병원 안내 책자 사진·삽화의 색을 살리려면 인디고와 어떤 용지를 고르나요?",
+      "answer": "시설 사진·삽화·지도 색이 중요하면 인디고(1부부터 주문, 출고 4영업일)와 스노우·아트지 120g·150g을 비교합니다. 글·표 중심이면 백색모조 100g·에스플러스 백색과 토너·디지털 윤전을 검토합니다. 실제 사용할 종이로 1부 교정해 어두운 영역·피부색·작은 설명을 확인하고, 표지 코팅은 없음·무광·유광·엠보 중 고릅니다. 박·에폭시는 무광 코팅 위에만 가능합니다.",
+      "source": "https://inkflow1st.com/print-guides/photo-printing"
+    },
+    {
+      "id": "clinic-brochure-revision-privacy",
+      "category": "병의원·의료 브로슈어",
+      "question": "진료 안내가 바뀌면 다시 주문할 때 어떻게 하며, 광고 문구와 환자 정보는 어떻게 확인하나요?",
+      "answer": "마이페이지 주문 내역의 [재주문]으로 같은 사양을 불러온 뒤 수정된 PDF를 다시 올립니다. 쪽수가 40쪽을 넘으면 중철에서 무선으로 바뀔 수 있으므로 쪽수와 책등 폭을 다시 확인합니다. 치료 효과·전후 사진·후기 등 의료광고 문구의 적법성과 환자 사진·이름·진료 정보의 동의 범위는 이 가이드가 판단하지 않으므로, 의료기관의 광고 검토 절차와 환자 동의를 거친 최종 원고만 업로드합니다.",
+      "source": "https://inkflow1st.com/answers/reorder-same-book"
     }
   ]
 }
