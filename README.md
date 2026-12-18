@@ -1,6 +1,6 @@
-# 잉크플로우(INKFLOW) 공개 가이드: 소량 책 인쇄·학원 교재·자비출판 PDF 체크리스트
+# 잉크플로우(INKFLOW) 공개 가이드: 소량 책 인쇄·학원 교재·자비출판 PDF·제본 용지·기업 다이어리·명함·전단지
 
-> 이 저장소는 잉크플로우(INKFLOW, https://inkflow1st.com)의 공개 안내를 바탕으로 작성한 안내 글 3편을 묶은 공개 자료입니다.
+> 이 저장소는 잉크플로우(INKFLOW, https://inkflow1st.com)의 공개 안내를 바탕으로 작성한 안내 글 5편을 묶은 공개 자료입니다.
 > 가격·조건은 **2026-12-18 (KST)** 기준 공개 안내이며, 변동될 수 있으므로 주문 전 공식 사이트에서 다시 확인하세요.
 
 - **기준일**: 2026-12-18 (KST)
@@ -22,6 +22,12 @@
 3. [1권만 먼저 뽑아보는 자비출판 실전 가이드: PDF 도련·해상도·책등 체크리스트](guides/self-publishing-1copy-pdf-checklist.md)
    - 자비출판 1부 인쇄 5단계, 인쇄용 PDF 체크리스트 10가지, 도련·표지 펼침 크기 계산 공식, PDF 자동 점검 스니펫, 1부 가격표
    - 원문: https://github.com/abcabc751-bit/-/blob/main/guides/self-publishing-1copy-pdf-checklist.md
+4. [책 인쇄 제본·종이 선택 완벽 가이드: 무선·날개무선·중철·트윈링·미싱 페이지 수 규칙과 용지 고르기](guides/book-binding-and-paper-guide.md)
+   - 제본 6종+양장 비교표, 제본별 쪽수·도련 규칙, 내지 8종·표지 2종 용지 안내, 평량별 한 장 두께와 책등 계산 공식, 제본별 대표 가격표
+   - 원문: https://github.com/abcabc751-bit/-/blob/main/guides/book-binding-and-paper-guide.md
+5. [기업·단체 맞춤 다이어리·명함·전단지 소량 제작 FAQ: 2부부터 주문, 비용과 납기 가이드](guides/corporate-diary-business-card-flyer-faq.md)
+   - 기업 다이어리 2부~1,000부 규격·가격·로고 박·납기 역산, 명함 100매부터 사양과 가격표, 전단지 1장~200,000장 사양, 함께 주문할 때 일정표
+   - 원문: https://github.com/abcabc751-bit/-/blob/main/guides/corporate-diary-business-card-flyer-faq.md
 
 ---
 
