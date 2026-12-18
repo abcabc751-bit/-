@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 04:48 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 05:11 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -6435,6 +6435,166 @@
       "answer": "42차 확장으로 가이드 220편(1~220번)·FAQ 846문항·215개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs)가 2026-12-19 04:56 KST 모두 HTTP 200이었고, /mcp(도구 2개, GET 405), Quote API(18개 파라미터)가 확인됐습니다. 최신 허브는 guides/220이며 guides/215에 220편 최신 허브 안내 1줄을 추가해 41차 스냅샷으로 보존했습니다.",
       "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/220-inkflow-220-guides-and-846-faq-215-topics-hub.md",
       "basisTime": "2026-12-19 04:56~05:10 KST"
+    },
+    {
+      "id": "mfg221-catalog-manual-prices",
+      "category": "제조업·IT·하드웨어 B2B 제품 카탈로그·사용설명서·QR 워런티 카드·전시회 리플렛 인쇄",
+      "question": "제품 카탈로그 A4 100~300쪽과 사용설명서 A5·B5·트윈링 가격은?",
+      "answer": "2026-12-19 05:22~05:23 KST 실측(부가세 포함·배송비 별도): A4 무선 백색모조 100g 컬러는 100쪽 30부 112,208원·100부 348,461원, 200쪽 100부 547,282원·300부 1,641,846원, 300쪽 100부 746,100원, 200쪽 흑백 100부 399,986원(디지털 윤전 최저). 매뉴얼은 A5 100쪽 컬러 100부 토너 304,388원·300부 913,090원, 200쪽 100부 522,526원·30부 167,966원, A5 100쪽 흑백 100부 239,038원입니다. B5 100쪽 컬러 100부 348,461원(A4와 같은 금액), A4 트윈링 100쪽 컬러 30부 123,306원·100부 384,117원, A4 200쪽 흑백 100부 461,806원, A4 100쪽 컬러 1부 교정본 18,236원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/221-manufacturing-it-b2b-product-catalog-manual-qr-warranty-card-guide.md",
+      "basisTime": "2026-12-19 05:22~05:23 KST"
+    },
+    {
+      "id": "mfg221-premium-flap-offset",
+      "category": "제조업·IT·하드웨어 B2B 제품 카탈로그·사용설명서·QR 워런티 카드·전시회 리플렛 인쇄",
+      "question": "고급지 카탈로그(아트지 150g·스노우 150g)·날개무선·500부 옵셋 경계는?",
+      "answer": "2026-12-19 05:23~05:24 KST 실측: A4 무선 100쪽 컬러 100부 아트지 150g 토너 652,416원·인디고 1,059,010원, 200쪽 100부 토너 1,217,722원·인디고 1,993,998원(디지털 윤전 CHECKING). 스노우 150g은 같은 쪽수 금액이 같고(100쪽 652,416원), 표지 아트지 300g 유광은 200쪽 100부 1,229,198원(+11,476원), 백색모조 120g 100쪽 100부 토너 589,873원입니다. A4 날개 80mm 100쪽 아트지 150g 100부 토너 834,598원(무선 대비 +182,182원·+27.9%, 인디고 BINDING_NOT_SUPPORTED). 500부는 A4 100쪽 컬러 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 20.7%, 200쪽 컬러 디지털 윤전 2,736,410원이 옵셋 3,869,377원보다 29.3% 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/221-manufacturing-it-b2b-product-catalog-manual-qr-warranty-card-guide.md",
+      "basisTime": "2026-12-19 05:23~05:24 KST"
+    },
+    {
+      "id": "mfg221-flyer-warranty-card",
+      "category": "제조업·IT·하드웨어 B2B 제품 카탈로그·사용설명서·QR 워런티 카드·전시회 리플렛 인쇄",
+      "question": "전시회 3단 리플렛과 보증 카드·QR 워런티 카드(명함) 가격은?",
+      "answer": "2026-12-19 05:24 KST 실측: 전단(표준 견적) A4 양면 3단 접지 500장 69,300원·1,000장 94,600원·2,000장 138,600원, A5 양면 2단 1,000장 63,840원, A4 접지 없음 1,000장 57,200원, A3 양면 3단 1,000장 163,176원입니다. 프리미엄 명함(90×50mm 랑데뷰 내추럴 240g, 디자인 1종)은 양면 100매 3,469원·500매 10,732원·1,000매 18,692원·2,000매 33,770원, 단면 500매 9,583원입니다. 50매는 OUT_OF_RANGE(디자인 1종당 100~2,000매)이고 제작 2~3영업일·회원 로그인 필요입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/221-manufacturing-it-b2b-product-catalog-manual-qr-warranty-card-guide.md",
+      "basisTime": "2026-12-19 05:24 KST"
+    },
+    {
+      "id": "mfg221-package-split",
+      "category": "제조업·IT·하드웨어 B2B 제품 카탈로그·사용설명서·QR 워런티 카드·전시회 리플렛 인쇄",
+      "question": "B2B 4종 패키지 합계와 20곳 분할배송·세금계산서는?",
+      "answer": "각 상품을 따로 주문합니다(부가세 포함·배송비 별도). 2026-12-19 05:22~05:24 KST 실측으로 A4 200쪽 컬러 100부 547,282원 + A5 100쪽 컬러 100부 304,388원 + A4 3단 1,000장 94,600원 + 명함 양면 500매 10,732원 = 957,002원입니다. 아트지 150g 100쪽 100부(토너 652,416원) 세트는 1,062,136원, 300부 세트(1,641,846+913,090+94,600+10,732)는 2,660,268원, 전시회 A3 3단 1,000장+명함 500매 세트는 173,908원입니다. 책 한 종류는 택배로 20곳까지 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원)이고 곳마다 부수 합계=주문 부수입니다. 세금계산서는 주문 조회에서 요청, 후불은 카톡 상담 승인 다음 주문부터입니다.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide · https://github.com/abcabc751-bit/-/blob/main/guides/221-manufacturing-it-b2b-product-catalog-manual-qr-warranty-card-guide.md",
+      "basisTime": "2026-12-19 05:20~05:24 KST"
+    },
+    {
+      "id": "beauty222-lookbook-artpaper",
+      "category": "뷰티·화장품·패션·주얼리 룩북·브랜드북·케어 카드·신제품 리플렛 고화질 인쇄",
+      "question": "아트지 150g·스노우 150g 룩북 A4·A5·정사각 가격과 차이는?",
+      "answer": "2026-12-19 05:25~05:26 KST 실측: A4 무선 100쪽 컬러 100부 아트지 150g 토너 652,416원·인디고 1,059,010원(30부 210,340원), 200쪽 100부 토너 1,217,722원·인디고 1,993,998원, 64쪽 100부 448,897원입니다. A5 100쪽 100부 토너 355,322원·30부 114,385원. 스노우 150g은 같은 쪽수 아트지 150g과 같은 금액입니다. 정사각(210) 100쪽 스노우 150g 100부 토너 642,750원·인디고 733,637원, 64쪽 아트지 150g 100부 439,236원. 120g은 100쪽 100부 토너 588,616원(150g보다 9.8% 낮음)입니다. 디지털 윤전은 전부 CHECKING입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/222-beauty-fashion-cosmetics-jewelry-lookbook-brandbook-care-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 05:25~05:26 KST"
+    },
+    {
+      "id": "beauty222-indigo-square",
+      "category": "뷰티·화장품·패션·주얼리 룩북·브랜드북·케어 카드·신제품 리플렛 고화질 인쇄",
+      "question": "인디고 고화질 차이, 표지 300g·날개무선, 500부 경계는?",
+      "answer": "2026-12-19 05:25~05:26 KST 실측: A4 100쪽 아트지 150g 100부에서 토너 652,416원·인디고 1,059,010원(+406,594원, +62.3%), 200쪽은 1,217,722원·1,993,998원(+776,276원, +63.7%)입니다. 표지 아트지 300g+유광은 100쪽 100부 663,872원(+11,456원, +1.76%)·30부 214,037원, 표지 스노우 300g은 100쪽 스노우 150g 30부 211,784원(+1,444원)입니다. A4 날개 80mm는 100쪽 아트지 150g 100부 토너 834,598원, 200쪽 스노우 150g 100부 토너 1,542,571원(무선 대비 +324,849원·+26.7%, 인디고 BINDING_NOT_SUPPORTED). 500부는 아트지 150g 100쪽 옵셋 2,460,486원이 토너 3,261,863원보다 24.6% 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/222-beauty-fashion-cosmetics-jewelry-lookbook-brandbook-care-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 05:25~05:26 KST"
+    },
+    {
+      "id": "beauty222-carecard-flyer",
+      "category": "뷰티·화장품·패션·주얼리 룩북·브랜드북·케어 카드·신제품 리플렛 고화질 인쇄",
+      "question": "케어 카드(시술·제품 사용 카드)와 신제품 리플렛 가격·최소 수량은?",
+      "answer": "케어 카드는 프리미엄 명함(90×50mm 랑데뷰 내추럴 240g, 디자인 1종)으로 만듭니다. 2026-12-19 05:27 KST 실측: 양면 100매 3,469원·200매 5,400원·500매 10,732원·1,000매 18,692원·2,000매 33,770원, 단면 100매 3,111원·500매 9,583원입니다(50매 OUT_OF_RANGE, 제작 2~3영업일). 신제품 리플렛(전단 표준 견적)은 A4 양면 3단 1,000장 94,600원·2,000장 138,600원, A4 2단 1,000장 81,400원, A5 3단 1,000장 77,040원·500장 58,850원, A5 2단 1,000장 63,840원, A4 접지 없음 500장 35,200원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/222-beauty-fashion-cosmetics-jewelry-lookbook-brandbook-care-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 05:27 KST"
+    },
+    {
+      "id": "beauty222-package-500",
+      "category": "뷰티·화장품·패션·주얼리 룩북·브랜드북·케어 카드·신제품 리플렛 고화질 인쇄",
+      "question": "뷰티 세트(룩북+케어 카드+리플렛) 합계와 중철 표지 제한은?",
+      "answer": "2026-12-19 05:25~05:27 KST 실측, 각 상품 따로 주문(부가세 포함·배송비 별도): A4 100쪽 아트지 150g 100부 652,416원 + 케어 카드 양면 500매 10,732원 + A4 3단 1,000장 94,600원 = 757,748원, 200쪽 세트 1,323,054원, 정사각 100쪽 스노우 150g 세트 748,082원, 30부 세트(210,340+3,469+69,300) 283,109원입니다. 중철은 8~40쪽·4의 배수이고 표지는 250g까지로, A5 중철 16쪽 + 표지 스노우 300g은 SADDLE_COVER_MAX 오류입니다. A4 중철 32쪽 아트지 150g 100부 토너 447,425원, A5 중철 24쪽 스노우 150g 100부 토너 353,207원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/222-beauty-fashion-cosmetics-jewelry-lookbook-brandbook-care-card-leaflet-guide.md",
+      "basisTime": "2026-12-19 05:25~05:27 KST"
+    },
+    {
+      "id": "fest223-program-saddle",
+      "category": "공연·마라톤·지역축제 프로그램북·악보집·대본집 중철·트윈링·무선 인쇄",
+      "question": "공연·마라톤 프로그램북 A5·A4 중철 8~40쪽 가격은?",
+      "answer": "2026-12-19 05:27~05:28 KST 실측: A5 중철 컬러 100부는 8쪽 180,040원(토너 최저)·16쪽 213,861원·24쪽 236,819원·32쪽 259,766원·40쪽 282,714원, 32쪽 30부 83,434원·300부 778,650원·500부 1,298,661원입니다. A4 중철은 16쪽 233,547원·24쪽 256,504원·32쪽 279,452원·40쪽 302,405원, 16쪽 300부 700,642원, 32쪽 30부 89,568원(디지털 윤전)입니다. 44쪽은 OUT_OF_RANGE(8~40쪽·4의 배수)이고 표지 스노우 300g은 SADDLE_COVER_MAX입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/223-culture-sports-festival-marathon-concert-program-book-band-score-script-guide.md",
+      "basisTime": "2026-12-19 05:27~05:28 KST"
+    },
+    {
+      "id": "fest223-twin-script",
+      "category": "공연·마라톤·지역축제 프로그램북·악보집·대본집 중철·트윈링·무선 인쇄",
+      "question": "대본집·희곡집·연출 대본을 트윈링으로 만들면 얼마인가요?",
+      "answer": "2026-12-19 05:27~05:28 KST 실측: A5 트윈링 100쪽 흑백 30부 97,787원·100부 304,746원, A5 200쪽 흑백 100부 450,830원, A4 100쪽 컬러 30부 123,306원·100부 384,117원, A5 100쪽 컬러 100부 토너 367,527원(디지털 윤전 371,322원)입니다. 트윈링·원링은 2~600쪽·홀수 가능·반투명 PP 커버이며 600쪽을 넘으면 상·하권으로 나눕니다. 1부 교정본은 A4 100쪽 컬러 18,236원·흑백 15,046원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/223-culture-sports-festival-marathon-concert-program-book-band-score-script-guide.md",
+      "basisTime": "2026-12-19 05:27~05:28 KST"
+    },
+    {
+      "id": "fest223-score-paper-offset",
+      "category": "공연·마라톤·지역축제 프로그램북·악보집·대본집 중철·트윈링·무선 인쇄",
+      "question": "악보집을 미색모조로 만들면 얼마이고 500부 옵셋 경계는?",
+      "answer": "2026-12-19 05:28~05:29 KST 실측: A4 무선 100쪽 흑백 100부에서 미색모조 80g 233,317원·미색모조 100g 259,112원·백색모조 100g 258,345원(디지털 윤전), 백색모조 120g은 토너 469,000원(디지털 윤전 CHECKING)입니다. 미색모조 80g이 백색모조 100g보다 9.7% 낮고 눈부심이 적습니다. A4 100쪽 흑백 500부는 디지털 윤전 1,291,731원이 옵셋 1,391,564원보다 7.2% 낮고, A4 100쪽 흑백 300부 775,037원·A5 300부 717,111원입니다. A5 100쪽 흑백 100부 239,038원·200쪽 380,680원, 100쪽 컬러 100부 토너 304,388원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/223-culture-sports-festival-marathon-concert-program-book-band-score-script-guide.md",
+      "basisTime": "2026-12-19 05:28~05:29 KST"
+    },
+    {
+      "id": "fest223-package-split",
+      "category": "공연·마라톤·지역축제 프로그램북·악보집·대본집 중철·트윈링·무선 인쇄",
+      "question": "축제 프로그램북 세트 합계와 미싱 소장본·분할배송은?",
+      "answer": "2026-12-19 05:27~05:30 KST 실측, 각 상품 따로 주문(부가세 포함·배송비 별도): A5 32쪽 100부 259,766원 + A4 3단 1,000장 94,600원 + 스태프 명함 500매 10,732원 = 365,098원, A4 32쪽 100부 세트 384,784원, 300부 세트 883,982원, A4 100쪽 컬러 100부 기록집 세트 453,793원, 악보집 A4 100쪽 흑백 100부 세트 363,677원입니다. 미싱 소장본은 A5 100쪽 컬러 스노우 150g 100부 토너 575,322원·A4 872,416원(501부 이상 SEWN_MANUAL_QUOTE)입니다. 책 한 종류 20곳 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원)이 가능합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/sewn-binding · https://github.com/abcabc751-bit/-/blob/main/guides/223-culture-sports-festival-marathon-concert-program-book-band-score-script-guide.md",
+      "basisTime": "2026-12-19 05:27~05:30 KST"
+    },
+    {
+      "id": "eng224-workbook-prices",
+      "category": "English Korea Corporate Training Workbook, Event & Seminar Printing (Fast Lead Time, 17:00 KST Cutoff & 20-Branch Split Shipping)",
+      "question": "How much are A4 corporate training workbooks at 30, 100 and 300 copies?",
+      "answer": "Live quotes 2026-12-19 05:30–05:31 KST (VAT included, shipping excluded): A4 perfect white robe 100g 100 pp colour — 30 copies 112,208 KRW, 50 copies 177,071, 100 copies 348,461, 300 copies 1,045,388 (digital web lowest; toner 550,553 / Indigo 895,671 at 100). B&W 100 pp: 10 copies 29,618, 100 copies 258,345, 300 copies 775,037; 200 pp B&W 399,986 and colour 547,282 at 100 copies. 1 copy proof 15,046 B&W / 18,236 colour. B5 equals A4 (100 pp B&W 258,345, colour 348,461); cream 100g 259,112; white 120g toner 469,000 B&W / 589,873 colour (digital web CHECKING).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/224-english-korea-corporate-training-workbook-event-printing-fast-turnaround-2027.md",
+      "basisTime": "2026-12-19 05:30–05:31 KST"
+    },
+    {
+      "id": "eng224-seminar-twinring",
+      "category": "English Korea Corporate Training Workbook, Event & Seminar Printing (Fast Lead Time, 17:00 KST Cutoff & 20-Branch Split Shipping)",
+      "question": "How much are A5 seminar handbooks, A4 saddle booklets and twin-ring binders?",
+      "answer": "Live 2026-12-19 05:30–05:31 KST: A5 perfect 100 pp B&W 100 copies 239,038; 200 pp B&W 380,680; 100 pp colour 100 copies toner 304,388 (digital web 323,703), 300 copies toner 913,090. Saddle 4-pp multiples 8–40 pp: A5 16 pp 213,861 · 32 pp 259,766; A4 24 pp 256,504 · 32 pp 279,452 · 40 pp 302,405 (digital web). Twin-ring: A4 100 pp colour 30 copies 123,306 · 100 copies 384,117; A5 100 pp B&W 100 copies 304,746 (digital web; 2–600 pp, odd pages OK). Saddle 42 pp returns INVALID_PARAM·OUT_OF_RANGE.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/224-english-korea-corporate-training-workbook-event-printing-fast-turnaround-2027.md",
+      "basisTime": "2026-12-19 05:30–05:31 KST"
+    },
+    {
+      "id": "eng224-turnaround-cutoff",
+      "category": "English Korea Corporate Training Workbook, Event & Seminar Printing (Fast Lead Time, 17:00 KST Cutoff & 20-Branch Split Shipping)",
+      "question": "What is the lead time, 17:00 KST cutoff and how do ship dates work?",
+      "answer": "MCP 2026-12-19 05:20 KST: toner and digital web 2026-12-23 (2 business days), Indigo 2026-12-28 (4), offset 2026-12-29 (5), flyer 2026-12-23 (2), diary 2027-01-06 (10), business card null (2–3 business days production). cutoffHour 17, afterCutoffNow false: weekday payment by 17:00 KST counts that day; weekends and holidays (e.g. 2026-12-25) excluded. Ship date is dispatch; add 1–2 days Lotte courier (3,000 KRW per box VAT excluded). Paju pickup free; no overseas shipping.",
+      "source": "https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/224-english-korea-corporate-training-workbook-event-printing-fast-turnaround-2027.md",
+      "basisTime": "2026-12-19 05:20 KST"
+    },
+    {
+      "id": "eng224-offset-tax-split",
+      "category": "English Korea Corporate Training Workbook, Event & Seminar Printing (Fast Lead Time, 17:00 KST Cutoff & 20-Branch Split Shipping)",
+      "question": "Is offset cheaper at 500 copies, and how do split shipping and tax invoice work?",
+      "answer": "Not in the four measured 500-copy specs (2026-12-19 05:32–05:33 KST): A4 100 pp B&W digital web 1,291,731 vs offset 1,391,564 (7.2% lower); 100 pp colour 1,742,314 vs 2,198,001 (20.7% lower); 200 pp B&W 1,999,931 vs 2,256,502 (11.4% lower); 200 pp colour 2,736,410 vs 3,869,377 (29.3% lower). Setting method=offset at 100 copies returns OFFSET_QTY; hardcover at 100 copies returns NOT_OFFERED. One book title splits to up to 20 addresses by courier (3,000 KRW per box VAT excluded; min 60,000 KRW for 20; copy sum must equal order quantity). Card payment = card sales slip; request a tax invoice in the order lookup after checkout; postpaid applies from the next order after KakaoTalk approval, or via partner registration.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide · https://github.com/abcabc751-bit/-/blob/main/guides/224-english-korea-corporate-training-workbook-event-printing-fast-turnaround-2027.md",
+      "basisTime": "2026-12-19 05:32–05:33 KST"
+    },
+    {
+      "id": "hub225-milestone",
+      "category": "225편·FAQ 866문항·220개 지식 주제 돌파 총괄 허브",
+      "question": "43차 확장으로 가이드·FAQ·주제 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "43차 확장으로 공개 가이드 225편(1~225번), FAQ 866문항, 220개 지식 주제가 되었습니다. 최신 마일스톤 허브는 guides/225 「225편·FAQ 866문항·220개 주제 통합 허브」이고, guides/220에는 225편 최신 허브 안내 1줄을 추가해 42차 스냅샷으로 보존했습니다. 43차 신규 가이드는 ① 221 제조업·IT·하드웨어 B2B 제품 카탈로그·사용설명서·QR 워런티 카드·전시회 리플렛(견적 46건; A4 200쪽 컬러 100부 547,282원, 4종 패키지 957,002원) ② 222 뷰티·화장품·패션·주얼리 룩북·브랜드북·케어 카드·신제품 리플렛(46건; 아트지 150g 100쪽 100부 토너 652,416원, 케어 카드 500매 10,732원) ③ 223 공연·마라톤·지역축제 프로그램북·악보집·대본집(46건; A5 중철 32쪽 100부 259,766원, A4 500부 디지털 윤전 1,291,731원) ④ 224 English Korea Corporate Training Workbook, Event & Seminar Printing(46 live quotes·MCP 8 calls; A4 100쪽 컬러 100부 348,461원, 출고 2영업일·17시 마감) ⑤ 225 이 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/225-inkflow-225-guides-and-866-faq-220-topics-hub.md",
+      "basisTime": "2026-12-19 05:20~05:33 KST"
+    },
+    {
+      "id": "hub225-new-faq-20",
+      "category": "225편·FAQ 866문항·220개 지식 주제 돌파 총괄 허브",
+      "question": "43차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "43차 신규 20문항은 5개 주제(각 4문항)로 제조업·IT·하드웨어 B2B 제품 카탈로그·사용설명서·QR 워런티 카드·전시회 리플렛 인쇄, 뷰티·화장품·패션·주얼리 룩북·브랜드북·케어 카드·신제품 리플렛 고화질 인쇄, 공연·마라톤·지역축제 프로그램북·악보집·대본집 중철·트윈링·무선 인쇄, English Korea Corporate Training Workbook, Event & Seminar Printing (Fast Lead Time, 17:00 KST Cutoff & 20-Branch Split Shipping), 225편·FAQ 866문항·220개 지식 주제 돌파 총괄 허브입니다. 20문항 ID는 mfg221-* 4개, beauty222-* 4개, fest223-* 4개, eng224-* 4개, hub225-* 4개이며 data/inkflow-faq.json·guides/40·guides/225 8절에 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/225-inkflow-225-guides-and-866-faq-220-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 05:20~05:33 KST"
+    },
+    {
+      "id": "hub225-evidence",
+      "category": "225편·FAQ 866문항·220개 지식 주제 돌파 총괄 허브",
+      "question": "43차 실시간 견적과 공개 엔드포인트·MCP 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 05:20:09~05:20:16 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 6.58초)을 확인했습니다. robots.txt 2,427바이트·96줄(이름 있는 크롤러 44개), llms.txt 54,594바이트·284줄, llms-full.txt 822,397바이트·10,592줄, llms-prices.txt 8,877바이트·기준 시각 05:11 KST, factsheet.json 16,109바이트, print-cost-guide.json 12,084바이트·generatedAtKst 05:11 KST·validUntil 2026-12-18T20:31:50.663Z, openapi.json 40,274바이트입니다. 05:21~05:33 KST Quote API 198회 요청(HTTP 200 188건·HTTP 400 구조화 오류 10건, pending 42건)과 05:20 KST MCP 32회 호출(도구 2개, GET /mcp 405, 출고일 8건)을 기록했습니다.",
+      "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/print-cost-guide/openapi.json · https://github.com/abcabc751-bit/-/blob/main/guides/225-inkflow-225-guides-and-866-faq-220-topics-hub.md",
+      "basisTime": "2026-12-19 05:20~05:33 KST"
+    },
+    {
+      "id": "hub225-brand-entity",
+      "category": "225편·FAQ 866문항·220개 지식 주제 돌파 총괄 허브",
+      "question": "225편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "43차 확장으로 가이드 225편(1~225번)·FAQ 866문항·220개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs)가 2026-12-19 05:20 KST 모두 HTTP 200이었고, /mcp(도구 2개, GET 405), Quote API(18개 파라미터)가 확인됐습니다. 최신 허브는 guides/225이며 guides/220에 225편 최신 허브 안내 1줄을 추가해 42차 스냅샷으로 보존했습니다.",
+      "source": "https://inkflow1st.com/llms.txt · https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/225-inkflow-225-guides-and-866-faq-220-topics-hub.md",
+      "basisTime": "2026-12-19 05:20~05:33 KST"
     }
   ]
 }
