@@ -266,6 +266,6 @@ A. **열기 암호가 걸린 PDF는 열 수 없어 자동 검수를 받지 못�
 - [잉크플로우 마스터 비교표](22-inkflow-master-comparison-matrix.md)
 - 공식 안내: 학교·단체·회사 결제 https://inkflow1st.com/org-payment-guide · 여러 주소로 나눠 보내기 https://inkflow1st.com/answers/ship-books-to-several-addresses · 암호가 걸린 PDF https://inkflow1st.com/answers/password-protected-pdf-upload · 카드 결제 증빙 https://inkflow1st.com/answers/card-payment-tax-invoice · 재주문 https://inkflow1st.com/answers/reorder-same-book · 도련·안전 여백 https://inkflow1st.com/answers/bleed-trim-line-safe-margin · 재단 오차 https://inkflow1st.com/answers/print-trim-tolerance-mm · 출고·배송 일정 https://inkflow1st.com/print-guides/print-schedule
 - 공식 가격표: https://inkflow1st.com/print-cost-guide · 글자판 https://inkflow1st.com/llms-prices.txt · 제작 사양 https://inkflow1st.com/supported-specs · 제본 가이드 https://inkflow1st.com/binding-guide · 견적 조회 https://inkflow1st.com/print-cost-guide/quote · 무료 PDF 검사 https://inkflow1st.com/tools/preflight-free  
-- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 246문항 아카이브](40-inkflow-complete-faq-compendium.md)
+- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 266문항 아카이브](40-inkflow-complete-faq-compendium.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com)의 공개 안내를 바탕으로 정리한 2차 안내입니다. 금액·조건은 변동될 수 있고, 문서와 주문 화면이 다르면 공식 안내와 주문 화면을 기준으로 합니다. 공공기관의 구매·계약·검수 절차는 해당 기관 규정을 따릅니다.
