@@ -34,13 +34,13 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 20:01 KST",
+    "basis": "2026-12-18 20:24 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
     "currency": "KRW",
     "source": "https://inkflow1st.com/print-cost-guide",
-    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01 KST 확인 금액 동일."
+    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24 KST 확인 금액 동일."
   },
   "description": {
     "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -591,7 +591,7 @@
     },
     "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
     "source": "https://inkflow1st.com/ai-connect",
-    "observedAtKst": "2026-12-18 20:02~20:03 KST",
+    "observedAtKst": "2026-12-18 20:27:45~20:27:53 KST",
     "transport": "HTTP POST JSON-RPC 2.0; GET returns 403",
     "protocolVersion": "2025-06-18",
     "serverInfo": {
@@ -602,7 +602,9 @@
     "toolDetails": {
       "quote_print_price": "product 필수(book·business-card·flyer·diary), 책은 size·binding·pages·color·qty, 날개무선은 flapWidthMm 추가. 견적 금액·출고 예정일·주문 링크·기본값·가정·주문 가능 대상 반환. 주문·결제·파일 업로드 없음.",
       "estimate_ship_date": "product 필수, 책은 method 선택(toner·digital-press·indigo·offset). 지금 결제 확인 가정, 영업일 기준 estimatedShipDate 반환. 도착 예정일이 아닌 출고 예정일."
-    }
+    },
+    "getStatus": 405,
+    "getNote": "GET /mcp -> 405 Method Not Allowed, Allow: POST, JSON-RPC error -32000"
   },
   "robots": {
     "source": "https://inkflow1st.com/robots.txt",
@@ -669,7 +671,7 @@
       "/upload",
       "/uploads"
     ],
-    "observedAtKst": "2026-12-18 20:02:11 KST",
+    "observedAtKst": "2026-12-18 20:28:04 KST",
     "bytes": 2427,
     "userAgentLines": 45,
     "namedCrawlerCount": 44,
@@ -677,15 +679,35 @@
     "disallowCount": 42,
     "sitemaps": [
       "https://inkflow1st.com/sitemap-index.xml"
+    ],
+    "lines": 96,
+    "pr5868MergedKst": "2026-12-18 19:57:37 KST",
+    "pr5868AddedCrawlers": [
+      "GoogleOther",
+      "Google-CloudVertexBot",
+      "Google-Agent",
+      "Google-GeminiNotebook",
+      "Claude-Agent",
+      "BingPreview",
+      "Amzn-SearchBot",
+      "Amzn-User",
+      "meta-webindexer",
+      "meta-externalfetcher",
+      "MistralAI-Index",
+      "MistralAI-Training",
+      "AI2Bot",
+      "Diffbot",
+      "Diffbot-User",
+      "ProRataInc"
     ]
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 20:01 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 20:24 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 20:01 KST",
+    "basis": "2026-12-18 20:24 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
@@ -1014,7 +1036,10 @@
     "groupOrder": "https://inkflow1st.com/group",
     "indieZineBindingAndPages": "https://inkflow1st.com/blog/indie-zine-binding-and-pages",
     "coatedVsUncoatedBookPaper": "https://inkflow1st.com/answers/coated-vs-uncoated-book-paper",
-    "flyerPrintSizesAndPaper": "https://inkflow1st.com/answers/flyer-print-sizes-and-paper"
+    "flyerPrintSizesAndPaper": "https://inkflow1st.com/answers/flyer-print-sizes-and-paper",
+    "campTripScheduleBooklet": "https://inkflow1st.com/answers/camp-trip-schedule-booklet",
+    "bookletA4OrA5": "https://inkflow1st.com/answers/booklet-a4-or-a5",
+    "pullRequest5868": "https://github.com/abcabc751-bit/inkflow-project/pull/5868"
   },
   "sources": [
     "https://inkflow1st.com/llms.txt",
@@ -1044,26 +1069,26 @@
     "basedOn": "https://inkflow1st.com/factsheet.json"
   },
   "publicReference": {
-    "guidesCount": 90,
-    "faqCount": 326,
+    "guidesCount": 95,
+    "faqCount": 346,
     "lastUpdated": "2026-12-18",
     "newGuides": [
-      "guides/86-volunteer-ngo-nonprofit-impact-report-guide.md",
-      "guides/87-beauty-cosmetics-clinic-lookbook-and-leaflet-guide.md",
-      "guides/88-senior-memoir-autobiography-family-history-guide.md",
-      "guides/89-inkflow-geo-public-architecture-benchmark-guide.md",
-      "guides/90-inkflow-90-guides-milestone-and-topic-directory.md"
+      "guides/91-wedding-milestone-photobook-and-ceremony-booklet-guide.md",
+      "guides/92-sports-club-marathon-tournament-program-book-guide.md",
+      "guides/93-hotel-resort-stay-welcome-book-and-local-guide-guide.md",
+      "guides/94-english-ai-search-geo-and-44-crawlers-guide.md",
+      "guides/95-inkflow-95-guides-index-and-buyer-matrix.md"
     ],
     "topicCategories": [
-      "비영리·NGO·임팩트 리포트",
-      "뷰티·화장품·에스테틱·룩북·리플렛",
-      "어르신 자서전·회고록·가족사",
-      "GEO 아키텍처 실전 벤치마크",
-      "90편 마일스톤·FAQ 326·상황별 추천",
-      "90편 마스터 지식 맵·상황별 추천 디렉터리",
+      "웨딩·돌잔치·기념일 포토북·식순지·감사 카드",
+      "스포츠 클럽·마라톤·대회 프로그램북·기록집",
+      "호텔·리조트·펜션 웰컴북·로컬 매거진·안내 리플렛",
+      "English AI Search GEO & 44 Crawlers",
+      "95편 마일스톤·FAQ 346·상황별 추천",
+      "95편 마스터 지식 맵·업종·형식·목적 매트릭스",
       "종합 FAQ 아카이브"
     ],
-    "topicCategoryCount": 85
+    "topicCategoryCount": 90
   },
   "orderStatistics": {
     "source": "https://inkflow1st.com/book-printing-data",
@@ -1524,7 +1549,304 @@
       "book_indigo": "2026-12-28",
       "flyer": "2026-12-23",
       "afterCutoffNow": true
-    }
+    },
+    "round17ObservedAtKst": "2026-12-18 20:26~20:28 KST",
+    "round17Source": "https://inkflow1st.com/print-cost-guide/quote",
+    "round17Note": "가이드 91~94용 실시간 견적. totalKrw 부가세 포함·배송비 별도, supplyKrw 부가세 전. 책 응답 공통 가정: 내지 양면 인쇄, 표지 컬러 단면 인쇄(토너), 왼쪽 제본, 표지 무광(또는 유광) 코팅(단면), 면지 없음.",
+    "round17ExtraQuotesTotalKrw": {
+      "A5 perfect 100pp color 1 (스노우 150g, 스노우 250g, gloss)": {
+        "toner": 16673,
+        "indigo": 24886,
+        "digital-press": "pending"
+      },
+      "A5 perfect 100pp color 10 (스노우 150g, 스노우 250g, gloss)": {
+        "toner": 41324,
+        "indigo": 60311,
+        "digital-press": "pending"
+      },
+      "A5 perfect 100pp color 30 (스노우 150g, 스노우 250g, gloss)": {
+        "toner": 116637,
+        "indigo": 170033,
+        "digital-press": "pending"
+      },
+      "A4 perfect 80pp color 1 (미색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 17131,
+        "toner": 23055,
+        "indigo": 36758
+      },
+      "A4 perfect 80pp color 5 (미색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 28042,
+        "toner": 40190,
+        "indigo": 64565
+      },
+      "A5 saddle 16pp color 100 (백색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 234895,
+        "toner": 264903,
+        "indigo": 318108
+      },
+      "A4 saddle 24pp color 200 (백색모조 120g, 스노우 250g, matte)": {
+        "toner": 721491,
+        "indigo": 883031,
+        "digital-press": "pending"
+      },
+      "business-card 100 duplex (premium)": {
+        "standard": 3469
+      },
+      "business-card 200 duplex (premium)": {
+        "standard": 5400
+      },
+      "A4 saddle 32pp color 100 (백색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 300494,
+        "toner": 420113,
+        "indigo": 529405
+      },
+      "A4 saddle 32pp color 300 (백색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 901468,
+        "toner": 1260336,
+        "indigo": 1588212
+      },
+      "A5 saddle 24pp color 500 (백색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 1289105,
+        "toner": 1680562,
+        "indigo": 2087653
+      },
+      "A4 perfect 120pp bw 10 (미색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 34273,
+        "toner": 57760,
+        "indigo": 86970
+      },
+      "A4 perfect 120pp bw 50 (미색모조 100g, 스노우 250g, matte)": {
+        "digital-press": 149485,
+        "toner": 251381,
+        "indigo": 379215
+      },
+      "flyer A5 2-side fold-2 2000": {
+        "standard": 94600
+      },
+      "A5 perfect 80pp color 1 (스노우 150g, 스노우 250g, matte)": {
+        "toner": 14268,
+        "indigo": 20522,
+        "digital-press": "pending"
+      },
+      "A5 perfect 80pp color 30 (스노우 150g, 스노우 250g, matte)": {
+        "toner": 98891,
+        "indigo": 143923,
+        "digital-press": "pending"
+      },
+      "A5 perfect 80pp color 100 (스노우 150g, 스노우 250g, matte)": {
+        "toner": 307294,
+        "indigo": 448047,
+        "digital-press": "pending"
+      },
+      "A5 saddle 24pp color 200 (백색모조 120g, 스노우 250g, matte)": {
+        "toner": 695774,
+        "indigo": 857987,
+        "digital-press": "pending"
+      },
+      "A4 saddle 32pp color 100 (스노우 120g, 스노우 250g, matte)": {
+        "toner": 435415,
+        "indigo": 544298,
+        "digital-press": "pending"
+      },
+      "flyer A5 2-side fold-3-tri 2000": {
+        "standard": 110000
+      },
+      "A5 perfect 80pp color 1 (백색모조 120g, 스노우 250g, matte)": {
+        "toner": 13122,
+        "indigo": 18888,
+        "digital-press": "pending"
+      },
+      "A5 perfect 80pp color 30 (백색모조 120g, 스노우 250g, matte)": {
+        "toner": 90825,
+        "indigo": 132457,
+        "digital-press": "pending"
+      },
+      "A5 perfect 80pp color 100 (백색모조 120g, 스노우 250g, matte)": {
+        "toner": 282275,
+        "indigo": 412393,
+        "digital-press": "pending"
+      }
+    },
+    "round17SupplyKrw": {
+      "A5 perfect 100pp color 1": {
+        "toner": 15157,
+        "indigo": 22624
+      },
+      "A5 perfect 100pp color 10": {
+        "toner": 37567,
+        "indigo": 54828
+      },
+      "A5 perfect 100pp color 30": {
+        "toner": 106034,
+        "indigo": 154575
+      },
+      "A4 perfect 80pp color 1": {
+        "digital-press": 15574,
+        "toner": 20959,
+        "indigo": 33416
+      },
+      "A4 perfect 80pp color 5": {
+        "digital-press": 25493,
+        "toner": 36536,
+        "indigo": 58695
+      },
+      "A5 saddle 16pp color 100": {
+        "digital-press": 213541,
+        "toner": 240821,
+        "indigo": 289189
+      },
+      "A4 saddle 24pp color 200": {
+        "toner": 655901,
+        "indigo": 802755
+      },
+      "business-card 100 duplex": {
+        "standard": 3154
+      },
+      "business-card 200 duplex": {
+        "standard": 4909
+      },
+      "A4 saddle 32pp color 100": {
+        "digital-press": 273176,
+        "toner": 381921,
+        "indigo": 481277
+      },
+      "A4 saddle 32pp color 300": {
+        "digital-press": 819516,
+        "toner": 1145760,
+        "indigo": 1443829
+      },
+      "A5 saddle 24pp color 500": {
+        "digital-press": 1171914,
+        "toner": 1527784,
+        "indigo": 1897866
+      },
+      "A4 perfect 120pp bw 10": {
+        "digital-press": 31157,
+        "toner": 52509,
+        "indigo": 79064
+      },
+      "A4 perfect 120pp bw 50": {
+        "digital-press": 135895,
+        "toner": 228528,
+        "indigo": 344741
+      },
+      "flyer A5 2-side fold-2 2000": {
+        "standard": 86000
+      },
+      "A5 perfect 80pp color 1 (snow150)": {
+        "toner": 12971,
+        "indigo": 18656
+      },
+      "A5 perfect 80pp color 30 (snow150)": {
+        "toner": 89901,
+        "indigo": 130839
+      },
+      "A5 perfect 80pp color 100 (snow150)": {
+        "toner": 279358,
+        "indigo": 407315
+      },
+      "A5 saddle 24pp color 200": {
+        "toner": 632522,
+        "indigo": 779988
+      },
+      "A4 saddle 32pp color 100 (snow120)": {
+        "toner": 395832,
+        "indigo": 494816
+      },
+      "flyer A5 2-side fold-3-tri 2000": {
+        "standard": 100000
+      },
+      "A5 perfect 80pp color 1 (baek120)": {
+        "toner": 11929,
+        "indigo": 17171
+      },
+      "A5 perfect 80pp color 30 (baek120)": {
+        "toner": 82568,
+        "indigo": 120415
+      },
+      "A5 perfect 80pp color 100 (baek120)": {
+        "toner": 256614,
+        "indigo": 374903
+      }
+    },
+    "round17ShipBusinessDays": {
+      "digital-press": 2,
+      "toner": 2,
+      "indigo": 4,
+      "flyer": 2
+    },
+    "round17McpEstimateShipDateAt2027Kst": {
+      "book_digital-press": "2026-12-23",
+      "book_indigo": "2026-12-28",
+      "flyer": "2026-12-23",
+      "afterCutoffNow": true
+    },
+    "round17McpQuote": {
+      "observedAtKst": "2026-12-18 20:27 KST",
+      "spec": {
+        "product": "book",
+        "size": "A5",
+        "binding": "perfect",
+        "pages": 100,
+        "color": "bw",
+        "qty": 10,
+        "paper": "백색모조 100g",
+        "cover": "스노우 250g"
+      },
+      "options": {
+        "digital-press": {
+          "totalKrw": 27845,
+          "supplyKrw": 25314,
+          "shipBusinessDays": 2,
+          "estimatedShipDate": "2026-12-23"
+        },
+        "toner": {
+          "totalKrw": 28681,
+          "supplyKrw": 26074,
+          "shipBusinessDays": 2,
+          "estimatedShipDate": "2026-12-23"
+        },
+        "indigo": {
+          "totalKrw": 39584,
+          "supplyKrw": 35985,
+          "shipBusinessDays": 4,
+          "estimatedShipDate": "2026-12-28"
+        }
+      },
+      "validUntil": "2026-12-18T11:47:47.858Z",
+      "protocolVersion": "2025-06-18",
+      "serverInfo": {
+        "name": "print-quote",
+        "version": "1.0.0"
+      },
+      "tools": [
+        "quote_print_price",
+        "estimate_ship_date"
+      ],
+      "getStatus": 405
+    },
+    "round17PendingSpecs": [
+      {
+        "spec": "A5 perfect 100pp color 1/10/30 (스노우 150g, 스노우 250g, gloss)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A4 saddle 24pp color 200 (백색모조 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A5 perfect 80pp color 1/30/100 (스노우 150g or 백색모조 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A5 saddle 24pp color 200 (백색모조 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A4 saddle 32pp color 100 (스노우 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      }
+    ]
   },
   "geoPublicBenchmark": {
     "observedAtKst": "2026-12-18 20:02:11~20:02:17 KST",
@@ -1704,6 +2026,234 @@
           "toner": 80785,
           "indigo": 117882
         }
+      }
+    ]
+  },
+  "geoPublicBenchmarkRound17": {
+    "observedAtKst": "2026-12-18 20:28:04 KST",
+    "sourceGuide": "guides/94-english-ai-search-geo-and-44-crawlers-guide.md",
+    "totalBytes": 1051797,
+    "elapsedSeconds": 6.26,
+    "endpoints": [
+      {
+        "path": "/robots.txt",
+        "status": 200,
+        "bytes": 2427,
+        "seconds": 0.385,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+      },
+      {
+        "path": "/llms.txt",
+        "status": 200,
+        "bytes": 54063,
+        "seconds": 0.623,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+      },
+      {
+        "path": "/llms-full.txt",
+        "status": 200,
+        "bytes": 819540,
+        "seconds": 0.977,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:00:13 GMT"
+      },
+      {
+        "path": "/llms-prices.txt",
+        "status": 200,
+        "bytes": 8877,
+        "seconds": 0.376,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, no-cache",
+        "xRobotsTag": null,
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/factsheet.json",
+        "status": 200,
+        "bytes": 15427,
+        "seconds": 0.495,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+      },
+      {
+        "path": "/print-cost-guide.json",
+        "status": 200,
+        "bytes": 12084,
+        "seconds": 0.469,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "public, no-cache",
+        "xRobotsTag": "noindex, follow",
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/print-cost-guide/openapi.json",
+        "status": 200,
+        "bytes": 40274,
+        "seconds": 0.609,
+        "contentType": "application/json; charset=utf-8",
+        "cacheControl": "public, max-age=300",
+        "xRobotsTag": "noindex",
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/.well-known/api-catalog",
+        "status": 200,
+        "bytes": 532,
+        "seconds": 0.387,
+        "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
+        "cacheControl": "public, max-age=300",
+        "xRobotsTag": "noindex",
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/sitemap-index.xml",
+        "status": 200,
+        "bytes": 277,
+        "seconds": 0.358,
+        "contentType": "application/xml",
+        "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+        "xRobotsTag": null,
+        "lastModifiedGmt": "Tue, 29 Sep 2026 00:39:25 GMT"
+      },
+      {
+        "path": "/blog/llms.txt",
+        "status": 200,
+        "bytes": 26096,
+        "seconds": 0.497,
+        "contentType": "text/plain; charset=utf-8",
+        "cacheControl": "public, no-cache",
+        "xRobotsTag": null,
+        "lastModifiedGmt": null
+      },
+      {
+        "path": "/ai-connect",
+        "status": 200,
+        "bytes": 38985,
+        "seconds": 0.583,
+        "contentType": "text/html; charset=utf-8",
+        "cacheControl": "no-cache, must-revalidate",
+        "xRobotsTag": "index, follow, max-image-preview:large",
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:00:13 GMT"
+      },
+      {
+        "path": "/official-docs",
+        "status": 200,
+        "bytes": 33215,
+        "seconds": 0.495,
+        "contentType": "text/html; charset=utf-8",
+        "cacheControl": "no-cache, must-revalidate",
+        "xRobotsTag": "index, follow, max-image-preview:large",
+        "lastModifiedGmt": "Fri, 18 Dec 2026 11:00:13 GMT"
+      }
+    ],
+    "structure": {
+      "llms.txt": {
+        "bytes": 54063,
+        "lines": 283,
+        "links": 224,
+        "h2Sections": 12,
+        "lastModifiedKst": "2026-12-18 20:02:05 KST"
+      },
+      "llms-full.txt": {
+        "bytes": 819540,
+        "lines": 10576,
+        "h2Headings": 175,
+        "answersUrls": 102,
+        "lastModifiedKst": "2026-12-18 20:00:13 KST"
+      },
+      "llms-prices.txt": {
+        "bytes": 8877,
+        "lines": 53,
+        "priceRows": 13,
+        "faqs": 7,
+        "headerBasisKst": "2026-12-18 20:24 (KST)"
+      },
+      "factsheet.json": {
+        "bytes": 15427,
+        "services": 48,
+        "knowsAbout": 23,
+        "lastUpdated": "2026-12-18"
+      },
+      "print-cost-guide.json": {
+        "bytes": 12084,
+        "generatedAtKst": "2026-12-18 20:24 (KST)",
+        "validUntil": "2026-12-18T11:44:44.893Z",
+        "sections": {
+          "books": 11,
+          "business-cards": 2
+        },
+        "faqs": 7
+      },
+      "openapi.json": {
+        "bytes": 40274,
+        "openapi": "3.1.0",
+        "paths": 2,
+        "quoteParams": 18
+      },
+      "api-catalog": {
+        "bytes": 532,
+        "linksetAnchors": 2
+      },
+      "sitemap-index.xml": {
+        "bytes": 277,
+        "sitemaps": 2
+      },
+      "blog/llms.txt": {
+        "bytes": 26096,
+        "lines": 84,
+        "blogLinks": 79
+      }
+    },
+    "mcp": {
+      "postInitializeStatus": 200,
+      "getStatus": 405,
+      "getAllow": "POST",
+      "protocolVersion": "2025-06-18",
+      "serverInfo": {
+        "name": "print-quote",
+        "version": "1.0.0"
+      },
+      "tools": [
+        "quote_print_price",
+        "estimate_ship_date"
+      ]
+    },
+    "changesVsRound16": [
+      "robots.txt unchanged (2,427 bytes, 44 named crawlers); PR #5868 merged 19:57:37 KST added 16 crawler names (28 -> 44) and the 20:02:05 KST docs sync",
+      "llms-full.txt 818,395 -> 819,540 bytes; 10,572 -> 10,576 lines (+4); self-publishing/independent publishing and academy textbook keyword edits; no prices",
+      "llms.txt 54,063 bytes, 283 lines unchanged; factsheet.json 15,427 bytes unchanged; print-cost-guide.json generatedAtKst 20:24 KST (price rows identical)",
+      "GET /mcp returned 405 Method Not Allowed (Allow: POST) at 20:27:53 KST; round 16 measured 403; POST /mcp initialize 200"
+    ],
+    "pendingObservedSpecs": [
+      {
+        "spec": "A5 perfect 100pp color 1/10/30 (스노우 150g, 스노우 250g, gloss)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A4 saddle 24pp color 200 (백색모조 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A5 perfect 80pp color 1/30/100 (스노우 150g or 백색모조 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A5 saddle 24pp color 200 (백색모조 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
+      },
+      {
+        "spec": "A4 saddle 32pp color 100 (스노우 120g, 스노우 250g, matte)",
+        "pendingMethod": "digital-press"
       }
     ]
   }
