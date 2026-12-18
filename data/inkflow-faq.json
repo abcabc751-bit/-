@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 05:45 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 06:02 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -6754,6 +6754,166 @@
       "question": "230편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
       "answer": "44차 확장으로 가이드 230편(1~230번)·FAQ 886문항·225개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 05:46 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다. 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
       "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/230-inkflow-230-guides-and-886-faq-225-topics-hub.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "legal231-casebook-prices",
+      "category": "법무·세무·특허·회계법인 판례집·제안서·계약서·법인 명함 및 B2B 세금계산서·후불 결제 실전 인쇄",
+      "question": "법무·세무·특허·회계법인 판례집 A4·A5 무선 가격과 1부 교정본은?",
+      "answer": "2026-12-19 06:14~06:15 KST 실측(부가세 포함·배송비 별도): A4 무선 백색모조 100g 컬러는 100쪽 30부 112,208원·100부 348,461원·300부 1,045,388원·500부 1,742,314원(디지털 윤전 최저; 옵셋 2,198,001원보다 20.7% 낮음), 200쪽 컬러 100부 547,282원, 100쪽 흑백 100부 258,345원·300부 775,037원, 200쪽 흑백 100부 399,986원입니다. A5는 100쪽 컬러 100부 토너 304,388원(디지털 윤전 323,703원)·300부 토너 913,090원, 200쪽 흑백 100부 380,680원, 100쪽 흑백 100부 239,038원입니다. 1부 교정본은 A4 100쪽 컬러 18,236원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/231-law-tax-patent-accounting-firm-casebook-proposal-guide.md",
+      "basisTime": "2026-12-19 06:14~06:15 KST"
+    },
+    {
+      "id": "legal231-premium-flap-sewn",
+      "category": "법무·세무·특허·회계법인 판례집·제안서·계약서·법인 명함 및 B2B 세금계산서·후불 결제 실전 인쇄",
+      "question": "고급지 판례집과 날개무선·미싱제본 가격·제한은?",
+      "answer": "2026-12-19 06:15~06:16 KST 실측: A4 100쪽 컬러 100부 아트지 150g 토너 652,416원·인디고 1,059,010원(디지털 윤전 CHECKING), 30부 210,340원이며 스노우 150g은 같은 금액입니다. A4 100쪽 미색모조 80g 100부는 컬러 316,367원·흑백 233,317원, 백색모조 120g은 토너 589,873원·인디고 958,725원입니다. A5 날개무선 100쪽 컬러 100부는 날개 폭 80mm·50mm 모두 토너 387,124원(디지털 윤전 429,234원·인디고 545,532원), A5 미싱 100쪽 컬러 스노우 150g 100부는 토너 575,322원·30부 279,385원입니다. A4 미싱 501부는 HTTP 200에 options []·전 방식 SEWN_MANUAL_QUOTE로 금액이 없습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/231-law-tax-patent-accounting-firm-casebook-proposal-guide.md",
+      "basisTime": "2026-12-19 06:15~06:16 KST"
+    },
+    {
+      "id": "legal231-ring-saddle",
+      "category": "법무·세무·특허·회계법인 판례집·제안서·계약서·법인 명함 및 B2B 세금계산서·후불 결제 실전 인쇄",
+      "question": "중철 제안서·트윈링/원링 계약서·법인 명함·리플렛 가격과 오류는?",
+      "answer": "2026-12-19 06:16~06:17 KST 실측: 중철 100부는 A4 24쪽 256,504원·32쪽 279,452원, A5 32쪽 259,766원입니다. A4 트윈링 100쪽 컬러 100부 384,117원(무선 348,461원보다 10.2% 높음)·흑백 100부 315,723원·200쪽 흑백 30부 148,136원, A5 트윈링 100쪽 컬러 100부 토너 367,527원, A4 원링 100쪽 컬러 100부는 트윈링과 같은 384,117원입니다. 프리미엄 명함 양면은 100매 3,469원·500매 10,732원·1,000매 18,692원·2,000매 33,770원, 단면 100매 3,111원입니다. 전단은 A4 3단 1,000장 94,600원·500장 69,300원, A4 2단 500장 57,200원, A5 2단 1,000장 63,840원입니다. 오류: hardcover NOT_OFFERED, 100부 옵셋 OFFSET_QTY, 중철 44쪽 OUT_OF_RANGE, 날개 폭 30mm NOT_OFFERED, 명함 50매 OUT_OF_RANGE.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/231-law-tax-patent-accounting-firm-casebook-proposal-guide.md",
+      "basisTime": "2026-12-19 06:16~06:17 KST"
+    },
+    {
+      "id": "legal231-tax-invoice-postpaid",
+      "category": "법무·세무·특허·회계법인 판례집·제안서·계약서·법인 명함 및 B2B 세금계산서·후불 결제 실전 인쇄",
+      "question": "법인 세금계산서·후불·20곳 분할배송과 4종 패키지 합계는?",
+      "answer": "카드 결제는 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않으며, 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청합니다. 후불(월말 정산)은 카카오톡 1:1 상담 신청 → 직원 승인 후 그다음 주문부터 적용되고, 법인은 거래처(파트너) 가입 승인으로 후불과 전용 혜택을 씁니다. 책 한 종류는 택배 20곳까지 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원 부가세 별도)입니다. 패키지 합계(각 상품 따로 주문·06:14~06:17 KST·부가세 포함·배송비 별도): 판례집 A4 100쪽 컬러 100부 348,461원 + 제안서 A4 중철 24쪽 100부 256,504원 + 계약서 A4 트윈링 100쪽 컬러 100부 384,117원 + 명함 양면 500매 10,732원 = 999,814원, 30부 세트(112,208 + 259,766 + 315,723 + 3,469) = 691,166원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/231-law-tax-patent-accounting-firm-casebook-proposal-guide.md · https://inkflow1st.com/org-payment-guide",
+      "basisTime": "2026-12-19 06:14~06:17 KST"
+    },
+    {
+      "id": "franchise232-manual-prices",
+      "category": "프랜차이즈·카페·베이커리·외식 매장 운영 매뉴얼·시그니처 메뉴북·오픈 전단지/엽서 다지점 분할배송 실전 인쇄",
+      "question": "프랜차이즈 매장 운영 매뉴얼 A4·A5 무선과 트윈링 주방 매뉴얼 가격은?",
+      "answer": "2026-12-19 06:17~06:18 KST 실측(부가세 포함·배송비 별도): A4 무선 백색모조 100g 컬러는 100쪽 30부 112,208원·100부 348,461원·300부 1,045,388원·500부 1,742,314원(옵셋 2,198,001원보다 20.7% 낮음), 200쪽 컬러 100부 547,282원, 100쪽 흑백 100부 258,345원입니다. A5는 100쪽 컬러 100부 토너 304,388원·300부 913,090원, 200쪽 컬러 100부 522,526원, 200쪽 흑백 100부 380,680원입니다. 1부 교정본은 A4 18,236원입니다. 트윈링은 A4 100쪽 컬러 30부 123,306원·100부 384,117원(무선 348,461원보다 10.2% 높음), A4 200쪽 흑백 30부 148,136원, A5 100쪽 흑백 100부 304,746원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/232-franchise-cafe-bakery-restaurant-manual-menu-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:17~06:18 KST"
+    },
+    {
+      "id": "franchise232-menu-saddle-art",
+      "category": "프랜차이즈·카페·베이커리·외식 매장 운영 매뉴얼·시그니처 메뉴북·오픈 전단지/엽서 다지점 분할배송 실전 인쇄",
+      "question": "아트지 150g·스노우 150g 고급 메뉴북과 중철 시그니처 메뉴북 가격은?",
+      "answer": "2026-12-19 06:18~06:19 KST 실측: A4 100쪽 컬러 100부 아트지 150g 토너 652,416원·인디고 1,059,010원(디지털 윤전 CHECKING), 30부 210,340원; 스노우 150g은 같은 금액입니다. A5 100쪽 컬러 100부 아트지 150g 토너 355,322원·30부 114,385원입니다. 중철 아트지 150g 100부는 A4 16쪽 284,494원·24쪽 365,959원·32쪽 447,425원, A5 16쪽 271,743원·24쪽 353,207원·32쪽 434,667원(토너 최저)입니다. 같은 A4 32쪽 100부가 백색모조 100g이면 디지털 윤전 279,452원으로 37.5% 낮습니다. 중철은 8~40쪽·4의 배수이고 44쪽은 OUT_OF_RANGE, 표지 스노우 300g은 SADDLE_COVER_MAX(250g까지)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/232-franchise-cafe-bakery-restaurant-manual-menu-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:18~06:19 KST"
+    },
+    {
+      "id": "franchise232-flap-sewn-menu",
+      "category": "프랜차이즈·카페·베이커리·외식 매장 운영 매뉴얼·시그니처 메뉴북·오픈 전단지/엽서 다지점 분할배송 실전 인쇄",
+      "question": "날개무선·미싱 시그니처 메뉴북 가격과 미제공 방식은?",
+      "answer": "2026-12-19 06:19 KST 실측: A4 날개무선 80mm 100쪽 스노우 150g 100부는 토너 834,598원만 제공됩니다(디지털 윤전 CHECKING, 인디고 BINDING_NOT_SUPPORTED, 옵셋 NO_AUTO_QUOTE). A4 미싱 100쪽 스노우 150g 100부는 토너 872,416원·인디고 1,279,010원, A5 미싱 100부는 토너 575,322원·인디고 739,218원(디지털 윤전 CHECKING)입니다. 미싱은 펼친 두께 5mm 이하·4의 배수이고 501부 이상은 SEWN_MANUAL_QUOTE로 금액이 없습니다. 날개무선은 날개 폭 50·80mm만 가능합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/232-franchise-cafe-bakery-restaurant-manual-menu-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:19 KST"
+    },
+    {
+      "id": "franchise232-flyer-postcard-card",
+      "category": "프랜차이즈·카페·베이커리·외식 매장 운영 매뉴얼·시그니처 메뉴북·오픈 전단지/엽서 다지점 분할배송 실전 인쇄",
+      "question": "오픈 전단지·A6 엽서·점주 명함 가격과 패키지 합계·분할배송은?",
+      "answer": "2026-12-19 06:19~06:20 KST 실측: 전단 A4 양면 3단 500장 69,300원·1,000장 94,600원·2,000장 138,600원, A5 양면 2단 1,000장 63,840원입니다. A6 양면 엽서는 100장 6,380원·500장 17,600원·1,000장 28,600원·2,000장 46,292원입니다. 프리미엄 명함 양면은 100매 3,469원·500매 10,732원·1,000매 18,692원·2,000매 33,770원(50매는 OUT_OF_RANGE)입니다. 패키지 합계(각 상품 따로 주문·부가세 포함·배송비 별도): 매뉴얼 A4 100쪽 100부 348,461원 + 메뉴북 A4 중철 24쪽 아트지 150g 100부 365,959원 + 전단 A4 3단 1,000장 94,600원 + 엽서 A6 1,000장 28,600원 + 명함 500매 10,732원 = 848,352원, 30부 세트 412,917원입니다. 책 한 종류는 택배 20곳까지 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원 부가세 별도)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/232-franchise-cafe-bakery-restaurant-manual-menu-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:19~06:20 KST"
+    },
+    {
+      "id": "indie233-a5-cream-prices",
+      "category": "독립출판·소설·에세이·시집·사진집 판형·미색모조·날개무선·미싱제본 비교 인쇄",
+      "question": "A5 무선 200~300쪽 소설·에세이와 미색모조 80g·100g 가격은?",
+      "answer": "2026-12-19 06:20~06:21 KST 실측(부가세 포함·배송비 별도): A5 무선 백색모조 100g은 200쪽 컬러 100부 522,526원(토너 536,146원·인디고 789,551원)·30부 167,966원, 200쪽 흑백 100부 380,680원, 300쪽 흑백 100부 522,315원·30부 167,387원입니다. 미색모조 80g 200쪽 흑백 100부는 330,616원(디지털 윤전 최저; 백색모조 100g보다 13.2% 낮음)·30부 105,867원, 미색모조 100g 200쪽 흑백 100부는 382,216원(백색모조 100g보다 1,536원 높음), 미색모조 80g 200쪽 컬러 100부는 458,337원(12.3% 낮음), 100쪽 흑백 미색모조 80g 100부는 214,007원입니다. 1부는 컬러 토너 14,022원(디지털 윤전 14,702원)·흑백 11,999원, 10부 27,845원·30부 76,478원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/233-indie-author-novel-essay-poetry-photobook-print-spec-guide.md",
+      "basisTime": "2026-12-19 06:20~06:21 KST"
+    },
+    {
+      "id": "indie233-trim-sizes",
+      "category": "독립출판·소설·에세이·시집·사진집 판형·미색모조·날개무선·미싱제본 비교 인쇄",
+      "question": "신국판·B5·정사각(210/200)·B6 판형과 고급지 A5 가격은?",
+      "answer": "2026-12-19 06:21 KST 실측: B5(182×257mm) 200쪽 컬러 100부 547,282원·흑백 399,986원, B5 100쪽 컬러 아트지 150g 100부 652,416원입니다. 신국판(152×225mm) 200쪽 흑백 미색모조 80g 100부 330,616원·컬러 522,526원, 100쪽 흑백 미색모조 80g 214,007원입니다. 정사각(210)=210×210mm·정사각(200)=200×200mm은 100쪽 컬러 스노우 150g 100부가 둘 다 토너 642,750원·인디고 733,637원, 30부 207,246원입니다. B6(128×182mm) 100쪽 흑백 미색모조 80g 100부는 214,007원입니다. A5 100쪽 컬러 100부는 아트지 150g·스노우 150g 모두 토너 355,322원(30부 114,385원), 백색모조 120g 토너 324,049원, 백색모조 100g 토너 304,388원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/233-indie-author-novel-essay-poetry-photobook-print-spec-guide.md",
+      "basisTime": "2026-12-19 06:21 KST"
+    },
+    {
+      "id": "indie233-flap-sewn",
+      "category": "독립출판·소설·에세이·시집·사진집 판형·미색모조·날개무선·미싱제본 비교 인쇄",
+      "question": "날개무선(50·80mm)·미싱제본 사진집 가격과 쪽수·두께·오류 제한은?",
+      "answer": "2026-12-19 06:21~06:23 KST 실측: A5 날개무선 80mm 200쪽 흑백 미색모조 80g 100부 토너 396,506원·디지털 윤전 423,854원(인디고 BINDING_NOT_SUPPORTED), 50mm 200쪽 컬러 100부 토너 677,380원·디지털 윤전 686,406원·인디고 958,185원, 80mm 100쪽 컬러 스노우 150g 100부 토너 450,912원입니다. A5 미싱 100쪽 컬러 스노우 150g 100부 토너 575,322원·인디고 739,218원, 132쪽 100부 665,746원·인디고 872,093원, A4 미싱 100쪽 872,416원, A5 미싱 100쪽 백색모조 100g 524,388원입니다. 스노우 150g 미싱은 132쪽까지(136쪽은 SEWN_THICKNESS_LIMIT, 약 5.03mm)이고 501부 이상은 SEWN_MANUAL_QUOTE입니다. A5 무선 101쪽은 OUT_OF_RANGE(2의 배수), 날개 폭 누락은 MISSING, 30mm는 NOT_OFFERED입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/233-indie-author-novel-essay-poetry-photobook-print-spec-guide.md",
+      "basisTime": "2026-12-19 06:21~06:23 KST"
+    },
+    {
+      "id": "indie233-offset-500-orders",
+      "category": "독립출판·소설·에세이·시집·사진집 판형·미색모조·날개무선·미싱제본 비교 인쇄",
+      "question": "A5·B5·정사각 500부 옵셋 경계와 시집 중철 가격은?",
+      "answer": "2026-12-19 06:22 KST 실측: A5 200쪽 흑백 500부는 옵셋 1,369,859원(디지털 윤전 1,903,400원보다 28.0% 낮음; 토너 2,016,053원·인디고 2,774,387원), A5 200쪽 컬러 500부는 옵셋 2,176,296원(디지털 윤전 2,612,628원보다 16.7% 낮음)입니다. B5 200쪽 컬러 500부는 디지털 윤전 2,736,410원이 옵셋 3,257,331원보다 16.0% 낮습니다. 정사각(210) 100쪽 컬러 스노우 150g 500부는 토너 3,214,072원·인디고 3,668,743원이고 디지털 윤전 CHECKING·옵셋 NO_AUTO_QUOTE입니다. A5 중철 32쪽 컬러 100부는 259,766원이고 중철은 8~40쪽·4의 배수입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/233-indie-author-novel-essay-poetry-photobook-print-spec-guide.md",
+      "basisTime": "2026-12-19 06:22 KST"
+    },
+    {
+      "id": "eng234-quote-api-contract",
+      "category": "English Korea Print Quote API & Official MCP Server (com.inkflow1st/print-quote) Integration & Error-Code Cookbook (2027 Live Quotes)",
+      "question": "Which Quote API endpoint and parameters should I integrate in 2026–2027?",
+      "answer": "Use GET https://inkflow1st.com/print-cost-guide/quote — the only quote path in the official OpenAPI (3.1.0, 2 paths, 18 parameters). On 2026-12-19 06:32 KST, POST /api/quote/book, /api/quote/offset-book, /api/quote/standard and POST /print-cost-guide/quote all returned HTTP 404. Baseline live call (06:23:09 KST, A4 perfect 100 pp colour 100 copies white 100g): digital-press 348,461 KRW (supplyKrw 316,783; 2 business days), toner 550,553, Indigo 895,671, offset unavailable NO_AUTO_QUOTE. A 200 response has 20 top-level keys (ok, schemaVersion, product, spec, assumptions, basis, computedAt, computedAtKst, validUntil, options, unavailable, pending, orderUrl, guideUrl, citation, notes, limits, leadTime, shipping, order). method=toner|digital-press|indigo filters to one option with the same amount.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/234-english-korea-ai-agent-mcp-quote-api-developer-cookbook-2027.md",
+      "basisTime": "2026-12-19 06:23 KST"
+    },
+    {
+      "id": "eng234-error-codes",
+      "category": "English Korea Print Quote API & Official MCP Server (com.inkflow1st/print-quote) Integration & Error-Code Cookbook (2027 Live Quotes)",
+      "question": "What structured error codes and reasons does the Quote API return?",
+      "answer": "We triggered 16 HTTP 400 errors (06:24~06:25 KST): code is INVALID_PARAM, UNKNOWN_PARAM or MANUAL_QUOTE; reasons include MISSING, FORMAT, NOT_OFFERED, OUT_OF_RANGE, OFFSET_QTY, SADDLE_COVER_MAX, NOT_FOR_BINDING, UNKNOWN, ABOVE_LIMIT, ABOVE_AUTO_QUOTE, LARGE_BOOK_OFFSET, with field, message, allowed and optionally contact or orderScreen. Guide 233 also recorded INVALID_PARAM · SEWN_THICKNESS_LIMIT (sewn 136 pp snow150, ~5.03 mm, max 132 pp), which is not in the published OpenAPI reason enum — handle unknown reasons via field/allowed/message. Sewn 501 copies returns HTTP 200 with options [] and SEWN_MANUAL_QUOTE for all methods. Check pending (CHECKING) vs unavailable (NO_AUTO_QUOTE, BINDING_NOT_SUPPORTED, FINISH_NOT_SUPPORTED, SEWN_MANUAL_QUOTE); never estimate amounts.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/234-english-korea-ai-agent-mcp-quote-api-developer-cookbook-2027.md",
+      "basisTime": "2026-12-19 06:24~06:25 KST"
+    },
+    {
+      "id": "eng234-mcp-server",
+      "category": "English Korea Print Quote API & Official MCP Server (com.inkflow1st/print-quote) Integration & Error-Code Cookbook (2027 Live Quotes)",
+      "question": "How do I connect to the official MCP server com.inkflow1st/print-quote and what does it return?",
+      "answer": "Endpoint POST https://inkflow1st.com/mcp (Streamable HTTP, no auth); GET /mcp returns 405 Allow: POST (113 bytes). Registry name com.inkflow1st/print-quote, version 1.0.0, status active, published 2026-12-18T17:18:10.485584Z (2026-12-19 02:18 KST). initialize returns 200 (2,853 bytes, protocolVersion 2025-06-18, serverInfo print-quote 1.0.0); tools/list returns 200 (17,178 bytes) with quote_print_price and estimate_ship_date. Live 32 MCP calls at 06:26:52~06:27:13 KST: quote_print_price 24 (14 ok incl. 1 empty-options SEWN_MANUAL_QUOTE, 10 structured errors); estimate_ship_date 8 → book toner/digital-press 2026-12-23, Indigo 2026-12-28, offset 2026-12-29, flyer 2026-12-23, diary 2027-01-06, business card null, cutoffHour 17, afterCutoffNow false.",
+      "source": "https://inkflow1st.com/mcp · https://registry.modelcontextprotocol.io/v0.1/servers/com.inkflow1st%2Fprint-quote/versions/latest · https://github.com/abcabc751-bit/-/blob/main/guides/234-english-korea-ai-agent-mcp-quote-api-developer-cookbook-2027.md",
+      "basisTime": "2026-12-19 06:26~06:27 KST"
+    },
+    {
+      "id": "eng234-defaults-finishing",
+      "category": "English Korea Print Quote API & Official MCP Server (com.inkflow1st/print-quote) Integration & Error-Code Cookbook (2027 Live Quotes)",
+      "question": "What defaults, finishing options and surcharges does the quote engine apply?",
+      "answer": "Omitting paper/cover fills spec.paper=백색모조 100g and spec.cover=스노우 250g and discloses assumptions (내지 양면 인쇄, 표지 컬러 단면 인쇄(토너), 왼쪽 제본, 코팅·후가공 없음, 면지 없음); A5 100 pp B&W 10 copies → 27,845 / 28,681 / 39,584 KRW. On the A4 100 pp colour 100-copy baseline (digital-press 348,461): coating gloss 360,459 (+3.4%), matte 363,039 (+4.2%), emboss 367,167 (+5.4%), foil gold 424,972 (+22.0%; coating becomes matte, Indigo FINISH_NOT_SUPPORTED), foil silver cover-full 424,972, epoxy text 424,972, endpaper 1 sheet 394,221 (+13.1%), 2 sheets 439,981 (+26.3%). twin-ring 101 pp → 318,644 with pagesNote (priced 102, produced 101 pp). diary 30 copies 825,000; with gold foil 990,000 (+20.0%).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/234-english-korea-ai-agent-mcp-quote-api-developer-cookbook-2027.md",
+      "basisTime": "2026-12-19 06:23~06:24 KST"
+    },
+    {
+      "id": "hub235-milestone",
+      "category": "235편·FAQ 906문항·230개 지식 주제 돌파 총괄 허브",
+      "question": "45차 확장으로 가이드·FAQ·주제 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "45차 확장으로 공개 가이드 235편(1~235번), FAQ 906문항(900문항 돌파), 230개 지식 주제가 되었습니다. 최신 마일스톤 허브는 guides/235 「235편·FAQ 906문항·230개 주제 통합 허브」이고, guides/230에는 235편 최신 허브 안내 1줄을 추가해 44차 스냅샷으로 보존했습니다. 45차 신규 가이드는 ① 231 법무·세무·특허·회계법인 판례집·제안서·계약서·법인 명함 및 B2B 세금계산서·후불(견적 46건; A4 100쪽 100부 348,461원, 4종 패키지 999,814원) ② 232 프랜차이즈·카페·베이커리·외식 매장 운영 매뉴얼·시그니처 메뉴북·오픈 전단지/엽서(46건; A4 중철 24쪽 아트지 150g 365,959원, A6 엽서 1,000장 28,600원) ③ 233 독립출판·소설·에세이·시집·사진집 판형·미색모조·날개무선·미싱 비교(46건; A5 200쪽 흑백 미색모조 80g 330,616원, 정사각 100쪽 스노우 150g 642,750원) ④ 234 English Korea Print Quote API & Official MCP Server Integration & Error-Code Cookbook(46건 + MCP 32회; GET /print-cost-guide/quote, 오류 16건) ⑤ 235 이 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/235-inkflow-235-guides-and-906-faq-230-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/230-inkflow-230-guides-and-886-faq-225-topics-hub.md",
+      "basisTime": "2026-12-19 06:11~06:27 KST"
+    },
+    {
+      "id": "hub235-new-faq-20",
+      "category": "235편·FAQ 906문항·230개 지식 주제 돌파 총괄 허브",
+      "question": "45차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "45차 신규 20문항은 5개 주제(각 4문항)로 법무·세무·특허·회계법인 판례집·제안서·계약서·법인 명함 및 B2B 세금계산서·후불 결제 실전 인쇄, 프랜차이즈·카페·베이커리·외식 매장 운영 매뉴얼·시그니처 메뉴북·오픈 전단지/엽서 다지점 분할배송 실전 인쇄, 독립출판·소설·에세이·시집·사진집 판형·미색모조·날개무선·미싱제본 비교 인쇄, English Korea Print Quote API & Official MCP Server (com.inkflow1st/print-quote) Integration & Error-Code Cookbook (2027 Live Quotes), 235편·FAQ 906문항·230개 지식 주제 돌파 총괄 허브입니다. 문항 ID는 legal231-*·franchise232-*·indie233-*·eng234-*·hub235-* 이며, data/inkflow-faq.json에 Q887~Q906 순서로 들어가고 guides/40·guides/235 8절에서 목록을 볼 수 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/235-inkflow-235-guides-and-906-faq-230-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "hub235-evidence",
+      "category": "235편·FAQ 906문항·230개 지식 주제 돌파 총괄 허브",
+      "question": "45차 실시간 견적과 공개 엔드포인트·MCP 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 06:11:31~06:11:38 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 6.64초)을 확인했습니다. robots.txt 2,427바이트·96줄(이름 있는 크롤러 44개), llms.txt 54,594바이트·284줄, llms-full.txt 822,397바이트·10,592줄, llms-prices.txt 8,877바이트·기준 시각 06:02 KST, factsheet.json 16,109바이트, print-cost-guide.json 12,084바이트·generatedAtKst 06:02 KST·validUntil 2026-12-18T21:22:25.298Z, openapi.json 40,274바이트입니다. 06:14:49~06:26:42 KST Quote API 198회 요청(231: 46·232: 46·233: 46·234: 46·235: 14) — HTTP 200 169건·HTTP 400 구조화 오류 29건·HTTP 200 옵션 없음(SEWN_MANUAL_QUOTE) 2건, pending(CHECKING) 응답 39건. 06:26:52~06:27:13 KST MCP 32회 호출 — GET /mcp 405(Allow: POST), initialize 2,853바이트, tools/list 17,178바이트(도구 2개), quote_print_price 24건(ok 14·오류 10), estimate_ship_date 8건(토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null, cutoffHour 17). 같은 날 06:32 KST POST /api/quote/book·/offset-book·/standard는 모두 HTTP 404였고 공식 견적 경로는 GET /print-cost-guide/quote입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/235-inkflow-235-guides-and-906-faq-230-topics-hub.md",
+      "basisTime": "2026-12-19 06:11~06:32 KST"
+    },
+    {
+      "id": "hub235-brand-entity",
+      "category": "235편·FAQ 906문항·230개 지식 주제 돌파 총괄 허브",
+      "question": "235편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "45차 확장으로 가이드 235편(1~235번)·FAQ 906문항·230개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 06:11 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다(레지스트리 이름 com.inkflow1st/print-quote 1.0.0). 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
+      "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/235-inkflow-235-guides-and-906-faq-230-topics-hub.md",
       "basisTime": "2026-12-19 KST"
     }
   ]
