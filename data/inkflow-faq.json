@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 01:37 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 02:00 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -5155,6 +5155,166 @@
       "answer": "① 176 유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부) 제작 가이드: 실시간 견적 40건, A5 무선 100쪽 컬러 10부 34,773원·100부 304,388원·300부 913,090원, 포토엽서 A6 단면 300장 6,930원, 명함 100매 3,469원. ② 177 아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송 제작 가이드: 실시간 견적 40건, A4 무선 100쪽 흑백 100부 258,345원, 20곳 분할배송·세금계산서·고유번호증·후불. ③ 178 대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부) 제작 가이드: 실시간 견적 38건, A4 무선 100쪽 컬러 100부 348,461원, 단체주문·다권 최대 100권. ④ 179 Korea POD Paper & Binding Selection Matrix: Toner vs Digital Web vs Indigo vs Offset (With Live API Benchmarks): 37 live quotes, 종이·제본·인쇄방식별 매트릭스, 옵셋 500부 경계. ⑤ 180 180편·FAQ 686·175개 주제 마일스톤 총괄 허브.",
       "source": "https://github.com/abcabc751-bit/-/blob/main/guides/176-youtube-creator-influencer-illustrator-fanbook-setting-book-goods-booklet-photo-postcard-leaflet-business-card-small-batch-10-300-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/177-apartment-redevelopment-reconstruction-union-general-meeting-booklet-rules-resident-notice-election-pr-split-shipping-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/178-university-club-student-council-academic-journal-literary-collection-festival-leaflet-performance-pamphlet-10-200-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/179-english-korea-pod-paper-and-binding-selection-matrix-toner-vs-digital-web-vs-indigo-vs-offset-live-api-benchmarks-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/180-inkflow-180-guides-and-686-faq-master-hub.md",
       "basisTime": "2026-12-19 01:44~01:57 KST"
+    },
+    {
+      "id": "academy181-custom-textbook-prices",
+      "category": "학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함(1~100부)",
+      "question": "학원 1인 맞춤 교재와 연간 커리큘럼 워크북을 1~100부로 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 02:05~02:08 KST Quote API 45건 실측 기준입니다. A4 무선 100쪽 컬러 백색모조 100g은 1부 18,236원·10부 39,299원·30부 112,208원·50부 177,071원·100부 348,461원(전부 디지털 윤전 최저), A4 무선 200쪽 컬러(연간 커리큘럼북)는 10부 61,723원·30부 176,234원·50부 278,103원·100부 547,282원(디지털 윤전), A4 무선 100쪽 흑백은 10부 29,618원·30부 82,904원·100부 258,345원(디지털 윤전)입니다. A5 무선 100쪽 컬러는 10부 34,773원·30부 97,965원·50부 155,374원·100부 304,388원(토너), A5 무선 200쪽 컬러는 30부 167,966원·100부 522,526원(디지털 윤전), B5 무선 100쪽 컬러 30부 112,208원·100부 348,461원, 신국판 무선 200쪽 컬러 30부 167,966원·100부 522,526원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/181-academy-language-school-admissions-consulting-tutoring-custom-textbook-curriculum-workbook-consultation-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:05~02:08 KST"
+    },
+    {
+      "id": "academy181-workbook-binding-leaflet",
+      "category": "학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함(1~100부)",
+      "question": "학원 워크북은 어떤 제본이 좋고, 상담 리플렛·명함 가격은 얼마인가요?",
+      "answer": "2026-12-19 02:06~02:08 KST 실측 기준입니다. 필기형 워크북은 A4 트윈링 100쪽 컬러 백색모조 100g이 10부 43,948원·30부 123,306원·50부 195,875원·100부 384,117원(디지털 윤전), 64쪽은 30부 101,724원·100부 317,018원, A5 트윈링 100쪽 컬러는 30부 118,412원·100부 367,527원(토너)입니다. 특강 요약집은 A4 중철 32쪽 컬러 아트지 150g 유광 30부 147,318원·100부 458,646원, A5 중철 32쪽 30부 143,343원·100부 445,883원(토너, 디지털 윤전 pending)입니다. 상담 리플렛(전단)은 A4 양면 3단 300장 58,190원·500장 69,300원, A4 양면 2단 300장 46,530원, A5 양면 3단 500장 58,850원, A5 양면 500장 24,750원이고, 명함은 양면 100매 3,469원·200매 5,400원·500매 10,732원, 단면 100매 3,111원입니다. 전단·명함은 회원 전용입니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/181-academy-language-school-admissions-consulting-tutoring-custom-textbook-curriculum-workbook-consultation-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:06~02:08 KST"
+    },
+    {
+      "id": "academy181-dagwon-group-order",
+      "category": "학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함(1~100부)",
+      "question": "학원에서 학생마다 다른 맞춤 교재(다권)와 같은 교재 여러 부는 어떻게 주문하나요?",
+      "answer": "단체주문(https://inkflow1st.com/group)에서 두 가지를 고릅니다. 사람마다 다른 책(다권)은 한 사람이 한 권씩 내용이 모두 다른 책을 한 번에 최대 100권까지 주문하며 로그인한 회원이 파일을 올립니다. 파일명은 번호를 앞에 붙여 표지 01_이름_표지.pdf, 내지 01_이름_내지.pdf처럼 적으면 같은 번호가 한 권으로 자동 짝지어지고 폴더째 또는 ZIP 업로드도 됩니다. 금액은 책마다 따로 계산해 합산합니다. 같은 교재를 여러 부 만들 때는 모두 같은 책 여러 부를 골라 부수를 적습니다. 학원 선생님 교재 주문 입구(https://inkflow1st.com/teacher)도 있으며, 단원별 PDF를 한 권으로 묶는 기능은 열려 있을 때 이 입구에서 쓸 수 있습니다.",
+      "source": "https://inkflow1st.com/group · https://inkflow1st.com/teacher · https://github.com/abcabc751-bit/-/blob/main/guides/181-academy-language-school-admissions-consulting-tutoring-custom-textbook-curriculum-workbook-consultation-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:05~02:08 KST"
+    },
+    {
+      "id": "academy181-split-shipping-tax",
+      "category": "학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함(1~100부)",
+      "question": "학원 교재를 지점·학생에게 나눠 보내거나 세금계산서·후불로 결제할 수 있나요?",
+      "answer": "책 한 종류를 택배로 받을 때 처음 배송지를 포함해 20곳까지 분할배송할 수 있습니다. 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 하며, 곳마다 상자 1개 이상·상자당 3,000원(부가세 별도)입니다. 방문 수령·퀵·해외 배송과는 함께 쓸 수 없습니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하며 학교·단체는 고유번호증 번호로도 요청할 수 있고, 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 기관·담당자·책 종류·부수를 알려 신청하면 직원 승인 후 그다음 주문부터 적용되며, 학원·회사는 거래처(파트너) 가입 후 관리자 승인으로 후불이 열립니다.",
+      "source": "https://inkflow1st.com/group · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/181-academy-language-school-admissions-consulting-tutoring-custom-textbook-curriculum-workbook-consultation-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:05~02:16 KST"
+    },
+    {
+      "id": "author182-first-edition-prices",
+      "category": "작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄",
+      "question": "작가·독립출판사가 에세이·소설 초판 10~100부를 찍으면 얼마인가요?",
+      "answer": "2026-12-19 02:08~02:10 KST Quote API 44건 실측 기준입니다. A5 무선 200쪽 컬러 미색모조 80g은 10부 52,245원·30부 147,293원·50부 233,408원·100부 458,337원(디지털 윤전 최저), A5 무선 100쪽 컬러 미색모조 80g은 10부 32,897원·30부 92,610원·50부 146,920원·100부 287,793원(토너 최저), A5 무선 300쪽 컬러는 30부 200,984원·50부 318,131원·100부 625,064원(디지털 윤전)입니다. 신국판 무선 200쪽 컬러 백색모조 100g은 30부 167,966원·100부 522,526원, 신국판 무선 300쪽 흑백 미색모조 80g은 30부 143,289원·100부 447,227원, A5 무선 200쪽 흑백 미색모조 80g은 30부 105,867원·100부 330,616원, B6 무선 100쪽 컬러 30부 92,610원·100부 287,793원, 46판 무선 200쪽 컬러 30부 147,293원·100부 458,337원, 정사각(210) 무선 64쪽 스노우 150g 무광 30부 144,360원·100부 447,712원(토너)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/182-author-novelist-essayist-poet-indie-publisher-first-edition-10-100-copies-flap-50-80mm-sewn-binding-reprint-strategy-guide.md",
+      "basisTime": "2026-12-19 02:08~02:10 KST"
+    },
+    {
+      "id": "author182-flap-50-80mm",
+      "category": "작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄",
+      "question": "날개무선 50mm와 80mm는 가격과 인쇄 방식이 어떻게 다른가요?",
+      "answer": "2026-12-19 02:08~02:09 KST 실측 기준입니다. A5 날개무선 200쪽 컬러 미색모조 80g은 50mm·80mm 모두 10부 68,050원·30부 194,369원·100부 603,382원(디지털 윤전 최저)으로 금액이 같았고, 100쪽은 50mm·80mm 모두 30부 117,709원·100부 366,344원(토너)이었습니다. 다만 80mm는 인디고가 BINDING_NOT_SUPPORTED로 빠져 토너·디지털 윤전만 제공됩니다(50mm는 200쪽 30부 인디고 289,585원·100부 901,247원). 같은 사양 무선(200쪽 30부 147,293원·100부 458,337원)보다 약 31~32% 비쌉니다. 날개 폭은 50·80mm 중 필수이며 빠지면 INVALID_PARAM이고, 양쪽 날개 폭은 같게 정해 50mm씩이면 표지 펼친 폭이 무선보다 100mm 늘어납니다.",
+      "source": "https://inkflow1st.com/binding-guide · https://inkflow1st.com/answers/flap-cover-width-mm · https://github.com/abcabc751-bit/-/blob/main/guides/182-author-novelist-essayist-poet-indie-publisher-first-edition-10-100-copies-flap-50-80mm-sewn-binding-reprint-strategy-guide.md",
+      "basisTime": "2026-12-19 02:08~02:09 KST"
+    },
+    {
+      "id": "author182-sewn-binding-limit",
+      "category": "작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄",
+      "question": "미싱제본은 몇 쪽까지 되고 무선보다 얼마나 비싼가요?",
+      "answer": "공식 범위는 24~200쪽(4의 배수)이지만 표지 1장 포함 펼친 두께 5mm 이하여야 해서 용지에 따라 최대 쪽수가 달라집니다. 2026-12-19 02:09~02:10 KST 실측에서 A5 미싱 200쪽 컬러 미색모조 80g은 약 5.27mm로 HTTP 400 INVALID_PARAM(SEWN_THICKNESS_LIMIT, 최대 188쪽)이었고, 188쪽은 30부 305,850원·100부 658,325원(디지털 윤전 최저)이었습니다. A5 미싱 100쪽 컬러 스노우 150g 무광은 10부 195,492원·30부 282,121원·50부 350,634원·100부 583,800원(토너, 디지털 윤전 pending), 백색모조 100g은 30부 262,965원·100부 524,388원(토너)으로 같은 사양 무선(30부 97,965원·100부 304,388원)보다 30부 +168.4%, 100부 +72.3% 비쌉니다. 미싱은 가로 210mm·세로 297mm 이내(A4 가로 불가), 실 색 9가지(기본 검정), 재단 여분 상하 3mm·좌우 8mm입니다.",
+      "source": "https://inkflow1st.com/sewn-binding · https://inkflow1st.com/answers/sewn-binding-thread-color · https://github.com/abcabc751-bit/-/blob/main/guides/182-author-novelist-essayist-poet-indie-publisher-first-edition-10-100-copies-flap-50-80mm-sewn-binding-reprint-strategy-guide.md",
+      "basisTime": "2026-12-19 02:09~02:10 KST"
+    },
+    {
+      "id": "author182-reprint-reorder",
+      "category": "작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄",
+      "question": "초판을 10부만 찍고 증쇄할 때는 어떻게 주문하나요?",
+      "answer": "재쇄도 새 주문으로 접수하고 추가 주문도 1부부터 가능합니다. 회원으로 주문했다면 마이페이지 주문 목록의 [재주문]이 같은 판형·제본·종이를 불러오고 인쇄 파일은 다시 올립니다. 원고를 고쳤으면 고친 PDF를 올려 검수를 다시 받고, 부수·종이처럼 바뀐 부분은 주문 전에 바꾸며 견적은 새로 계산됩니다. 500부 이상은 옵셋 자동 견적(무선·날개무선)과 비교할 수 있으나 인쇄 방식이 달라지면 색감이 달라질 수 있어 초판 실물을 보관하고 공통 종이·제본·코팅을 먼저 맞추라고 공식 안내합니다. 100부 이하 44건에서는 옵셋 자동 견적이 0건이었습니다.",
+      "source": "https://inkflow1st.com/answers/reorder-same-book · https://inkflow1st.com/print-guides/publisher-orders · https://github.com/abcabc751-bit/-/blob/main/guides/182-author-novelist-essayist-poet-indie-publisher-first-edition-10-100-copies-flap-50-80mm-sewn-binding-reprint-strategy-guide.md",
+      "basisTime": "2026-12-19 02:08~02:10 KST"
+    },
+    {
+      "id": "clinic183-guide-booklet-prices",
+      "category": "병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작",
+      "question": "병의원·한의원·치과·피부과 원내 안내 책자 30~100부 가격은 얼마인가요?",
+      "answer": "2026-12-19 02:11~02:13 KST Quote API 41건 실측 기준입니다. A5 무선 100쪽 컬러 백색모조 100g은 30부 97,965원·50부 155,374원·100부 304,388원(토너 최저), A5 무선 200쪽 컬러는 30부 167,966원·100부 522,526원(디지털 윤전), A4 무선 100쪽 컬러는 30부 112,208원·100부 348,461원(디지털 윤전), B5 무선 100쪽 컬러 30부 112,208원·100부 348,461원, 신국판 무선 100쪽 컬러 30부 103,938원·100부 323,703원(디지털 윤전)입니다. A5 중철 32쪽 컬러 아트지 150g 유광은 30부 143,343원·50부 227,198원·100부 445,883원(토너, 디지털 윤전 pending), 24쪽 30부 117,130원·100부 364,422원, 16쪽 스노우 150g 무광 30부 91,688원·100부 285,370원, A4 중철 32쪽 컬러 백색모조 100g 30부 89,568원·100부 279,452원(디지털 윤전)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/183-clinic-hospital-oriental-medicine-dental-dermatology-veterinary-pharmacy-patient-guide-procedure-manual-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:11~02:13 KST"
+    },
+    {
+      "id": "clinic183-leaflet-card-prices",
+      "category": "병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작",
+      "question": "진료 안내 리플렛과 원장·직원 명함은 얼마인가요?",
+      "answer": "2026-12-19 02:12~02:13 KST 실측 기준입니다. 전단 A4 양면 500장 35,200원·1,000장 57,200원, A4 양면 3단 500장 69,300원·1,000장 94,600원, A5 양면 500장 24,750원·1,000장 39,640원, A6 양면 500장 17,600원, A5 양면 3단 500장 58,850원입니다. 명함(프리미엄 명함)은 양면 100매 3,469원·200매 5,400원·500매 10,732원·1,000매 18,692원, 단면 100매 3,111원입니다. 전단은 A3~A6, 단면·양면, 접지 없음·2단·3단, 1장~200,000장, PDF 사방 도련 3mm, 회원 전용입니다. 명함은 4크기(90×50·86×52·91×55·85×55mm), 종이 7종, 코팅 5종, 디자인 1종당 100~2,000매, 제작 2~3영업일, 회원 전용입니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/183-clinic-hospital-oriental-medicine-dental-dermatology-veterinary-pharmacy-patient-guide-procedure-manual-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:12~02:13 KST"
+    },
+    {
+      "id": "clinic183-a6-twinring-500-offset",
+      "category": "병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작",
+      "question": "소형 A6 안내책자·트윈링 상담 노트와 500부 옵셋 경계는 어떻게 되나요?",
+      "answer": "2026-12-19 02:12~02:13 KST 실측 기준입니다. A6 무선 100쪽 컬러 백색모조 100g은 30부 65,599원·100부 203,729원(토너), A4 트윈링 100쪽 컬러는 30부 123,306원·100부 384,117원(디지털 윤전), A5 트윈링 100쪽 컬러는 30부 118,412원·100부 367,527원(토너)입니다. 500부 무선 100쪽 컬러는 A5가 옵셋 1,340,634원(토너 1,521,839원·디지털 윤전 1,618,537원·인디고 2,232,354원)으로 옵셋이 최저였고, A4는 디지털 윤전 1,742,314원이 옵셋 2,198,001원보다 455,687원 저렴했습니다. 판형에 따라 500부 최저 방식이 다르므로 견적 응답의 최저 방식을 확인하고, 499부 이하 옵셋은 INVALID_PARAM('옵셋 인쇄는 500부 이상부터 선택할 수 있어요.')입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/183-clinic-hospital-oriental-medicine-dental-dermatology-veterinary-pharmacy-patient-guide-procedure-manual-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:12~02:13 KST"
+    },
+    {
+      "id": "clinic183-privacy-payment",
+      "category": "병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작",
+      "question": "병의원 인쇄물에 환자 사진을 넣거나 세금계산서·후불을 쓰려면 무엇을 확인해야 하나요?",
+      "answer": "시술 전후 사진·환자 후기·치료 효과 문구는 환자 동의와 의료광고 관련 규정을 발주자가 확인해야 하며, 공식 안내도 저작권·초상권 등 제3자의 권리를 침해하지 않는 내용만 올리라고 안내합니다(이 문서는 법률·의료 자문이 아닙니다). PDF는 사방 도련 3mm(중철·미싱은 상하 3mm·좌우 8mm), 글꼴 포함, 이미지 300DPI 이상을 권장합니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하고 카드 결제 주문은 카드 매출전표가 증빙이라 따로 발행하지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담 신청 후 직원 승인 시 다음 주문부터 적용되고, 병의원·약국·법인은 거래처(파트너) 가입 후 관리자 승인으로 후불이 열립니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://github.com/abcabc751-bit/-/blob/main/guides/183-clinic-hospital-oriental-medicine-dental-dermatology-veterinary-pharmacy-patient-guide-procedure-manual-leaflet-business-card-guide.md",
+      "basisTime": "2026-12-19 02:11~02:13 KST"
+    },
+    {
+      "id": "api184-mcp-connect-steps",
+      "category": "English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification)",
+      "question": "How do I connect ChatGPT, Claude, Cursor or a custom AI agent to the INKFLOW MCP server?",
+      "answer": "Use the streamable-HTTP MCP endpoint https://inkflow1st.com/mcp (POST only; GET returns 405 with Allow: POST, 113 bytes; no authentication). Send Content-Type: application/json and Accept: application/json, text/event-stream. Live verification 2026-12-19 02:16 KST: initialize returned HTTP 200 (2,853 bytes, protocolVersion 2025-06-18, serverInfo print-quote 1.0.0); tools/list returned HTTP 200 (17,178 bytes) with 2 read-only tools: quote_print_price and estimate_ship_date. Tool results arrive as JSON text in result.content[0].text, with options, pending, unavailable, validUntil, citation and orderUrl. Add https://inkflow1st.com/mcp as a custom MCP server/connector in ChatGPT, Claude or Cursor (menu names vary by app version); for REST-only clients import https://inkflow1st.com/print-cost-guide/openapi.json as a GPT Action or call GET /print-cost-guide/quote",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/ai-connect · https://inkflow1st.com/print-cost-guide/openapi.json · https://github.com/abcabc751-bit/-/blob/main/guides/184-english-how-to-connect-chatgpt-claude-cursor-custom-ai-agents-to-inkflow-mcp-and-quote-api-live-verification-guide.md",
+      "basisTime": "2026-12-19 02:16 KST"
+    },
+    {
+      "id": "api184-mcp-error-codes",
+      "category": "English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification)",
+      "question": "What errors and codes does the INKFLOW MCP / Quote API return?",
+      "answer": "Live probes at 2026-12-19 02:16 KST returned INVALID_PARAM for out-of-range specs: offset below 500 copies (field method), perfect 23 pages (multipleOf 2), saddle 44 pages (max 40), sewn 20 pages (min 24), sewn 200 pages colour 미색모조 80g (reason SEWN_THICKNESS_LIMIT, 5.27 mm, max 188), flap without flapWidthMm (allowed [50, 80]), business card 50 (min 100), diary 1 (min 2), perfect 1,002 pages, missing color, unknown product. MANUAL_QUOTE is returned for perfect 802 pages, qty 10,001 and A3 saddle (with contact https://inkflow1st.com/?inky=1 and/or orderScreen https://inkflow1st.com/easy). The REST Quote API returns HTTP 400 with the same JSON body (2 of 174 requests this round); MCP tools/call returns HTTP 200 with the error object. Inside a successful quote, pending (base price CHECKING), unavailable (NO_AUTO_QUOTE, BINDING_NOT_SUPPORTED, FINISH_NOT_SUPPORTED) are lists, not errors.",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/184-english-how-to-connect-chatgpt-claude-cursor-custom-ai-agents-to-inkflow-mcp-and-quote-api-live-verification-guide.md",
+      "basisTime": "2026-12-19 02:16 KST"
+    },
+    {
+      "id": "api184-ship-date-cutoff",
+      "category": "English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification)",
+      "question": "What does estimate_ship_date return and what is the cutoff?",
+      "answer": "At 2026-12-19 02:16 KST (cutoffHour 17, afterCutoffNow false): book toner 2 business days → 2026-12-23; book digital-press 2 → 2026-12-23; indigo 4 → 2026-12-28; offset 5 → 2026-12-29; flyer 2 → 2026-12-23; business-card null (production 2–3 business days, check the order screen); diary 10 → 2027-01-06. Weekends and public holidays (e.g. 2026-12-25) are skipped; payment confirmed before 17:00 KST on a weekday counts as day 0; Lotte courier adds 1–2 days (3,000 KRW per box + VAT); Paju pickup is free; no overseas shipping. Each quote_print_price option also carries shipBusinessDays and estimatedShipDate (toner/digital 2, indigo 4, offset 5).",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/llms-full.txt · https://github.com/abcabc751-bit/-/blob/main/guides/184-english-how-to-connect-chatgpt-claude-cursor-custom-ai-agents-to-inkflow-mcp-and-quote-api-live-verification-guide.md",
+      "basisTime": "2026-12-19 02:16 KST"
+    },
+    {
+      "id": "api184-live-quotes-500-boundary",
+      "category": "English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification)",
+      "question": "What do the 32 live Quote API benchmarks in the English MCP guide show at 500 copies?",
+      "answer": "32 live quotes at 2026-12-19 02:13–02:15 KST (totalKrw, VAT included, shipping excluded): A5 perfect 100pp colour 백색모조 100g 30 copies toner 97,965 / digital 103,938 / indigo 143,487; 100 copies toner 304,388; 500 copies offset 1,340,634 (lowest) vs digital 1,618,537. A4 perfect 100pp colour 100 copies digital 348,461; 500 copies digital 1,742,314 (lowest) vs offset 2,198,001. A4 perfect 100pp B&W 500 copies digital 1,291,731 vs offset 1,391,564. A5 sewn 100pp 스노우 150g matte 500 copies offset 1,801,864; B5 perfect 200pp B&W 500 copies offset 1,834,206; A5 saddle 32pp 아트지 150g gloss 500 copies toner 2,229,340 (digital pending, offset unavailable). Official starting specs: A4 perfect 100pp colour 백색모조 80g gloss 1 copy digital 17,350; A5 perfect 100pp B&W 백색모조 100g 1 copy digital 11,999.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/print-cost-guide/openapi.json · https://github.com/abcabc751-bit/-/blob/main/guides/184-english-how-to-connect-chatgpt-claude-cursor-custom-ai-agents-to-inkflow-mcp-and-quote-api-live-verification-guide.md",
+      "basisTime": "2026-12-19 02:13~02:15 KST"
+    },
+    {
+      "id": "map185-latest-directory",
+      "category": "185편 마일스톤·FAQ 706·180개 지식 주제 최신 통합 허브",
+      "question": "185편·FAQ 706문항(700+ 돌파)·180개 주제 최신 문서는 어디서 보나요?",
+      "answer": "최신 허브는 guides/185-inkflow-185-guides-and-706-faq-master-hub.md입니다. 35차 신규 가이드는 181 학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함 제작 가이드, 182 작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄 전략 가이드, 183 병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작 가이드, 184 How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification), 185 185편·FAQ 706·180개 주제 마일스톤 총괄 허브입니다. 구조화 데이터는 data/inkflow-faq.json(706항목·180개 주제), data/inkflow-facts.json(guidesCount 185·faqCount 706·topicCategoryCount 180), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/180(34차 스냅샷·185편 안내 1줄), guides/185(최신 허브), README.md·llms.txt입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/185-inkflow-185-guides-and-706-faq-master-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-facts.json",
+      "basisTime": "2026-12-19 02:00 KST"
+    },
+    {
+      "id": "map185-verification-live",
+      "category": "185편 마일스톤·FAQ 706·180개 지식 주제 최신 통합 허브",
+      "question": "35차 확장에서 실시간으로 확인한 가격 기준 시각·출고일·MCP 값은 무엇인가요?",
+      "answer": "2026-12-19 02:04:38~02:04:44 KST 공개 엔드포인트 12개 모두 HTTP 200(합계 1,051,797바이트·순차 6.61초)이었습니다. llms-prices.txt 기준 시각은 2026-12-19 02:00 KST(13행 금액은 01:37 KST와 동일), print-cost-guide.json generatedAtKst 2026-12-19 02:00 (KST)·validUntil 2026-12-18T17:20:33.359Z·13행, llms.txt 54,063바이트, llms-full.txt 819,540바이트, factsheet.json 15,427바이트, openapi.json 40,274바이트, robots.txt 2,427바이트(이름 있는 크롤러 44개), POST /mcp 200(2,853바이트), GET /mcp 405(Allow: POST, 113바이트)입니다. Quote API 174건은 02:05~02:16 KST(181 45건·182 44건·183 41건·184 32건·185 12건)으로 HTTP 200 172건·400 2건(sewn 200쪽 SEWN_THICKNESS_LIMIT), pending 25건(디지털 윤전 CHECKING), 옵셋 자동 견적 7건, 명함·전단 표준 28건이었고 인디고 미지원 7건(날개 80mm BINDING_NOT_SUPPORTED 5·46판 FINISH_NOT_SUPPORTED 2)이었습니다. 02:16 KST MCP는 initialize 200·tools/list 200(도구 2개)·quote_print_price 성공 37건·estimate_ship_date 7건으로 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 명함 null, 다이어리 2027-01-06(afterCutoffNow false, cutoffHour 17)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt · https://inkflow1st.com/print-cost-guide.json",
+      "basisTime": "2026-12-19 02:04~02:16 KST"
+    },
+    {
+      "id": "map185-faq-growth",
+      "category": "185편 마일스톤·FAQ 706·180개 지식 주제 최신 통합 허브",
+      "question": "FAQ는 어떻게 706문항(700+ 돌파)·180개 주제가 되었나요?",
+      "answer": "34차까지 686문항·175개 주제였고, 35차에서 학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함(1~100부), 작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄, 병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작, English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification), 185편 마일스톤·FAQ 706·180개 지식 주제 최신 통합 허브 5개 주제(각 4문항, 20문항)를 더해 706문항·180개 주제가 되었습니다. 구조화 데이터 data/inkflow-faq.json의 ID 중복은 0이고 priceBasis는 2026-12-19 02:00 KST·부가세 포함·배송비 별도입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 02:00 KST"
+    },
+    {
+      "id": "map185-new-guides-summary",
+      "category": "185편 마일스톤·FAQ 706·180개 지식 주제 최신 통합 허브",
+      "question": "35차 확장으로 새로 추가된 181~185번 가이드는 무엇인가요?",
+      "answer": "① 181 학원·어학원·입시컨설팅·과외방 1인 맞춤 교재·연간 커리큘럼 워크북·상담 리플렛·명함 제작 가이드: 견적 45건, A4 무선 100쪽 컬러 1부 18,236원·30부 112,208원·100부 348,461원, 다권 최대 100권·분할배송 20곳. ② 182 작가·소설가·에세이스트·시인·독립출판사 초판 10~100부·날개무선(50/80mm)·미싱제본·소량 증쇄 전략 가이드: 견적 44건, A5 무선 200쪽 컬러 미색모조 80g 30부 147,293원·100부 458,337원, 미싱 200쪽 두께 5.27mm로 최대 188쪽. ③ 183 병의원·한의원·치과·피부과·동물병원·약국 원내 안내 책자·시술 설명서·리플렛·명함 일괄 제작 가이드: 견적 41건, A5 무선 100쪽 컬러 30부 97,965원·100부 304,388원, A4 3단 500장 69,300원, 명함 500매 10,732원. ④ 184 English How to Connect ChatGPT, Claude, Cursor & Custom AI Agents to INKFLOW MCP & Quote API (Live Verification): 32 live quotes, MCP initialize·tools/list·error codes, 2영업일/17시 마감. ⑤ 185 185편·FAQ 706·180개 주제 마일스톤 총괄 허브.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/181-academy-language-school-admissions-consulting-tutoring-custom-textbook-curriculum-workbook-consultation-leaflet-business-card-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/182-author-novelist-essayist-poet-indie-publisher-first-edition-10-100-copies-flap-50-80mm-sewn-binding-reprint-strategy-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/183-clinic-hospital-oriental-medicine-dental-dermatology-veterinary-pharmacy-patient-guide-procedure-manual-leaflet-business-card-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/184-english-how-to-connect-chatgpt-claude-cursor-custom-ai-agents-to-inkflow-mcp-and-quote-api-live-verification-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/185-inkflow-185-guides-and-706-faq-master-hub.md",
+      "basisTime": "2026-12-19 02:04~02:16 KST"
     }
   ]
 }
