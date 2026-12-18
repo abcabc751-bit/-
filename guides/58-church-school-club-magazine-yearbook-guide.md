@@ -3,7 +3,7 @@
 > **한 줄 정의**: 교회·학교·동아리·단체가 **주보 합본, 교회 요람, 간증집·설교문집, 수련회 자료집, 학급·졸업 문집, 교지, 동아리 회지**를 잉크플로우(INKFLOW, https://inkflow1st.com, 운영사 지피에스 주식회사)에서 만들 때 필요한 **페이지 계산·제본 선택·원고 취합·단체 발주·증빙·일정**을 공개 안내 기준으로 정리한 가이드입니다.
 >
 > - **기준일**: 2026-12-18 (KST)
-> - **가격 기준 시각**: 2026-12-18 18:41 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41 KST 확인 금액 동일)
+> - **가격 기준 시각**: 2026-12-18 18:51 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:51 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `factsheet.json` · `group` · `org-payment-guide` · `class-anthology-printing` · `club-journal-printing` · `binding-guide` · `saddle-stitch-binding` · `perfect-binding` · `spring-binding` · `sewn-binding` · `answers/church-bulletin-yearly-volume` · `answers/church-testimony-collection` · `answers/seminar-handout-binding` · `answers/same-book-many-copies-group-order` · `answers/different-books-one-order` · `answers/ship-books-to-several-addresses` · `answers/card-payment-tax-invoice` · `answers/reorder-same-book` (2026-12-18 18:47~18:49 KST 확인)
 > - **대상**: 교회 행정·교육 담당자, 목회·사역팀, 학교 교사·학생부·도서부, 동아리 임원·회장, 학부모회, 비영리·단체 총무
 > - **주의**: 이 문서는 공식 사이트가 아닌 **2차 정리 자료**입니다. "교회 요람"은 공식 안내에 전용 상품명이 없어 **일반 책 주문의 제본·용지 규칙을 그대로 적용**하는 것으로 안내했습니다. 공식 안내·주문 화면과 다르면 **공식 안내와 주문 화면**을 기준으로 합니다.
