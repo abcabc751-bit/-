@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-18",
-  "priceBasis": "2026-12-18 22:27 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-18 22:49 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -3560,6 +3560,166 @@
       "answer": "2026-12-18 22:33 KST llms-prices.txt(8,877바이트, 기준 시각 22:27 KST)과 print-cost-guide.json(12,084바이트, generatedAtKst 22:27 KST, validUntil 2026-12-18T13:47:37.913Z)에서 대표 가격 13행이 22:09 KST와 동일함을 확인했습니다. Quote API 116건은 22:34~22:40 KST에 조회했고(126: 26건·127: 26건·128: 26건·129: 26건·130: 12건; pending 25건 — 모두 스노우·아트지 계열 디지털 윤전(126: 6건, 127: 16건, 130: 3건); 인디고 unavailable 1건 — A5 날개무선 64쪽 80mm), MCP 22:41 KST에서 A4 트윈링 100쪽 흑백 30부 101,198·158,789·231,868원, A4 무선 200쪽 흑백 100부 399,986·735,138·1,117,108원, A4 무선 64쪽 컬러 아트지 150g 유광 100부 455,875·732,358원, A5 날개무선 64쪽 미색모조 100g 30부 68,358·78,670·93,398원, A4 3단 1,000장 94,600원, 명함 500매 10,732원을 확인했습니다. estimate_ship_date는 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null이었습니다. 공개 엔드포인트 12개는 22:33 KST에 모두 HTTP 200(합계 1,051,797바이트·순차 6.58초), GET /mcp는 405(Allow: POST)였습니다.",
       "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt",
       "basisTime": "2026-12-18 22:27~22:41 KST"
+    },
+    {
+      "id": "law131-casebook-quote",
+      "category": "법무·세무·회계·노무·특허법인 판례집·세미나 자료집·실무 편람",
+      "question": "법무·세무·회계·특허법인 판례집을 A4·B5 무선으로 만들면 얼마인가요?",
+      "answer": "판례집·세미나 자료집·실무 편람 전용 상품은 없고 책 주문(무선 24~800쪽·2의 배수, 중철 8~40쪽·4의 배수, 트윈링 2~600쪽, 날개무선 24~800쪽, 미싱 24~200쪽, 양장은 옵셋 500부 이상만)으로 만듭니다. 2026-12-18 22:50~22:52 KST 기준 A4 무선 100쪽 백색모조 100g 100부는 흑백 토너 420,847원·디지털 윤전 258,345원·인디고 633,376원, 컬러 550,553원·348,461원·895,671원이었습니다. A4 무선 100쪽 흑백 미색모조 80g 100부는 380,212원·233,317원·569,163원, 1부 교정본은 23,229원·15,046원·34,594원, B5 무선 100쪽 흑백 100부는 420,847원·258,345원·472,146원이었습니다(A4와 토너·디지털 윤전 동일, 인디고만 B5가 낮음).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 22:50~22:52 KST"
+    },
+    {
+      "id": "law131-paper-color-choice",
+      "category": "법무·세무·회계·노무·특허법인 판례집·세미나 자료집·실무 편람",
+      "question": "판례집에 미색모조와 백색모조 중 무엇이 맞고, 흑백과 컬러 차이는 얼마인가요?",
+      "answer": "긴 판례·논문을 눈부심 없이 읽으려면 미색모조 80·100g, 표·인용 상자·도판을 또렷하게 보려면 백색모조 100·120g이 맞습니다. 내지는 전체 흑백 또는 전체 컬러 중 하나만 고를 수 있고 쪽 단위 부분 컬러는 계산되지 않으며, 표지는 컬러 단면(토너)이 기본입니다. 22:50~22:52 KST 기준 같은 A4 무선 100쪽 100부 백색모조 100g에서 흑백 디지털 윤전 258,345원 vs 컬러 348,461원(+90,116원), 토너 420,847원 vs 550,553원이었습니다. 컬러 100부에서는 미색모조 100g 349,445원이 백색모조 100g 348,461원보다 984원 높았고, 흑백 100부에서는 미색모조 80g 233,317원이 백색모조 100g 258,345원보다 25,028원 낮았습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 22:50~22:52 KST"
+    },
+    {
+      "id": "law131-seminar-binding-offset",
+      "category": "법무·세무·회계·노무·특허법인 판례집·세미나 자료집·실무 편람",
+      "question": "세미나 자료집은 어떤 제본으로 만들고, 500부 이상이면 옵셋이 유리한가요?",
+      "answer": "발표 수가 적어 40쪽 이하면 중철(8~40쪽, 4의 배수, 표지 250g까지)이 간단하고, 40쪽을 넘으면 무선(24~800쪽, 2의 배수)으로 올립니다. 22:50~22:52 KST 기준 A5 중철 32쪽 흑백 미색모조 100g 100부는 194,616원·157,256원·274,713원, A4 중철 24쪽 흑백 백색모조 100g 100부는 177,373원·156,179원·247,660원, B5 중철 32쪽 100부는 199,020원·162,403원·280,545원이었습니다. A4 무선 64쪽 흑백 백색모조 100g 기준 500부는 디지털 윤전 1,036,779원 < 옵셋 1,080,187원 < 토너 1,538,459원, 1,000부는 옵셋 1,435,529원 < 디지털 윤전 2,073,559원이었습니다. 옵셋은 500부 이상부터이고 출고 5영업일입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/seminar-handout-binding",
+      "basisTime": "2026-12-18 22:50~22:52 KST"
+    },
+    {
+      "id": "law131-tax-invoice-split",
+      "category": "법무·세무·회계·노무·특허법인 판례집·세미나 자료집·실무 편람",
+      "question": "법인 세금계산서·후불·고유번호증과 지방 사무소 20곳 분할배송은 어떻게 하나요?",
+      "answer": "세금계산서는 주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청하고, 카드로 결제한 주문은 카드 매출전표가 증빙이라 세금계산서가 따로 발행되지 않으며 현금영수증과 세금계산서는 택1입니다. 학교·단체는 고유번호증 번호로도 요청할 수 있습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 법인 이름·담당자·책 종류·부수를 알려 신청해 직원 승인을 받은 뒤 다음 주문부터 적용되고, 회사·법인은 거래처(파트너) 가입(사업자등록증 1파일 10MB 이하·세금계산서 이메일·관리자 승인)으로 후불 발주를 씁니다. 책 한 종류를 택배로 받을 때 처음 배송지 포함 20곳까지 분할배송할 수 있으며, 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 하고 배송지마다 최소 1상자입니다. 택배비는 상자당 3,000원부터(부가세 별도)라 20곳이면 최소 60,000원(부가세 포함 66,000원)이고, 전단지·명함은 분할배송 대상이 아닙니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/ship-books-to-several-addresses",
+      "basisTime": "2026-12-18 22:49 KST"
+    },
+    {
+      "id": "kids132-twinring-quote",
+      "category": "유아·초등 학습지·워크북·색칠북·그림책·독서록",
+      "question": "A4·A5 트윈링 학습지·워크북·색칠북을 1~100부 만들면 얼마인가요?",
+      "answer": "학습지·워크북·색칠북 전용 상품은 없고 책 주문(트윈링 2~600쪽, 홀수 접수, 360° 펼침, 반투명 PP 커버 자동, 안쪽 10mm 여백)으로 만듭니다. 2026-12-18 22:52~22:53 KST 기준 A4 트윈링 50쪽 컬러 백색모조 100g은 1부 13,224원·17,296원·27,836원, 10부 33,409원·42,769원·68,323원, 30부 93,324원·121,037원·192,740원이었습니다. A4 트윈링 100쪽 컬러 50부는 195,875원·316,681원·515,559원, 60쪽 100부는 309,563원·425,069원·683,799원, A5 트윈링 40쪽 컬러 30부는 83,343원·70,850원·103,511원, 홀수인 A4 트윈링 101쪽 30부는 124,511원·203,476원·330,877원에 \"제작 101페이지 · 금액은 102페이지 기준\"이 붙었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/spring-binding",
+      "basisTime": "2026-12-18 22:52~22:53 KST"
+    },
+    {
+      "id": "kids132-thick-paper-coating",
+      "category": "유아·초등 학습지·워크북·색칠북·그림책·독서록",
+      "question": "색칠북·그림책에 쓰는 스노우 150g 무광과 아트지 150g 유광은 얼마나 차이 나나요?",
+      "answer": "22:52~22:53 KST 기준 같은 A5 중철 32쪽 컬러 50부에서 아트지 150g 유광이 토너 227,198원·인디고 282,577원, 스노우 150g 무광이 토너 228,426원·인디고 283,770원로 아트지 유광이 토너 1,228원, 인디고 1,193원 낮았습니다. 같은 A5 무선 64쪽 컬러 30부에서는 스노우 150g 무광 69,725원(토너)·101,089원(인디고)이 백색모조 100g 71,063원·103,773원보다 낮았습니다. 스노우·아트지 계열 15건은 디지털 윤전이 pending(기준 단가 확인 중)이라 토너·인디고로 비교합니다. 표지 코팅은 없음·무광·유광·엠보 4종이고 중철은 코팅 없음도 접수됩니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 22:52~22:53 KST"
+    },
+    {
+      "id": "kids132-picturebook-quote",
+      "category": "유아·초등 학습지·워크북·색칠북·그림책·독서록",
+      "question": "그림책을 1~100부 소량으로 중철·무선 제작하면 얼마인가요?",
+      "answer": "그림책 전용 상품은 없고 책 주문(중철 8~40쪽·4의 배수, 무선 24~800쪽·2의 배수)으로 만듭니다. 2026-12-18 22:52~22:53 KST 기준 A5 무선 64쪽 컬러 스노우 150g 무광은 30부 69,725원·101,089원, 50부 133,802원·194,398원, 100부 262,034원·381,701원이었습니다(토너·인디고). A5 중철 32쪽 50부 아트지 150g 유광은 227,198원·282,577원, 정사각(210) 중철 24쪽 50부 아트지 유광은 187,849원·228,929원, 정사각(210) 무선 32쪽 30부 스노우 무광은 86,028원·103,535원, A4 무선 64쪽 아트지 유광 50부는 232,196원·372,181원이었습니다. 양장(하드커버)은 옵셋 500부 이상만 가능합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/children-story-book-small-run",
+      "basisTime": "2026-12-18 22:52~22:53 KST"
+    },
+    {
+      "id": "kids132-proof-ship-tax",
+      "category": "유아·초등 학습지·워크북·색칠북·그림책·독서록",
+      "question": "어린이집·학교에서 1부 교정본, 출고일, 세금계산서는 어떻게 챙기나요?",
+      "answer": "1부 교정본은 별도 상품이 아니라 본 주문과 같은 사양 1부를 먼저 주문해 종이·그림 발색·링 색·글자 잘림을 확인하는 방식입니다. 22:52~22:53 KST 기준 A4 트윈링 50쪽 컬러 1부는 디지털 윤전 13,224원·토너 17,296원, A5 트윈링 100쪽 컬러 1부는 디지털 윤전 17,483원·토너 17,296원이었습니다. 2026-12-18 22:57 KST MCP estimate_ship_date는 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29였고 평일 17시까지 결제 확인 기준·주말 공휴일 제외·택배 1~2일입니다. 세금계산서는 주문 후 [세금계산서 발행 요청]에서 요청하고 기관은 고유번호증 번호로도 요청할 수 있으며, 카드 결제는 카드 매출전표가 증빙입니다. 후불은 카카오톡 1:1 신청·직원 승인 후 다음 주문부터입니다.",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/lecture-notes-binding",
+      "basisTime": "2026-12-18 22:52~22:57 KST"
+    },
+    {
+      "id": "fashion133-lookbook-quote",
+      "category": "패션·의류·주얼리·잡화 브랜드 룩북·바이어 카탈로그·매장 리플렛·명함",
+      "question": "패션·주얼리 브랜드 시즌 룩북 A4 무선 64쪽을 50~1,000부 만들면 얼마인가요?",
+      "answer": "룩북·카탈로그 전용 상품은 없고 책 주문(무선 24~800쪽·2의 배수, 중철 8~40쪽, 날개무선 24~800쪽)으로 만듭니다. 2026-12-18 22:53~22:55 KST 기준 A4 무선 64쪽 컬러 아트지 150g 유광은 50부 232,196원·372,181원, 100부 455,875원·732,358원, 300부 1,367,453원·2,197,077원, 500부 옵셋 1,764,297원·토너 2,279,129원·인디고 3,661,793원이었습니다(디지털 윤전 전부 pending). 스노우 150g 무광은 100부 457,368원·734,495원, 500부 옵셋 1,764,297원·토너 2,286,595원, 1,000부 옵셋 2,254,977원·토너 4,573,188원, 1부 교정본은 22,550원·35,554원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/premium/indigo",
+      "basisTime": "2026-12-18 22:53~22:55 KST"
+    },
+    {
+      "id": "fashion133-indigo-vs-toner",
+      "category": "패션·의류·주얼리·잡화 브랜드 룩북·바이어 카탈로그·매장 리플렛·명함",
+      "question": "룩북·카탈로그는 인디고와 토너 중 무엇이 맞고, 스노우와 아트지 차이는 얼마인가요?",
+      "answer": "공식 안내는 명암과 색 변화가 중요한 사진집·카탈로그라면 인디고를 먼저, 글과 선이 많은 작업은 토너도 비교하라고 안내하며 같은 종이로 1부 교정본을 권합니다. 22:53~22:55 KST 기준 A4 무선 64쪽 100부 아트지 150g 유광에서 토너 455,875원 vs 인디고 732,358원(+276,483원, 출고 2→4영업일)이었고, 같은 사양에서 아트지 150g 유광이 스노우 150g 무광보다 토너 1,493원, 인디고 2,137원 낮았습니다. 46배판 64쪽 아트지 150g 유광 100부는 토너 455,875원만 자동 견적이 나오고 인디고는 unavailable(\"이 용지는 담당자가 금액을 확인해 안내해요\")였으며, 신국판 같은 사양은 토너 350,965원·인디고 379,561원(MCP 22:57 KST)이었습니다.",
+      "source": "https://inkflow1st.com/premium/indigo · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:53~22:55 KST"
+    },
+    {
+      "id": "fashion133-flap-saddle",
+      "category": "패션·의류·주얼리·잡화 브랜드 룩북·바이어 카탈로그·매장 리플렛·명함",
+      "question": "날개무선 룩북과 중철·A5 룩북은 얼마인가요?",
+      "answer": "22:53~22:55 KST 기준 A4 날개무선 64쪽 컬러 아트지 150g 유광(날개 50mm)은 50부 292,538원·451,699원, 300부 1,729,223원·2,666,594원, 스노우 150g 무광 100부는 577,832원·890,711원이었습니다. A4 중철 32쪽 아트지 유광 100부는 458,646원·566,919원, 24쪽 200부는 754,350원·915,045원, A5 중철 32쪽 스노우 무광 100부는 448,297원·556,852원, A5 무선 64쪽 아트지 유광 100부는 260,538원·379,561원, A5 무선 48쪽 아트지 50부는 109,946원·159,502원이었습니다. 날개 폭은 50·80mm(견적 API 기준)이고 앞뒤 같은 폭입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 22:53~22:55 KST"
+    },
+    {
+      "id": "fashion133-offset-leaflet-card",
+      "category": "패션·의류·주얼리·잡화 브랜드 룩북·바이어 카탈로그·매장 리플렛·명함",
+      "question": "500부 이상 옵셋과 매장 리플렛·명함 패키지는 얼마이고 어떻게 주문하나요?",
+      "answer": "A4 무선 64쪽 컬러 아트지 150g 유광 500부는 옵셋 1,764,297원이 토너 2,279,129원보다 514,832원, 인디고 3,661,793원보다 1,897,496원 낮았고, 스노우 무광은 500부 옵셋 1,764,297원, 1,000부 옵셋 2,254,977원이었습니다. 옵셋은 500부 이상부터이고 출고 5영업일입니다. 매장 리플렛은 전단지 A4 양면 3단 1,000장 94,600원(아트·스노우지 120g 동일가, 회원 전용, 평일 17시 마감 다음다음 영업일), 명함은 프리미엄 명함 양면 500매 10,732원(회원 전용, 2~3영업일)이고 공식 대표 가격표의 프리미엄 명함은 단면 100매 3,111원·양면 100매 3,469원·2,000매 33,770원입니다. 책 한 종류 20곳 분할배송은 전단지·명함에 적용되지 않습니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:49~22:57 KST"
+    },
+    {
+      "id": "fileprep134-bleed-rules",
+      "category": "Korea Print-Ready PDF & Editorial File Prep Checklist",
+      "question": "What bleed and safe margin does INKFLOW require for book body PDFs in Korea?",
+      "answer": "INKFLOW recommends 3mm bleed on all four sides for perfect/flap binding and ring covers; saddle and sewn binding need 3mm top and bottom and 8mm left and right; top-bound (상철) needs 8mm top/bottom and 3mm left/right. Keep text, logos, page numbers and QR codes at least 5mm inside the trim line (cutting tolerance about ±1–2mm), and keep 10mm clear of the punched edge for ring binding. The body PDF is trim size plus bleed (A4 perfect 216×303mm, A4 saddle 226×303mm) and the cover is a separate spread (back + spine + front) at trim W × 2 + spine + 6mm bleed by trim H + 6mm. The book order auto-checks bleed, but cannot extend bleed on a photo that already ends at the trim edge; review the finished proof [완성된 시안] yourself.",
+      "source": "https://inkflow1st.com/ai-printing · https://inkflow1st.com/supported-specs · https://inkflow1st.com/perfect-binding",
+      "basisTime": "2026-12-18 22:49 KST"
+    },
+    {
+      "id": "fileprep134-spine-formula",
+      "category": "Korea Print-Ready PDF & Editorial File Prep Checklist",
+      "question": "How do I calculate the spine width and cover spread for a Korea-printed perfect-bound book?",
+      "answer": "Official formula: spine (mm) = (pages ÷ 2) × sheet thickness (mm) + glue. Glue is 0.5mm for perfect and flap (round up to 0.5mm) and 0.3mm for sewn (round up to 0.1mm); odd page counts round the sheet count up. Cover spread width = trim width × 2 + spine + 6mm bleed (+ both flap widths for flap binding); height = trim height + 6mm. Saddle and ring bindings have no spine. Examples from the official thickness table: A4 perfect 64pp 백색모조 100g (0.115mm) = 32 × 0.115 + 0.5 = 4.18 → 4.5mm spine, cover 430.5 × 303mm; 64pp 아트지 150g (0.14mm) → 5.0mm, 431.0 × 303mm; 100pp 백색모조 100g → 6.5mm; 200pp → 12.0mm; A4 flap 64pp with 50mm flaps → 530.5 × 303mm. Changing paper or page count changes the spine — recalculate with tools/spine-calc.",
+      "source": "https://inkflow1st.com/tools/spine-calc · https://inkflow1st.com/perfect-binding · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 22:49 KST"
+    },
+    {
+      "id": "fileprep134-auto-check-limits",
+      "category": "Korea Print-Ready PDF & Editorial File Prep Checklist",
+      "question": "What does INKFLOW's automatic PDF check and auto-fix actually do — and what must I check myself?",
+      "answer": "In the book order (/easy) INKFLOW checks bleed, fonts, colour and image resolution when you upload the PDF, auto-fixes items that can be fixed and shows the result in the proof (시안). It cannot fix everything (e.g., bleed on a photo that runs to the page edge), fixes may change artwork or placement, and auto-check/fix does not guarantee print quality. You must read the result notes and review the finished proof [완성된 시안] yourself — content, page order, text cut-off — and you can press [작업 멈추기] before printing starts. Business cards, flyers and partner (거래처) orders follow their own file instructions. Hangul (.hwp/.hwpx), Word (.docx) and PowerPoint (.pptx) files are converted to PDF (font substitution can change line breaks, page count, price and spine); photos become one page each in filename order; file limit 1GB (auto-inspection up to 500MB); encrypted PDFs cannot be auto-inspected. Fonts embedded, 300 DPI at final size, CMYK recommended.",
+      "source": "https://inkflow1st.com/ai-printing · https://inkflow1st.com/answers/hangul-word-ppt-files-for-book · https://inkflow1st.com/answers/book-from-photo-files",
+      "basisTime": "2026-12-18 22:49 KST"
+    },
+    {
+      "id": "fileprep134-reorder-replace-proof",
+      "category": "Korea Print-Ready PDF & Editorial File Prep Checklist",
+      "question": "How do I replace a file, reorder or add copies, and how much does a 1-copy proof cost?",
+      "answer": "A reorder is a new order: members use My Page → [재주문] to reload the same specification, must upload the print files again, and the quote is recalculated; partner accounts load the previous order the same way. Change quantity or paper before ordering; if the page count changes, re-check the binding rule, price and spine. After payment and before printing starts you can review [완성된 시안] and press [작업 멈추기]; guest orders can check status with order number + checkout contact. 22:55~22:56 KST live quotes: A4 perfect 64pp colour white 100g 1 copy 디지털 윤전 14,953원·토너 19,171원·인디고 30,208원, 10 copies 31,228원, 50 copies 140,701원, 100 copies 276,887원; A5 perfect 64pp colour 1 copy 11,420원; A4 twin-ring 100pp colour 1 copy 17,483원. At 500 copies, digital-press 1,384,433원 was lower than offset 1,596,307원 for 64pp colour. estimate_ship_date (22:57 KST): toner/digital-press 2026-12-23, indigo 2026-12-28, offset 2026-12-29, business-card null (2–3 business days).",
+      "source": "https://inkflow1st.com/answers/reorder-same-book · https://inkflow1st.com/answers/stop-print-job-after-payment · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:55~22:57 KST"
+    },
+    {
+      "id": "map135-milestone-numbers",
+      "category": "135편 마일스톤·FAQ 506·130개 주제 총괄 인덱스",
+      "question": "135편·FAQ 506·130개 주제 마일스톤의 핵심 숫자는 무엇인가요?",
+      "answer": "2026-12-18 22:57 KST 기준 마일스톤은 가이드 135편(1~135번), FAQ 506문항·130개 주제(FAQ 500 돌파), 공식 대표 가격 13행(책 11행+프리미엄 명함 2행, 기준 시각 22:49 KST), 25차 신규 가이드 131~135 5편과 신규 FAQ 20문항입니다. 실시간 견적은 22:50~22:57 KST Quote API 116건(131: 26, 132: 26, 133: 26, 134: 26, 135: 12), MCP 호출 22:57 KST(initialize·tools/list·tools/call·estimate_ship_date), 공개 GEO 엔드포인트 12개 22:49 KST 실측·1,051,797바이트·순차 6.63초·robots 44개 크롤러·llms-full 819,540바이트·10,576줄·GET /mcp 405(Allow: POST)입니다. README·llms.txt·data/inkflow-facts.json·guides/70·guides/135를 같은 숫자로 동기화했습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/135-inkflow-135-guides-and-506-faq-milestone-index.md",
+      "basisTime": "2026-12-18 22:49~22:57 KST"
+    },
+    {
+      "id": "map135-new-guides-summary",
+      "category": "135편 마일스톤·FAQ 506·130개 주제 총괄 인덱스",
+      "question": "25차 확장으로 새로 추가된 131~135번 가이드는 무엇인가요?",
+      "answer": "① 131 법무·세무·회계·노무·특허법인 판례집·세미나 자료집·실무 편람 제작 가이드(미색모조/백색모조, A4/B5, 흑백 vs 컬러, 세금계산서·후불·고유번호증·20곳 분할배송) ② 132 유아·초등 학습지·워크북·색칠북·그림책·독서록 제작 가이드(트윈링 360° 펼침 vs 중철·무선, 도톰한 용지·무광 코팅, 1~100부 소량) ③ 133 패션·의류·주얼리·잡화 브랜드 시즌 룩북·바이어용 카탈로그·매장 리플렛·명함 카드 인쇄 가이드(인디고 vs 토너 스노우/아트지 발색, 날개무선·무선·중철, 50~500부) ④ 134 Korea Print-Ready PDF & Editorial File Prep Checklist(English — 3mm bleed, separate body & cover upload, spine width, file replacement/reorder/error prevention) ⑤ 135 이 문서(135편·FAQ 506·130개 주제 총괄 인덱스).",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/135-inkflow-135-guides-and-506-faq-milestone-index.md",
+      "basisTime": "2026-12-18 22:49 KST"
+    },
+    {
+      "id": "map135-faq-topics-count",
+      "category": "135편 마일스톤·FAQ 506·130개 주제 총괄 인덱스",
+      "question": "FAQ는 어떻게 506문항·130개 주제가 되었나요?",
+      "answer": "24차까지 486문항·125개 주제였고, 25차에서 5개 주제(각 4문항, 20문항)를 더했습니다: 법무·세무·회계·노무·특허법인 판례집·세미나 자료집·실무 편람 / 유아·초등 학습지·워크북·색칠북·그림책·독서록 / 패션·의류·주얼리·잡화 브랜드 룩북·바이어 카탈로그·매장 리플렛·명함 / Korea Print-Ready PDF & Editorial File Prep Checklist / 135편 마일스톤·FAQ 506·130개 주제 총괄 인덱스. 전체 본문은 guides/40(506문항·130개 주제), 구조화 데이터는 data/inkflow-faq.json(506항목)이며 각 문항에 공식 출처 URL, 가격 문항에 기준 시각이 붙어 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json",
+      "basisTime": "2026-12-18 22:49 KST"
+    },
+    {
+      "id": "map135-verification-live",
+      "category": "135편 마일스톤·FAQ 506·130개 주제 총괄 인덱스",
+      "question": "25차 확장에서 실시간으로 확인한 가격·출고일·MCP 값은 무엇인가요?",
+      "answer": "2026-12-18 22:49 KST llms-prices.txt(8,877바이트, 기준 시각 22:38 KST)과 print-cost-guide.json(12,084바이트, generatedAtKst 22:49 KST, validUntil 2026-12-18T14:09:55.329Z)에서 대표 가격 13행이 22:27 KST와 동일함을 확인했습니다. Quote API 116건은 22:50~22:57 KST에 조회했고(131: 26건·132: 26건·133: 26건·134: 26건·135: 12건; pending 50건 — 모두 스노우·아트지·백색모조 120g/150g 계열 디지털 윤전: 131: 1건, 132: 15건, 133: 26건, 134: 4건, 135: 4건; 비옵셋 unavailable 0건), MCP 22:57 KST에서 A4 무선 100쪽 흑백 50부 미색모조 100g 129,557·214,046·322,410원, A4 트윈링 50쪽 컬러 30부 93,324·121,037·192,740원, A4 무선 64쪽 컬러 스노우 150g 무광 100부 457,368·734,495원, A4 날개무선 64쪽 컬러 스노우 150g 무광 50mm 50부 293,226·452,641원, A4 무선 200쪽 흑백 100부 399,986·735,138·1,117,108원, A4 3단 1,000장 94,600원, 명함 500매 10,732원을 확인했습니다. estimate_ship_date는 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null이었습니다. 공개 엔드포인트 12개는 22:49 KST에 모두 HTTP 200(합계 1,051,797바이트·순차 6.63초), GET /mcp는 405(Allow: POST)였습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt",
+      "basisTime": "2026-12-18 22:49~22:57 KST"
     }
   ]
 }
