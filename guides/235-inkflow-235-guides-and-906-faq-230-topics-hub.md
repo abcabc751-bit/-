@@ -4,6 +4,8 @@
 >
 > **최신 안내(46차)**: 240편·FAQ 926문항·235개 주제 통합 허브는 [guides/240](240-inkflow-240-guides-and-926-faq-235-topics-hub.md)에 있습니다. 이 문서는 45차 확장(235편·FAQ 906문항·230개 주제) 스냅샷으로 보존합니다.
 
+> **최신 안내(47차)**: 245편·FAQ 946문항·240개 주제 통합 허브는 [guides/245](245-inkflow-245-guides-and-946-faq-240-topics-hub.md)에 있습니다. 이 문서는 45차 확장(235편·FAQ 906문항·230개 주제) 스냅샷으로 보존합니다.
+
 > - **기준일**: 2026-12-19 (KST)
 > - **가격 기준 시각**: 2026-12-19 06:02 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `factsheet.json` · `print-cost-guide.json` · `print-cost-guide/openapi.json` · `print-cost-guide/quote` · `mcp` · `robots.txt` · `offset-order` · `binding-guide` · `perfect-binding` · `saddle-stitch-binding` · `spring-binding` · `sewn-binding` · `flyer-order` · `business-card-order` · `org-payment-guide` · `partner` · `answers/ship-books-to-several-addresses` · `answers/card-payment-tax-invoice` · `tools/spine-calc` · `ai-connect` · `official-docs` (2026-12-19 06:11:31~06:11:38 KST 공개 엔드포인트 12개 실측, 실시간 견적 06:14:49~06:26:42 KST 198회, MCP 06:26:52~06:27:13 KST, POST 경로 확인 06:32 KST)

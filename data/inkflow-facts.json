@@ -34,13 +34,13 @@
   "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
  },
  "priceBasis": {
-  "basis": "2026-12-19 06:33 KST",
+  "basis": "2026-12-19 07:07 KST",
   "priceType": "온라인 판매가",
   "vat": "included",
   "shipping": "excluded",
   "currency": "KRW",
   "source": "https://inkflow1st.com/print-cost-guide",
-  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02·06:33 KST 확인 금액 동일."
+  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02·06:33·07:07 KST 확인 금액 동일."
  },
  "description": {
   "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -591,7 +591,7 @@
   },
   "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
   "source": "https://inkflow1st.com/ai-connect",
-  "observedAtKst": "2026-12-19 06:56:01~06:56:14 KST",
+  "observedAtKst": "2026-12-19 07:32:10~07:32:26 KST",
   "transport": "HTTP POST JSON-RPC 2.0; GET returns 405 Method Not Allowed (Allow: POST; observed 2026-12-19 03:24 KST)",
   "protocolVersion": "2025-06-18",
   "serverInfo": {
@@ -813,11 +813,11 @@
  },
  "citation": {
   "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-  "priceCitation": "2026-12-19 06:33 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+  "priceCitation": "2026-12-19 07:07 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
   "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
  },
  "representativePrices": {
-  "basis": "2026-12-19 06:33 KST",
+  "basis": "2026-12-19 07:07 KST",
   "vat": "included",
   "shipping": "excluded",
   "source": "https://inkflow1st.com/print-cost-guide",
@@ -1179,15 +1179,15 @@
   "basedOn": "https://inkflow1st.com/factsheet.json"
  },
  "publicReference": {
-  "guidesCount": 240,
-  "faqCount": 926,
+  "guidesCount": 245,
+  "faqCount": 946,
   "lastUpdated": "2026-12-19",
   "newGuides": [
-   "guides/236-interior-architecture-realestate-specbook-brochure-leaflet-guide.md",
-   "guides/237-university-conference-society-proceedings-journal-thesis-guide.md",
-   "guides/238-manufacturing-electronics-hardware-warranty-manual-catalog-guide.md",
-   "guides/239-english-korea-print-file-prep-cmyk-bleed-spine-checklist-2027.md",
-   "guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md"
+   "guides/241-flyer-leaflet-poster-sheet-1-1000-small-batch-live-quote-guide.md",
+   "guides/242-business-card-coupon-card-100-2000-premium-paper-live-quote-guide.md",
+   "guides/243-diary-calendar-note-goods-small-batch-live-quote-guide.md",
+   "guides/244-english-master-guide-korea-1-copy-book-1-sheet-flyer-100-card-small-batch-auto-quote.md",
+   "guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md"
   ],
   "topicCategories": [
    "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
@@ -1316,9 +1316,14 @@
    "대학교·학회·연구소 학술대회 프로시딩·학회지·연구보고서·포스터·초록집 및 행정결제(카드·계산서·후불) 실전 인쇄",
    "제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·제품 카탈로그·박람회 직배송 실전 인쇄",
    "English Korea Book & Brochure Print File Preparation (PDF·CMYK·3 mm Bleed·Spine Width & Common Errors Checklist 2027)",
-   "240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브"
+   "240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브",
+   "전단지·리플렛·포스터·낱장 인쇄 1장~1,000장 소량 온라인 자동견적 실측 (A3·A4·A5·A6·단면·양면·2단·3단 접지)",
+   "명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
+   "다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분",
+   "English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027",
+   "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브"
   ],
-  "topicCategoryCount": 235
+  "topicCategoryCount": 240
  },
  "orderStatistics": {
   "source": "https://inkflow1st.com/book-printing-data",
@@ -65180,6 +65185,2301 @@
      }
     ]
    }
+  },
+  "round47ObservedAtKst": "2026-12-19 07:18:24~07:31:54 KST",
+  "round47Source": "https://inkflow1st.com/print-cost-guide/quote",
+  "round47Note": "가이드 241~245용 실시간 견적. Quote API 단건 견적 224회 요청(241: 57건, 242: 53건, 243: 46건, 244: 48건, 245: 20건; HTTP 200 187건, HTTP 400 구조화 오류 37건, HTTP 200 옵션 없음 0건). totalKrw 부가세 포함·배송비 별도. pending(CHECKING) 응답 1건(책 정사각(210) 스노우 150g 100부 디지털 윤전)은 금액을 추정하지 않음. 47차 신규: 전단 A3·A4·A5·A6 1장~10,000장 실측, B4·B5 전단 NOT_OFFERED, 접지 2단·3단 4크기 모두 계산, 명함 100~2,000매 단면·양면, 다이어리·노트·플래너 2~1,000부 부당 27,500원 고정·금박/은박 33,000원(+20%), 탁상캘린더·패키지 굿즈·쿠폰·포스터 별도 상품 없음, MANUAL_QUOTE reason ABOVE_LIMIT·contact diary/inquiry.",
+  "round47QuoteRequestCount": 224,
+  "round47QuoteHttp200Count": 187,
+  "round47QuoteHttp400Count": 37,
+  "round47QuoteCountsByGuide": {
+   "g241": 57,
+   "g242": 53,
+   "g243": 46,
+   "g244": 48,
+   "g245": 20
+  },
+  "round47QuoteHttp400": [
+   {
+    "tag": "g241-49",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g241-50",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g241-51",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g241-52",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g241-53",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g241-54",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g241-55",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "size",
+     "sides",
+     "qty",
+     "fold"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g241-56",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "fold",
+    "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "fold-2",
+     "fold-3-tri"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g241-57",
+    "code": "INVALID_PARAM",
+    "reason": "FORMAT",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g242-46",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g242-47",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g242-48",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g242-49",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g242-50",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "size",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g242-51",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g242-52",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g242-53",
+    "code": "INVALID_PARAM",
+    "reason": "FORMAT",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g243-37",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g243-38",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g243-39",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "foil",
+    "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "gold",
+     "silver"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g243-40",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "kind",
+    "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "diary",
+     "note",
+     "planner"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g243-41",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g243-42",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g243-43",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "pages",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g243-44",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "size",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g243-45",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g243-46",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "foilArea",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g244-43",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g244-44",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g244-45",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g244-46",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g244-47",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g244-48",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "foil",
+    "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "gold",
+     "silver"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g245-17",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g245-18",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g245-19",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g245-20",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   }
+  ],
+  "round47EmptyOptionResponseTags": [],
+  "round47PendingResponseCount": 1,
+  "round47PendingSpecs": [
+   {
+    "tag": "g243-31",
+    "spec": {
+     "product": "book",
+     "size": "정사각(210)",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   }
+  ],
+  "round47OffsetAutoQuoteKeys": [
+   "g244-17",
+   "g244-18"
+  ],
+  "round47StandardQuoteCount": 157,
+  "round47NonOffsetUnavailable": [],
+  "round47NewErrorCodes": [
+   "MANUAL_QUOTE reason ABOVE_LIMIT: diary qty 1001, contact https://inkflow1st.com/diary/inquiry, field qty (243, 244, 245) — NEW in round 47 (detail)",
+   "INVALID_PARAM NOT_OFFERED size: flyer B4/B5 (241, 244, 245), allowed A3·A4·A5·A6",
+   "INVALID_PARAM NOT_OFFERED product: poster (241, 244, 245), coupon (242), calendar/goods (243), allowed book·business-card·flyer·diary",
+   "INVALID_PARAM NOT_OFFERED fold: fold-4 (241), allowed none·fold-2·fold-3-tri",
+   "INVALID_PARAM NOT_OFFERED kind: calendar (243), allowed diary·note·planner",
+   "INVALID_PARAM NOT_OFFERED foil: diary hologram (243, 244, 245), allowed none·gold·silver",
+   "INVALID_PARAM NOT_OFFERED sides: business-card sides=3 (242), allowed 1·2",
+   "UNKNOWN_PARAM paper on flyer (241; allowed product·size·sides·qty·fold 5)",
+   "UNKNOWN_PARAM size/paper on business-card (242; allowed product·qty·sides 3)",
+   "UNKNOWN_PARAM pages/size/foilArea on diary (243; allowed product·kind·foil·qty 4)",
+   "INVALID_PARAM MISSING sides: flyer (241), business-card (242)",
+   "INVALID_PARAM OUT_OF_RANGE qty: flyer 0/200001 min1 max200000 (241), business-card 50/2001 min100 max2000 (242, 244, 245), diary 0/1 min2 max1000 (243, 244)",
+   "INVALID_PARAM FORMAT qty=abc: flyer (241), business-card (242)",
+   "card sides=3 NOT_OFFERED (242); diary foil hologram NOT_OFFERED (243, 244, 245)",
+   "MCP structured errors still omit reason: diary 1001 MANUAL_QUOTE includes contact, others INVALID_PARAM with field/message/allowed (07:32 KST)"
+  ],
+  "round47FlyerRules": {
+   "A4_single": {
+    "1": {
+     "standard": 589
+    },
+    "10": {
+     "standard": 1947
+    },
+    "50": {
+     "standard": 4730
+    },
+    "100": {
+     "standard": 7040
+    },
+    "300": {
+     "standard": 13860
+    },
+    "500": {
+     "standard": 19250
+    },
+    "1000": {
+     "standard": 31293
+    }
+   },
+   "A4_double": {
+    "1": {
+     "standard": 1069
+    },
+    "10": {
+     "standard": 3542
+    },
+    "50": {
+     "standard": 8580
+    },
+    "100": {
+     "standard": 12870
+    },
+    "300": {
+     "standard": 25410
+    },
+    "500": {
+     "standard": 35200
+    },
+    "1000": {
+     "standard": 57200
+    },
+    "5000": {
+     "standard": 192500
+    },
+    "10000": {
+     "standard": 341034
+    }
+   },
+   "A3": {
+    "1s_100": {
+     "standard": 16060
+    },
+    "1s_500": {
+     "standard": 43450
+    },
+    "1s_1000": {
+     "standard": 69300
+    },
+    "2s_100": {
+     "standard": 29150
+    },
+    "2s_500": {
+     "standard": 78650
+    },
+    "2s_1000": {
+     "standard": 125776
+    },
+    "2s_fold2_500": {
+     "standard": 100650
+    },
+    "2s_fold3_500": {
+     "standard": 112750
+    }
+   },
+   "A5": {
+    "1s_100": {
+     "standard": 5000
+    },
+    "1s_500": {
+     "standard": 13750
+    },
+    "1s_1000": {
+     "standard": 22000
+    },
+    "2s_100": {
+     "standard": 9130
+    },
+    "2s_500": {
+     "standard": 24750
+    },
+    "2s_1000": {
+     "standard": 39640
+    },
+    "2s_fold2_100": {
+     "standard": 29370
+    },
+    "2s_fold2_500": {
+     "standard": 46750
+    },
+    "2s_fold2_1000": {
+     "standard": 63840
+    },
+    "2s_fold3_500": {
+     "standard": 58850
+    },
+    "2s_fold3_1000": {
+     "standard": 77040
+    }
+   },
+   "A6": {
+    "1s_100": {
+     "standard": 3520
+    },
+    "1s_500": {
+     "standard": 9537
+    },
+    "1s_1000": {
+     "standard": 15400
+    },
+    "2s_100": {
+     "standard": 6380
+    },
+    "2s_500": {
+     "standard": 17600
+    },
+    "2s_1000": {
+     "standard": 28600
+    },
+    "2s_fold2_500": {
+     "standard": 39600
+    }
+   },
+   "A4_folds": {
+    "2s_fold2_100": {
+     "standard": 33110
+    },
+    "2s_fold2_500": {
+     "standard": 57200
+    },
+    "2s_fold2_1000": {
+     "standard": 81400
+    },
+    "2s_fold3_100": {
+     "standard": 44330
+    },
+    "2s_fold3_500": {
+     "standard": 69300
+    },
+    "2s_fold3_1000": {
+     "standard": 94600
+    }
+   },
+   "errors": {
+    "g241-49": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    "g241-50": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    "g241-51": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "sides",
+     "message": "꼭 적어야 하는 항목이에요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g241-52": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     }
+    },
+    "g241-53": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     }
+    },
+    "g241-54": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ]
+    },
+    "g241-55": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "paper",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "size",
+      "sides",
+      "qty",
+      "fold"
+     ]
+    },
+    "g241-56": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "fold",
+     "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "fold-2",
+      "fold-3-tri"
+     ]
+    },
+    "g241-57": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "FORMAT",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     }
+    }
+   }
+  },
+  "round47CardRules": {
+   "duplex": {
+    "100": {
+     "standard": 3469
+    },
+    "200": {
+     "standard": 5400
+    },
+    "300": {
+     "standard": 7229
+    },
+    "500": {
+     "standard": 10732
+    },
+    "1000": {
+     "standard": 18692
+    },
+    "1500": {
+     "standard": 26826
+    },
+    "2000": {
+     "standard": 33770
+    }
+   },
+   "single": {
+    "100": {
+     "standard": 3111
+    },
+    "200": {
+     "standard": 4910
+    },
+    "300": {
+     "standard": 6459
+    },
+    "500": {
+     "standard": 9583
+    },
+    "1000": {
+     "standard": 16746
+    },
+    "1500": {
+     "standard": 24005
+    },
+    "2000": {
+     "standard": 30135
+    }
+   },
+   "A6_alternatives": {
+    "2s_100": {
+     "standard": 6380
+    },
+    "2s_300": {
+     "standard": 12540
+    },
+    "2s_500": {
+     "standard": 17600
+    },
+    "2s_1000": {
+     "standard": 28600
+    },
+    "2s_2000": {
+     "standard": 46292
+    },
+    "1s_100": {
+     "standard": 3520
+    },
+    "1s_500": {
+     "standard": 9537
+    },
+    "1s_1000": {
+     "standard": 15400
+    },
+    "1s_2000": {
+     "standard": 26400
+    },
+    "2s_fold2_300": {
+     "standard": 33660
+    },
+    "2s_fold2_500": {
+     "standard": 39600
+    },
+    "2s_fold2_1000": {
+     "standard": 52800
+    }
+   },
+   "A5_A4_A3_alternatives": {
+    "A5_2s_100": {
+     "standard": 9130
+    },
+    "A5_2s_500": {
+     "standard": 24750
+    },
+    "A5_2s_1000": {
+     "standard": 39640
+    },
+    "A5_2s_2000": {
+     "standard": 66000
+    },
+    "A5_1s_100": {
+     "standard": 5000
+    },
+    "A5_1s_500": {
+     "standard": 13750
+    },
+    "A5_1s_1000": {
+     "standard": 22000
+    },
+    "A4_2s_100": {
+     "standard": 12870
+    },
+    "A4_2s_500": {
+     "standard": 35200
+    },
+    "A4_2s_1000": {
+     "standard": 57200
+    },
+    "A4_1s_100": {
+     "standard": 7040
+    },
+    "A4_1s_500": {
+     "standard": 19250
+    },
+    "A4_1s_1000": {
+     "standard": 31293
+    },
+    "A5_2s_fold2_500": {
+     "standard": 46750
+    },
+    "A5_2s_fold2_1000": {
+     "standard": 63840
+    },
+    "A4_2s_fold3_1000": {
+     "standard": 94600
+    },
+    "A5_2s_fold3_1000": {
+     "standard": 77040
+    },
+    "A3_2s_500": {
+     "standard": 78650
+    },
+    "A3_1s_500": {
+     "standard": 43450
+    }
+   },
+   "errors": {
+    "g242-46": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     }
+    },
+    "g242-47": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     }
+    },
+    "g242-48": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "sides",
+     "message": "꼭 적어야 하는 항목이에요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g242-49": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "sides",
+     "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g242-50": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "size",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "qty",
+      "sides"
+     ]
+    },
+    "g242-51": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "paper",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "qty",
+      "sides"
+     ]
+    },
+    "g242-52": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ]
+    },
+    "g242-53": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "FORMAT",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     }
+    }
+   }
+  },
+  "round47DiaryRules": {
+   "diary_none": {
+    "2": {
+     "standard": 55000
+    },
+    "5": {
+     "standard": 137500
+    },
+    "10": {
+     "standard": 275000
+    },
+    "20": {
+     "standard": 550000
+    },
+    "50": {
+     "standard": 1375000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "300": {
+     "standard": 8250000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    }
+   },
+   "gold": {
+    "2": {
+     "standard": 66000
+    },
+    "100": {
+     "standard": 3300000
+    },
+    "500": {
+     "standard": 16500000
+    },
+    "1000": {
+     "standard": 33000000
+    }
+   },
+   "silver": {
+    "2": {
+     "standard": 66000
+    },
+    "100": {
+     "standard": 3300000
+    },
+    "500": {
+     "standard": 16500000
+    }
+   },
+   "note": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    },
+    "gold_100": {
+     "standard": 3300000
+    }
+   },
+   "planner": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    },
+    "gold_100": {
+     "standard": 3300000
+    }
+   },
+   "components": {
+    "A5_100p_bw_100": {
+     "digital-press": 239038,
+     "toner": 246067,
+     "indigo": 339912
+    },
+    "A5_100p_color_100": {
+     "toner": 304388,
+     "digital-press": 323703,
+     "indigo": 446622
+    },
+    "A6_100p_bw_100": {
+     "toner": 173487,
+     "indigo": 218756,
+     "digital-press": 228393
+    },
+    "square210_snow150_100": {
+     "toner": 642750,
+     "indigo": 733637
+    },
+    "square210_pending": [
+     "digital-press"
+    ],
+    "A6_2s_1000": {
+     "standard": 28600
+    },
+    "card_2s_500": {
+     "standard": 10732
+    },
+    "A6_2s_500": {
+     "standard": 17600
+    },
+    "card_2s_1000": {
+     "standard": 18692
+    }
+   },
+   "packageSums": {
+    "corporate_diary_gift_set": 2789332,
+    "startup_welcome_kit": 553370,
+    "photo_goods_set": 682082,
+    "gold_diary_set": 3347292
+   },
+   "errors": {
+    "g243-37": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g243-38": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_LIMIT",
+     "field": "qty",
+     "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/diary/inquiry"
+    },
+    "g243-39": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "foil",
+     "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "gold",
+      "silver"
+     ],
+     "contact": null
+    },
+    "g243-40": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "kind",
+     "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "diary",
+      "note",
+      "planner"
+     ],
+     "contact": null
+    },
+    "g243-41": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ],
+     "contact": null
+    },
+    "g243-42": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ],
+     "contact": null
+    },
+    "g243-43": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "pages",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    },
+    "g243-44": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "size",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    },
+    "g243-45": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g243-46": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "foilArea",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    }
+   }
+  },
+  "round47MasterRules": {
+   "book_1copy": {
+    "A4_100p_color_1": {
+     "digital-press": 18236,
+     "toner": 26829,
+     "indigo": 42939
+    },
+    "A5_100p_bw_1": {
+     "digital-press": 11999,
+     "toner": 12437,
+     "indigo": 17271
+    },
+    "A5_100p_color_1": {
+     "toner": 14022,
+     "digital-press": 14702,
+     "indigo": 21110
+    },
+    "B5_100p_bw_1": {
+     "digital-press": 15046,
+     "toner": 23229,
+     "indigo": 26491
+    },
+    "B5_200p_bw_1": {
+     "digital-press": 22242,
+     "toner": 39147,
+     "indigo": 42890
+    },
+    "A4_100p_bw_1": {
+     "digital-press": 15046,
+     "toner": 23229,
+     "indigo": 34594
+    },
+    "A4_200p_color_1": {
+     "digital-press": 27367,
+     "toner": 47975,
+     "indigo": 78310
+    },
+    "A5_200p_bw_1": {
+     "digital-press": 19196,
+     "toner": 20444,
+     "indigo": 28129
+    },
+    "A4_saddle_24p_color_1": {
+     "digital-press": 11557,
+     "toner": 15256,
+     "indigo": 18974
+    },
+    "A5_saddle_32p_bw_1": {
+     "digital-press": 8467,
+     "toner": 10188,
+     "indigo": 14369
+    }
+   },
+   "book_small_batch": {
+    "A4_100p_color_10": {
+     "digital-press": 39299,
+     "toner": 62312,
+     "indigo": 101021
+    },
+    "A5_100p_bw_10": {
+     "digital-press": 27845,
+     "toner": 28681,
+     "indigo": 39584
+    },
+    "A5_100p_bw_50": {
+     "digital-press": 119908,
+     "toner": 123398,
+     "indigo": 170454
+    },
+    "A5_100p_bw_100": {
+     "digital-press": 239038,
+     "toner": 246067,
+     "indigo": 339912
+    },
+    "A5_100p_bw_300": {
+     "digital-press": 717111,
+     "toner": 738177,
+     "indigo": 1019665
+    },
+    "A4_100p_color_100": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 895671
+    },
+    "A5_100p_bw_500": {
+     "offset": 937415,
+     "digital-press": 1195186,
+     "toner": 1230320,
+     "indigo": 1699410
+    },
+    "A4_100p_color_500": {
+     "digital-press": 1742314,
+     "offset": 2198001,
+     "toner": 2752523,
+     "indigo": 4478354
+    },
+    "A5_100p_color_100": {
+     "toner": 304388,
+     "digital-press": 323703,
+     "indigo": 446622
+    },
+    "B5_200p_bw_100": {
+     "digital-press": 399986,
+     "toner": 735138,
+     "indigo": 794648
+    }
+   },
+   "flyer_1sheet": {
+    "A4_1s_1": {
+     "standard": 589
+    },
+    "A4_2s_1": {
+     "standard": 1069
+    },
+    "A3_1s_1": {
+     "standard": 1359
+    },
+    "A3_2s_1": {
+     "standard": 2470
+    },
+    "A5_2s_1": {
+     "standard": 765
+    },
+    "A6_2s_1": {
+     "standard": 529
+    },
+    "A4_2s_fold2_1": {
+     "standard": 20874
+    },
+    "A4_2s_fold3_1": {
+     "standard": 31876
+    }
+   },
+   "flyer_small": {
+    "A4_2s_100": {
+     "standard": 12870
+    },
+    "A4_2s_500": {
+     "standard": 35200
+    },
+    "A4_2s_fold3_1000": {
+     "standard": 94600
+    },
+    "A6_2s_1000": {
+     "standard": 28600
+    },
+    "A3_2s_500": {
+     "standard": 78650
+    }
+   },
+   "card": {
+    "1s_100": {
+     "standard": 3111
+    },
+    "2s_100": {
+     "standard": 3469
+    },
+    "2s_500": {
+     "standard": 10732
+    },
+    "2s_1000": {
+     "standard": 18692
+    },
+    "2s_2000": {
+     "standard": 33770
+    }
+   },
+   "diary": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "10_gold": {
+     "standard": 330000
+    }
+   },
+   "errors": {
+    "g244-43": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     },
+     "contact": null
+    },
+    "g244-44": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ],
+     "contact": null
+    },
+    "g244-45": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ],
+     "contact": null
+    },
+    "g244-46": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g244-47": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_LIMIT",
+     "field": "qty",
+     "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/diary/inquiry"
+    },
+    "g244-48": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "foil",
+     "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "gold",
+      "silver"
+     ],
+     "contact": null
+    }
+   }
+  },
+  "round47HubQuoteCount": 20,
+  "round47HubQuotes": {
+   "g245-01": {
+    "params": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 1,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 18236,
+     "toner": 26829,
+     "indigo": 42939
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g245-02": {
+    "params": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "bw",
+     "qty": 1,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 11999,
+     "toner": 12437,
+     "indigo": 17271
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g245-03": {
+    "params": {
+     "product": "book",
+     "size": "A4",
+     "binding": "saddle",
+     "pages": 24,
+     "color": "color",
+     "qty": 1,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 11557,
+     "toner": 15256,
+     "indigo": 18974
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g245-04": {
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 2,
+     "qty": 1
+    },
+    "options": {
+     "standard": 1069
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-05": {
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 1
+    },
+    "options": {
+     "standard": 589
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-06": {
+    "params": {
+     "product": "flyer",
+     "size": "A6",
+     "sides": 2,
+     "qty": 1000
+    },
+    "options": {
+     "standard": 28600
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-07": {
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 2,
+     "qty": 1000,
+     "fold": "fold-3-tri"
+    },
+    "options": {
+     "standard": 94600
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-08": {
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2
+    },
+    "options": {
+     "standard": 3469
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-09": {
+    "params": {
+     "product": "business-card",
+     "qty": 1000,
+     "sides": 2
+    },
+    "options": {
+     "standard": 18692
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-10": {
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 1
+    },
+    "options": {
+     "standard": 3111
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-11": {
+    "params": {
+     "product": "diary",
+     "qty": 2
+    },
+    "options": {
+     "standard": 55000
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-12": {
+    "params": {
+     "product": "diary",
+     "qty": 100
+    },
+    "options": {
+     "standard": 2750000
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-13": {
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "foil": "gold"
+    },
+    "options": {
+     "standard": 3300000
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g245-14": {
+    "params": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "bw",
+     "qty": 100,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 239038,
+     "toner": 246067,
+     "indigo": 339912
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g245-15": {
+    "params": {
+     "product": "book",
+     "size": "B5",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "bw",
+     "qty": 100,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 399986,
+     "toner": 735138,
+     "indigo": 794648
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g245-16": {
+    "params": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 895671
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g245-17": {
+    "params": {
+     "product": "poster",
+     "qty": 100
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   },
+   "g245-18": {
+    "params": {
+     "product": "diary",
+     "qty": 1001
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   },
+   "g245-19": {
+    "params": {
+     "product": "business-card",
+     "qty": 50,
+     "sides": 2
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   },
+   "g245-20": {
+    "params": {
+     "product": "flyer",
+     "size": "B5",
+     "sides": 2,
+     "qty": 100
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   }
+  },
+  "round47McpEstimateShipDateAt0732Kst": {
+   "book_toner": "2026-12-23",
+   "book_digital-press": "2026-12-23",
+   "book_indigo": "2026-12-28",
+   "book_offset": "2026-12-29",
+   "flyer": "2026-12-23",
+   "business-card": null,
+   "diary": "2027-01-06",
+   "cutoffHour": 17,
+   "afterCutoffNow": false,
+   "business_days": {
+    "toner": 2,
+    "digital-press": 2,
+    "indigo": 4,
+    "offset": 5,
+    "flyer": 2,
+    "diary": 10
+   }
+  },
+  "round47McpQuote": {
+   "observedAtKst": "2026-12-19 07:32:10~07:32:26 KST",
+   "getMcp": {
+    "http": 405,
+    "allow": "POST",
+    "bytes": 113,
+    "atKst": "2026-12-19 07:32:10 KST"
+   },
+   "initialize": {
+    "http": 200,
+    "bytes": 2853,
+    "protocolVersion": "2025-06-18",
+    "serverInfo": "print-quote 1.0.0",
+    "atKst": "2026-12-19 07:32:11 KST"
+   },
+   "toolsList": {
+    "http": 200,
+    "bytes": 17178,
+    "tools": 2,
+    "atKst": "2026-12-19 07:32:11 KST"
+   },
+   "quotePrintPrice": {
+    "calls": 17,
+    "success": 12,
+    "structuredErrors": 5,
+    "note": "MCP structured errors provide code, field, message and allowed (contact for MANUAL_QUOTE) but no reason field (observed 2026-12-19 07:32 KST)",
+    "successRecords": [
+     {
+      "tag": "mcp47-q-01",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 1069,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-02",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1000,
+       "fold": "fold-3-tri"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 94600,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-03",
+      "arguments": {
+       "product": "flyer",
+       "size": "A6",
+       "sides": 2,
+       "qty": 500
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 17600,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-04",
+      "arguments": {
+       "product": "flyer",
+       "size": "A3",
+       "sides": 2,
+       "qty": 500,
+       "fold": "fold-2"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 100650,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-05",
+      "arguments": {
+       "product": "business-card",
+       "qty": 100,
+       "sides": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3111,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-06",
+      "arguments": {
+       "product": "business-card",
+       "qty": 500,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 10732,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-07",
+      "arguments": {
+       "product": "business-card",
+       "qty": 2000,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 33770,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-08",
+      "arguments": {
+       "product": "diary",
+       "qty": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 55000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-09",
+      "arguments": {
+       "product": "diary",
+       "qty": 100,
+       "foil": "gold"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3300000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-10",
+      "arguments": {
+       "product": "diary",
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 27500000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-16",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "bw",
+       "qty": 1,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 11999,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 12437,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 17271,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp47-q-17",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "color",
+       "qty": 1,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 18236,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 26829,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 42939,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     }
+    ],
+    "errorRecords": [
+     {
+      "tag": "mcp47-q-11",
+      "code": "MANUAL_QUOTE",
+      "field": "qty",
+      "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/diary/inquiry"
+     },
+     {
+      "tag": "mcp47-q-12",
+      "code": "INVALID_PARAM",
+      "field": "product",
+      "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "book",
+       "business-card",
+       "flyer",
+       "diary"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp47-q-13",
+      "code": "INVALID_PARAM",
+      "field": "size",
+      "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "A3",
+       "A4",
+       "A5",
+       "A6"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp47-q-14",
+      "code": "INVALID_PARAM",
+      "field": "foil",
+      "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "none",
+       "gold",
+       "silver"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp47-q-15",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 100,
+       "max": 2000
+      },
+      "contact": null
+     }
+    ]
+   },
+   "estimateShipDate": {
+    "calls": 7,
+    "records": [
+     {
+      "tag": "mcp47-s-01",
+      "arguments": {
+       "product": "book",
+       "method": "toner"
+      },
+      "product": "book",
+      "method": "toner",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp47-s-02",
+      "arguments": {
+       "product": "book",
+       "method": "digital-press"
+      },
+      "product": "book",
+      "method": "digital-press",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp47-s-03",
+      "arguments": {
+       "product": "book",
+       "method": "indigo"
+      },
+      "product": "book",
+      "method": "indigo",
+      "shipBusinessDays": 4,
+      "estimatedShipDate": "2026-12-28",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp47-s-04",
+      "arguments": {
+       "product": "book",
+       "method": "offset"
+      },
+      "product": "book",
+      "method": "offset",
+      "shipBusinessDays": 5,
+      "estimatedShipDate": "2026-12-29",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp47-s-05",
+      "arguments": {
+       "product": "flyer"
+      },
+      "product": "flyer",
+      "method": null,
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp47-s-06",
+      "arguments": {
+       "product": "business-card"
+      },
+      "product": "business-card",
+      "method": null,
+      "shipBusinessDays": null,
+      "estimatedShipDate": null,
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp47-s-07",
+      "arguments": {
+       "product": "diary"
+      },
+      "product": "diary",
+      "method": null,
+      "shipBusinessDays": 10,
+      "estimatedShipDate": "2027-01-06",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     }
+    ]
+   }
   }
  },
  "geoPublicBenchmark": {
@@ -70990,5 +73290,209 @@
   "mcpGetAllow": "POST",
   "mcpGetBytes": 113,
   "priceBasisChangeFromPrevious": "2026-12-19 06:02 KST -> 06:33 KST (13 representative price rows unchanged)"
+ },
+ "geoPublicBenchmarkRound47": {
+  "observedAtKst": "2026-12-19 07:14:50 KST",
+  "observedAtKstEnd": "2026-12-19 07:14:56 KST",
+  "sourceGuide": "guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md",
+  "totalBytes": 1057051,
+  "elapsedSeconds": 6.46,
+  "endpointCount": 12,
+  "allHttp200": true,
+  "endpoints": [
+   {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 2427,
+    "seconds": 0.465,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+   },
+   {
+    "path": "/llms.txt",
+    "status": 200,
+    "bytes": 54594,
+    "seconds": 0.586,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 18:37:19 GMT"
+   },
+   {
+    "path": "/llms-full.txt",
+    "status": 200,
+    "bytes": 822397,
+    "seconds": 0.981,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 21:55:35 GMT"
+   },
+   {
+    "path": "/llms-prices.txt",
+    "status": 200,
+    "bytes": 8877,
+    "seconds": 0.373,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/factsheet.json",
+    "status": 200,
+    "bytes": 16109,
+    "seconds": 0.568,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 18:37:19 GMT"
+   },
+   {
+    "path": "/print-cost-guide.json",
+    "status": 200,
+    "bytes": 12084,
+    "seconds": 0.538,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": "noindex, follow",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/print-cost-guide/openapi.json",
+    "status": 200,
+    "bytes": 40274,
+    "seconds": 0.626,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/.well-known/api-catalog",
+    "status": 200,
+    "bytes": 532,
+    "seconds": 0.358,
+    "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/sitemap-index.xml",
+    "status": 200,
+    "bytes": 277,
+    "seconds": 0.372,
+    "contentType": "application/xml",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Tue, 29 Sep 2026 00:39:25 GMT"
+   },
+   {
+    "path": "/blog/llms.txt",
+    "status": 200,
+    "bytes": 26096,
+    "seconds": 0.495,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/ai-connect",
+    "status": 200,
+    "bytes": 39577,
+    "seconds": 0.622,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Fri, 18 Dec 2026 21:55:35 GMT"
+   },
+   {
+    "path": "/official-docs",
+    "status": 200,
+    "bytes": 33807,
+    "seconds": 0.473,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Fri, 18 Dec 2026 21:55:35 GMT"
+   }
+  ],
+  "robots": {
+   "bytes": 2427,
+   "lines": 96,
+   "userAgentLines": 45,
+   "namedCrawlers": 44,
+   "allow": 1,
+   "disallow": 42,
+   "sitemap": 1
+  },
+  "documents": {
+   "llmsTxt": {
+    "bytes": 54594,
+    "lines": 284,
+    "links": 224,
+    "h2": 12
+   },
+   "llmsFullTxt": {
+    "bytes": 822397,
+    "lines": 10592,
+    "h2": 175
+   },
+   "llmsPricesTxt": {
+    "bytes": 8877,
+    "basisKst": "2026-12-19 07:07"
+   },
+   "factsheetJson": {
+    "bytes": 16109,
+    "keys": [
+     "@context",
+     "@type",
+     "@id",
+     "name",
+     "alternateName",
+     "legalName",
+     "url",
+     "logo",
+     "description",
+     "disambiguatingDescription",
+     "brandDisambiguation",
+     "taxID",
+     "address",
+     "contactPoint",
+     "areaServed",
+     "sameAs",
+     "knowsAbout",
+     "publishingPrinciples",
+     "keyFacts",
+     "services",
+     "lastUpdated"
+    ],
+    "services": 48,
+    "knowsAbout": 23,
+    "lastUpdated": "2026-12-19"
+   },
+   "printCostGuideJson": {
+    "bytes": 12084,
+    "generatedAtKst": "2026-12-19 07:07 (KST)",
+    "validUntil": "2026-12-18T22:27:50.055Z",
+    "rows": 0
+   },
+   "openapiJson": {
+    "bytes": 40274,
+    "openapi": "3.1.0",
+    "paths": 2
+   },
+   "blogLlmsTxt": {
+    "bytes": 26096
+   }
+  },
+  "mcpGetStatus": 405,
+  "mcpGetAllow": "POST",
+  "mcpGetBytes": 113,
+  "priceBasisChangeFromPrevious": "2026-12-19 06:33 KST -> 07:07 KST (13 representative price rows unchanged)"
  }
 }

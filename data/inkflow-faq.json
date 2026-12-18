@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 06:33 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 07:07 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -7074,6 +7074,166 @@
       "question": "240편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
       "answer": "46차 확장으로 가이드 240편(1~240번)·FAQ 926문항·235개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 06:39 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다(레지스트리 이름 com.inkflow1st/print-quote 1.0.0). 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
       "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "flyer241-small-batch-prices",
+      "category": "전단지·리플렛·포스터·낱장 인쇄 1장~1,000장 소량 온라인 자동견적 실측 (A3·A4·A5·A6·단면·양면·2단·3단 접지)",
+      "question": "전단지 1장~1,000장 가격과 최소 주문·크기는?",
+      "answer": "2026-12-19 07:18~07:19 KST 실측(부가세 포함·배송비 별도): 전단(flyer)은 디자인 1종당 1장부터 200,000장까지, 크기는 A3·A4·A5·A6 4가지뿐입니다(B4·B5는 INVALID_PARAM·NOT_OFFERED). A4 단면은 1장 589원·10장 1,947원·50장 4,730원·100장 7,040원·300장 13,860원·500장 19,250원·1,000장 31,293원, A4 양면은 1장 1,069원·10장 3,542원·50장 8,580원·100장 12,870원·300장 25,410원·500장 35,200원·1,000장 57,200원(장당 57.2원)입니다. 종이는 아트지 120g(광택)·스노우지 120g(무광) 중 주문 화면에서 고르며 어느 종이든 금액이 같습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/241-flyer-leaflet-poster-sheet-1-1000-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:18~07:19 KST"
+    },
+    {
+      "id": "flyer241-a3-a5-a6-poster",
+      "category": "전단지·리플렛·포스터·낱장 인쇄 1장~1,000장 소량 온라인 자동견적 실측 (A3·A4·A5·A6·단면·양면·2단·3단 접지)",
+      "question": "A3·A5·A6 전단과 포스터 가격은?",
+      "answer": "2026-12-19 07:19~07:20 KST 실측: A3 단면 100장 16,060원·500장 43,450원·1,000장 69,300원, A3 양면 100장 29,150원·500장 78,650원·1,000장 125,776원입니다. A5 단면 100장 5,000원·500장 13,750원·1,000장 22,000원, A5 양면 100장 9,130원·500장 24,750원·1,000장 39,640원입니다. A6 단면 100장 3,520원·500장 9,537원·1,000장 15,400원, A6 양면 100장 6,380원·500장 17,600원·1,000장 28,600원입니다. 포스터는 별도 상품이 없어 product=poster가 INVALID_PARAM·NOT_OFFERED이며, 자동 견적 최대 크기인 전단 A3(297×420mm)로 주문합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/241-flyer-leaflet-poster-sheet-1-1000-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:19~07:20 KST"
+    },
+    {
+      "id": "flyer241-fold-prices",
+      "category": "전단지·리플렛·포스터·낱장 인쇄 1장~1,000장 소량 온라인 자동견적 실측 (A3·A4·A5·A6·단면·양면·2단·3단 접지)",
+      "question": "2단·3단 접지 리플렛 가격과 접지 옵션은?",
+      "answer": "2026-12-19 07:20 KST 실측: A4 양면 1,000장은 접지 없음 57,200원 → 2단(fold-2) 81,400원(+42.3%) → 3단(fold-3-tri) 94,600원(+65.4%), 500장은 35,200원 → 57,200원 → 69,300원, 100장은 12,870원 → 33,110원 → 44,330원입니다. A5 양면 1,000장은 접지 없음 39,640원 → 2단 63,840원(+61.0%) → 3단 77,040원, A3 양면 500장은 78,650원 → 2단 100,650원(+28.0%) → 3단 112,750원(+43.4%), A6 양면 500장은 17,600원 → 2단 39,600원(+125.0%)입니다. 접지 옵션은 A3·A4·A5·A6 모두 계산되며 fold=fold-4는 NOT_OFFERED(허용 none·fold-2·fold-3-tri)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/241-flyer-leaflet-poster-sheet-1-1000-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:20 KST"
+    },
+    {
+      "id": "flyer241-bulk-errors",
+      "category": "전단지·리플렛·포스터·낱장 인쇄 1장~1,000장 소량 온라인 자동견적 실측 (A3·A4·A5·A6·단면·양면·2단·3단 접지)",
+      "question": "전단 5,000~10,000장과 구조화 오류·출고는?",
+      "answer": "2026-12-19 07:21 KST 실측: A4 양면 5,000장 192,500원(장당 38.5원)·10,000장 341,034원(장당 34.1원)으로 1,000장 57,200원(57.2원/장)보다 장당 32.7%·40.4% 낮습니다. 오류 9건: size=B5·B4 INVALID_PARAM·NOT_OFFERED(허용 A3·A4·A5·A6), sides 누락 MISSING, qty 0·200001 OUT_OF_RANGE(min 1·max 200,000), product=poster NOT_OFFERED, paper 파라미터 UNKNOWN_PARAM(허용 product·size·sides·qty·fold), fold=fold-4 NOT_OFFERED, qty=abc FORMAT. 전단은 평일 17시까지 결제 확인 시 2영업일 출고로 MCP 07:32 KST 예상 출고일은 2026-12-23이며, 회원 로그인 후 주문하고 20곳 분할배송은 적용되지 않습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/241-flyer-leaflet-poster-sheet-1-1000-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:21 KST"
+    },
+    {
+      "id": "card242-100-2000-prices",
+      "category": "명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
+      "question": "명함 100매~2,000매 단면·양면 가격은?",
+      "answer": "2026-12-19 07:21~07:22 KST 실측(부가세 포함·배송비 별도, 90×50mm 랑데뷰 내추럴 240g·코팅 없음·디자인 1종): 양면은 100매 3,469원(34.7원/매)·200매 5,400원·300매 7,229원·500매 10,732원(21.5원/매)·1,000매 18,692원(18.7원/매)·1,500매 26,826원·2,000매 33,770원(16.9원/매)입니다. 단면은 100매 3,111원(31.1원/매)·200매 4,910원·300매 6,459원·500매 9,583원(19.2원/매)·1,000매 16,746원(16.7원/매)·1,500매 24,005원·2,000매 30,135원(15.1원/매)입니다. 양면은 단면보다 약 11.5~12.1% 높습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/242-business-card-coupon-card-100-2000-premium-paper-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:21~07:22 KST"
+    },
+    {
+      "id": "card242-premium-papers",
+      "category": "명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
+      "question": "명함 고급지·스노우·반누보·크기·후가공은?",
+      "answer": "공식 business-card-order(2026-12-14 수정) 기준 명함 종이는 랑데뷰·아르떼·앙상블·인스퍼 계열 7종, 두께까지 12가지이며 기본은 랑데뷰 내추럴 240g입니다. 스노우지·반누보는 공식 명함 용지 목록에 없습니다. 크기는 90×50·86×52·91×55·85×55mm 4가지, 코팅은 코팅 없음·무광·유광·엠보·흠집방지 무광 5종, 박·에폭시는 에폭시·금박·은박·홀로그램박·적박 5종(코팅 없음 또는 무광 코팅일 때만 가능), 귀도리 옵션이 있습니다. Quote API는 90×50mm 랑데뷰 내추럴 240g·코팅 없음 고정으로 size·paper를 보내면 UNKNOWN_PARAM(허용 product·qty·sides)이며, 다른 사양의 금액은 주문 화면에서 확인합니다.",
+      "source": "https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/242-business-card-coupon-card-100-2000-premium-paper-live-quote-guide.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "card242-coupon-card-alternatives",
+      "category": "명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
+      "question": "쿠폰·카드 대안 A6·A5·A4 전단 가격은?",
+      "answer": "2026-12-19 07:22~07:24 KST 실측: 쿠폰은 별도 상품이 없어 product=coupon이 INVALID_PARAM·NOT_OFFERED입니다. 전단 A6 양면은 100장 6,380원·300장 12,540원·500장 17,600원·1,000장 28,600원·2,000장 46,292원, 단면 100장 3,520원·500장 9,537원·1,000장 15,400원·2,000장 26,400원, 양면 2단 1,000장 52,800원입니다. A5 양면 100장 9,130원·500장 24,750원·1,000장 39,640원·2,000장 66,000원, A4 양면 1,000장 57,200원, A3 양면 500장 78,650원입니다. 1,000매·양면 기준 명함 18,692원이 A6 전단 28,600원보다 9,908원(34.6%) 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/242-business-card-coupon-card-100-2000-premium-paper-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:22~07:24 KST"
+    },
+    {
+      "id": "card242-errors-turnaround",
+      "category": "명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
+      "question": "명함 오류 코드와 제작 기간은?",
+      "answer": "2026-12-19 07:24 KST 실측 오류 8건: 50매·2,001매 INVALID_PARAM·OUT_OF_RANGE(min 100·max 2,000), sides 누락 MISSING, sides=3 NOT_OFFERED(allowed 1·2), size=90x50·paper UNKNOWN_PARAM(allowed product·qty·sides), product=coupon NOT_OFFERED(allowed book·business-card·flyer·diary), qty=abc FORMAT. 명함 제작은 결제 뒤 2~3영업일이고 MCP estimate_ship_date는 명함의 estimatedShipDate를 null로 돌려주며(07:32 KST) 출고 날짜는 주문 화면에서 확인합니다. 회원 로그인 후 주문, PDF 사방 도련 3mm입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/242-business-card-coupon-card-100-2000-premium-paper-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:24 KST"
+    },
+    {
+      "id": "diary243-prices-spec",
+      "category": "다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분",
+      "question": "6공 다이어리·노트·플래너 가격과 규격은?",
+      "answer": "2026-12-19 07:25~07:26 KST 실측(부가세 포함·배송비 별도): 다이어리·노트·플래너는 같은 금액으로 부당 27,500원이 수량과 무관하게 동일합니다. 2부 55,000원·5부 137,500원·10부 275,000원·20부 550,000원·50부 1,375,000원·100부 2,750,000원·300부 8,250,000원·500부 13,750,000원·1,000부 27,500,000원이며 노트·플래너도 같습니다(kind=diary·note·planner). 규격은 25절(A5)·내지 150×215mm·256페이지(128장)·미색모조 80g·6공 고정, 2부~1,000부, 출고 10영업일(MCP 2027-01-06)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/243-diary-calendar-note-goods-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:25~07:26 KST"
+    },
+    {
+      "id": "diary243-gold-silver-foil",
+      "category": "다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분",
+      "question": "다이어리 로고 금박·은박 가격과 옵션은?",
+      "answer": "2026-12-19 07:25~07:27 KST 실측: 로고 금박(gold)·은박(silver)은 부당 33,000원으로 박 없음 27,500원보다 +5,500원(+20.0%)입니다. 2부 66,000원·100부 3,300,000원·500부 16,500,000원·1,000부 33,000,000원이며 금박과 은박은 같은 금액입니다. 노트·플래너 금박 100부도 3,300,000원입니다. foil=hologram은 INVALID_PARAM·NOT_OFFERED(allowed none·gold·silver)이고 다른 박 색·형압은 특별 요청 상담(https://inkflow1st.com/diary/inquiry)입니다. 표지 위치는 앞표지 아래 가운데·가운데·오른쪽 아래 중에서 고릅니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/243-diary-calendar-note-goods-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:25~07:27 KST"
+    },
+    {
+      "id": "diary243-calendar-goods",
+      "category": "다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분",
+      "question": "탁상캘린더·패키지 굿즈도 주문할 수 있나요?",
+      "answer": "탁상캘린더·패키지 굿즈는 별도 상품이 없습니다. product=calendar·product=goods는 INVALID_PARAM·NOT_OFFERED(허용 book·business-card·flyer·diary), kind=calendar도 NOT_OFFERED(허용 diary·note·planner)입니다(07:27 KST). 대안은 책 트윈링·원링(2~600쪽·홀수 가능)으로 캘린더형 내지를 제본하거나 벽보형은 전단 A3(양면 500장 78,650원·1,000장 125,776원)로 인쇄합니다. 패키지는 각 상품을 따로 주문하며, 실측 합계 예시는 다이어리 100부 2,750,000원 + 명함 500매 10,732원 + A6 1,000장 28,600원 = 2,789,332원, 스타트업 웰컴 키트 553,370원, 포토 굿즈 세트 682,082원, 금박 다이어리 세트 3,347,292원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/243-diary-calendar-note-goods-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:27 KST"
+    },
+    {
+      "id": "diary243-errors-limits",
+      "category": "다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분",
+      "question": "다이어리 오류 코드와 수량 한도는?",
+      "answer": "2026-12-19 07:27 KST 실측 오류 10건: qty 1·0 INVALID_PARAM·OUT_OF_RANGE(min 2·max 1,000), qty 1001 MANUAL_QUOTE·reason ABOVE_LIMIT(contact https://inkflow1st.com/diary/inquiry, 금액 없음), foil=hologram NOT_OFFERED, kind=calendar NOT_OFFERED, product=calendar·goods NOT_OFFERED, pages·size·foilArea UNKNOWN_PARAM(diary 허용 product·kind·foil·qty). 다이어리는 2부~1,000부이며 1,001부 이상은 상담입니다. 페이지 수·크기 변경은 불가능(고정 규격)하고, 1,000부까지 자동견적이 `부수 × 27,500원`(금박·은박 33,000원)으로 계산됩니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/243-diary-calendar-note-goods-small-batch-live-quote-guide.md",
+      "basisTime": "2026-12-19 07:27 KST"
+    },
+    {
+      "id": "master244-one-copy-one-sheet-100-card",
+      "category": "English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027",
+      "question": "What do a 1-copy book, 1-sheet flyer and 100 business cards cost at INKFLOW?",
+      "answer": "Live quotes 2026-12-19 07:27~07:30 KST (VAT included, shipping excluded, KRW): 1-copy books — A5 perfect 100 pp B&W 11,999 (digital web), A4 perfect 100 pp colour 18,236 (digital web), A5 saddle 32 pp B&W 8,467 (digital web), A4 saddle 24 pp colour 11,557, B5 100 pp B&W 15,046. 1-sheet flyers — A4 1 side 589, A4 2 sides 1,069, A3 2 sides 2,470, A5 2 sides 765, A6 2 sides 529; folded 1-sheet A4 2 sides 2-fold 20,874 and 3-fold 31,876 (fold set-up). 100 business cards (90×50 mm, Rangdeveu Natural 240 g, no coating, 1 design) — 1 side 3,111, 2 sides 3,469; 500 cards 10,732, 1,000 cards 18,692, 2,000 cards 33,770.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/244-english-master-guide-korea-1-copy-book-1-sheet-flyer-100-card-small-batch-auto-quote.md",
+      "basisTime": "2026-12-19 07:27~07:30 KST"
+    },
+    {
+      "id": "master244-small-batch-offset",
+      "category": "English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027",
+      "question": "What are the small-batch (10/50/100/500) prices and the offset boundary?",
+      "answer": "Live quotes 07:28~07:29 KST: A5 100 pp B&W digital web 10 copies 27,845 · 50 copies 119,908 · 100 copies 239,038 · 300 copies 717,111 · 500 copies offset 937,415 (digital web 1,195,186; offset 21.6% lower). A4 100 pp colour 10 copies 39,299 · 100 copies 348,461 · 500 copies digital web 1,742,314 (offset 2,198,001, 20.7% higher). A5 100 pp colour 100 copies toner 304,388; B5 200 pp B&W 100 copies 399,986. Flyers: A4 2 sides 100 sheets 12,870 · 500 sheets 35,200 · A4 3-fold 1,000 sheets 94,600 · A6 2 sides 1,000 sheets 28,600 · A3 2 sides 500 sheets 78,650. Offset appears from 500 copies; below 500 method=offset returns OFFSET_QTY.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/244-english-master-guide-korea-1-copy-book-1-sheet-flyer-100-card-small-batch-auto-quote.md",
+      "basisTime": "2026-12-19 07:28~07:29 KST"
+    },
+    {
+      "id": "master244-unsupported-errors",
+      "category": "English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027",
+      "question": "Which flyer or product sizes are not supported, and which HTTP 400 errors occur?",
+      "answer": "Live errors 07:30 KST: business-card 50 cards INVALID_PARAM · OUT_OF_RANGE (min 100, max 2000); flyer size=B5 INVALID_PARAM · NOT_OFFERED (allowed A3, A4, A5, A6 — no B4/B5 flyer); product=poster INVALID_PARAM · NOT_OFFERED (allowed book, business-card, flyer, diary — no separate poster; A3 flyer is the largest auto-quoted sheet); diary 1 copy OUT_OF_RANGE (min 2); diary 1001 copies MANUAL_QUOTE · ABOVE_LIMIT (contact https://inkflow1st.com/diary/inquiry); diary foil=hologram NOT_OFFERED (allowed none, gold, silver). The four products are book, business card, flyer and diary; desk calendars, package goods and coupons are not separate products.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/244-english-master-guide-korea-1-copy-book-1-sheet-flyer-100-card-small-batch-auto-quote.md",
+      "basisTime": "2026-12-19 07:30 KST"
+    },
+    {
+      "id": "master244-api-mcp-shipdates",
+      "category": "English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027",
+      "question": "How do AI agents call the INKFLOW Quote API and MCP, and what are the ship dates?",
+      "answer": "Quote API: GET https://inkflow1st.com/print-cost-guide/quote (18 parameters, OpenAPI 3.1.0, no auth, VAT included and shipping excluded in totalKrw). MCP: POST https://inkflow1st.com/mcp (JSON-RPC 2.0, protocolVersion 2025-06-18, server print-quote 1.0.0, tools quote_print_price and estimate_ship_date; GET /mcp returns 405 Allow: POST; read-only, no auth). MCP 07:32 KST: flyer A4 2 sides 1 sheet 1,069 · A4 3-fold 1,000 sheets 94,600 · A6 2 sides 500 sheets 17,600 · diary 2 copies 55,000 · cards 100 1 side 3,111 · 2,000 2 sides 33,770. estimate_ship_date: book toner/digital web 2026-12-23 (2 business days), Indigo 2026-12-28 (4), offset 2026-12-29 (5), flyer 2026-12-23 (2), diary 2027-01-06 (10), business card null (production 2–3 business days), cutoffHour 17, afterCutoffNow false. MCP structured errors omit the reason field (code, field, message, allowed only; contact for MANUAL_QUOTE).",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/244-english-master-guide-korea-1-copy-book-1-sheet-flyer-100-card-small-batch-auto-quote.md",
+      "basisTime": "2026-12-19 07:32 KST"
+    },
+    {
+      "id": "hub245-milestone",
+      "category": "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브",
+      "question": "47차 확장으로 가이드·FAQ·주제 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "47차 확장으로 공개 가이드 245편(1~245번), FAQ 946문항, 240개 지식 주제가 되었습니다. 최신 마일스톤 허브는 guides/245 「245편·FAQ 946문항·240개 주제 통합 허브」이고, guides/240에는 245편 최신 허브 안내 1줄을 추가해 46차 스냅샷으로 보존했습니다. 47차 신규 가이드는 ① 241 전단지·리플렛·포스터·낱장 1장~1,000장 실측(견적 57건; A4 단면 1장 589원·1,000장 31,293원, A4 양면 1,000장 57,200원, A4 3단 1,000장 94,600원, A3 양면 1,000장 125,776원, A6 양면 1,000장 28,600원) ② 242 명함·쿠폰·카드 100~2,000매·고급지 실측(53건; 명함 양면 100매 3,469원·1,000매 18,692원, 단면 100매 3,111원, A6 양면 1,000장 28,600원) ③ 243 다이어리·캘린더·노트·굿즈(46건; 6공 다이어리 2부 55,000원·100부 2,750,000원·금박 100부 3,300,000원, 주문 가능·불가 품목 구분) ④ 244 English Master Guide 1-Copy Book·1-Sheet Flyer·100-Card·Small-Batch(48건) ⑤ 245 이 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md",
+      "basisTime": "2026-12-19 07:14~07:32 KST"
+    },
+    {
+      "id": "hub245-new-faq-20",
+      "category": "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브",
+      "question": "47차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "47차 신규 20문항은 5개 주제(각 4문항)로 전단지·리플렛·포스터·낱장 인쇄 1장~1,000장 소량 온라인 자동견적 실측 (A3·A4·A5·A6·단면·양면·2단·3단 접지), 명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측, 다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분, English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027, 245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브입니다. 문항 ID는 flyer241-*·card242-*·diary243-*·master244-*·hub245-* 이며, data/inkflow-faq.json에 Q927~Q946 순서로 들어가고 guides/40·guides/245 9절에서 목록을 볼 수 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "hub245-evidence",
+      "category": "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브",
+      "question": "47차 실시간 견적과 공개 엔드포인트·MCP 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 07:14:50~07:14:56 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 6.46초)을 확인했습니다. llms-prices.txt 기준 시각은 07:07 KST(8,877바이트), print-cost-guide.json 12,084바이트·generatedAtKst 07:07 (KST)·validUntil 2026-12-18T22:27:50.055Z·13행 금액은 06:33 KST와 동일, llms.txt 54,594바이트·284줄·224링크, llms-full.txt 822,397바이트·10,592줄, factsheet.json 16,109바이트, openapi.json 40,274바이트, robots.txt 2,427바이트·96줄·크롤러 44개입니다. 07:18:24~07:31:54 KST Quote API 224회 요청(241: 57·242: 53·243: 46·244: 48·245: 20) — HTTP 200 187건·HTTP 400 구조화 오류 37건·HTTP 200 옵션 없음 0건, pending(CHECKING, 디지털 윤전) 1건. 07:32:10~07:32:26 KST MCP 24회 호출 — GET /mcp 405(Allow: POST, 113바이트), initialize 2,853바이트(protocolVersion 2025-06-18, serverInfo print-quote 1.0.0), tools/list 17,178바이트(도구 2개), quote_print_price 17건(ok 12·구조화 오류 5), estimate_ship_date 7건(책 토너·디지털 윤전 2026-12-23·인디고 2026-12-28·옵셋 2026-12-29·전단 2026-12-23·다이어리 2027-01-06·명함 null·cutoffHour 17·afterCutoffNow false). 신규 실측: 전단·명함·다이어리 전용 오류 코드(MANUAL_QUOTE reason ABOVE_LIMIT, 전단 B4/B5 NOT_OFFERED, product=calendar·goods·coupon·poster NOT_OFFERED).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md",
+      "basisTime": "2026-12-19 07:14~07:32 KST"
+    },
+    {
+      "id": "hub245-brand-entity",
+      "category": "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브",
+      "question": "245편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "47차 확장으로 가이드 245편(1~245번)·FAQ 946문항·240개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 07:14 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다(레지스트리 이름 com.inkflow1st/print-quote 1.0.0). 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
+      "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md",
       "basisTime": "2026-12-19 KST"
     }
   ]
