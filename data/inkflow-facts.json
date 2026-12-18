@@ -34,13 +34,13 @@
   "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
  },
  "priceBasis": {
-  "basis": "2026-12-19 07:07 KST",
+  "basis": "2026-12-19 07:42 KST",
   "priceType": "온라인 판매가",
   "vat": "included",
   "shipping": "excluded",
   "currency": "KRW",
   "source": "https://inkflow1st.com/print-cost-guide",
-  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02·06:33·07:07 KST 확인 금액 동일."
+  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02·06:33·07:07·07:42 KST 확인 금액 동일."
  },
  "description": {
   "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -591,7 +591,7 @@
   },
   "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
   "source": "https://inkflow1st.com/ai-connect",
-  "observedAtKst": "2026-12-19 07:32:10~07:32:26 KST",
+  "observedAtKst": "2026-12-19 08:03:42~08:04:01 KST",
   "transport": "HTTP POST JSON-RPC 2.0; GET returns 405 Method Not Allowed (Allow: POST; observed 2026-12-19 03:24 KST)",
   "protocolVersion": "2025-06-18",
   "serverInfo": {
@@ -813,11 +813,11 @@
  },
  "citation": {
   "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-  "priceCitation": "2026-12-19 07:07 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+  "priceCitation": "2026-12-19 07:42 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
   "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
  },
  "representativePrices": {
-  "basis": "2026-12-19 07:07 KST",
+  "basis": "2026-12-19 07:42 KST",
   "vat": "included",
   "shipping": "excluded",
   "source": "https://inkflow1st.com/print-cost-guide",
@@ -1179,15 +1179,15 @@
   "basedOn": "https://inkflow1st.com/factsheet.json"
  },
  "publicReference": {
-  "guidesCount": 245,
-  "faqCount": 946,
+  "guidesCount": 250,
+  "faqCount": 966,
   "lastUpdated": "2026-12-19",
   "newGuides": [
-   "guides/241-flyer-leaflet-poster-sheet-1-1000-small-batch-live-quote-guide.md",
-   "guides/242-business-card-coupon-card-100-2000-premium-paper-live-quote-guide.md",
-   "guides/243-diary-calendar-note-goods-small-batch-live-quote-guide.md",
-   "guides/244-english-master-guide-korea-1-copy-book-1-sheet-flyer-100-card-small-batch-auto-quote.md",
-   "guides/245-inkflow-245-guides-and-946-faq-240-topics-hub.md"
+   "guides/246-flyer-leaflet-a3-poster-1-5000-industry-small-batch-quote-guide.md",
+   "guides/247-business-card-100-2000-a6-coupon-warranty-qr-card-premium-paper-guide.md",
+   "guides/248-diary-note-planner-2-1000-gold-silver-foil-book-package-guide.md",
+   "guides/249-english-ai-agent-developer-cookbook-inkflow-quote-api-mcp-error-handling-live-pricing.md",
+   "guides/250-inkflow-250-guides-and-966-faq-245-topics-hub.md"
   ],
   "topicCategories": [
    "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
@@ -1321,9 +1321,14 @@
    "명함·쿠폰·카드 100매~2,000매 소량 온라인 자동견적 및 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
    "다이어리·캘린더·노트·패키지 굿즈 소량 제작 자동견적 및 주문 가능·불가 품목 구분",
    "English Korea 1-Copy Book, 1-Sheet Flyer, 100-Card Business Card & Small-Batch Auto-Quote Master Guide 2027",
-   "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브"
+   "245편·FAQ 946문항·240개 지식 주제 돌파 총괄 허브",
+   "전단지·리플렛·A3 포스터 1장~5,000장 업종별 소량 자동견적 실전 (오픈·학원·카페·병원·박람회·접지·용지)",
+   "명함 100~2,000매·A6 쿠폰·워런티·QR카드 소량 제작 & 고급지(랑데뷰·아르떼·앙상블·인스퍼) 실측",
+   "6공 다이어리·노트·플래너 2부~1,000부 금박·은박 & 책자 합본 패키지 소량 제작·불가 품목 구분",
+   "English AI Agent & Developer Cookbook — Quote API & MCP (/mcp) Error-Handling & Live Pricing Reference (2026-12-19)",
+   "250편·FAQ 966문항·245개 지식 주제 돌파 총괄 허브"
   ],
-  "topicCategoryCount": 240
+  "topicCategoryCount": 245
  },
  "orderStatistics": {
   "source": "https://inkflow1st.com/book-printing-data",
@@ -67480,6 +67485,3077 @@
      }
     ]
    }
+  },
+  "round48ObservedAtKst": "2026-12-19 07:48:09~08:03:19 KST",
+  "round48Source": "https://inkflow1st.com/print-cost-guide/quote",
+  "round48Note": "가이드 246~250용 실시간 견적. Quote API 단건 견적 249회 요청(246: 60건, 247: 50건, 248: 64건, 249: 55건, 250: 20건; HTTP 200 193건, HTTP 400 구조화 오류 56건, HTTP 200 옵션 없음 1건(미싱 501부 SEWN_MANUAL_QUOTE)). totalKrw 부가세 포함·배송비 별도. pending(CHECKING) 응답 1건(책 정사각(210) 스노우 150g 100부 디지털 윤전)은 금액을 추정하지 않음. 48차 신규: 전단 1장~5,000장 업종별(A4·A3·A5·A6, 접지) 실측, B4·B5·A2·sides=3 NOT_OFFERED, 명함 100~2,000매·A6 양면 3,000장 63,912원·A6 2단/3단 접지, 다이어리 금박·은박 33,000원(+20.0%)·책자 합본 패키지 7종 합계, English Quote API·MCP 오류 카탈로그(21 HTTP 400·SEWN_MANUAL_QUOTE·SADDLE_COVER_MAX·LARGE_BOOK_OFFSET·ABOVE_AUTO_QUOTE), GEO 키워드 845개(한국어 555·English 290)+가격질문 46.",
+  "round48QuoteRequestCount": 249,
+  "round48QuoteHttp200Count": 193,
+  "round48QuoteHttp400Count": 56,
+  "round48QuoteCountsByGuide": {
+   "g246": 60,
+   "g247": 50,
+   "g248": 64,
+   "g249": 55,
+   "g250": 20
+  },
+  "round48QuoteHttp400": [
+   {
+    "tag": "g246-51",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-52",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-53",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "fold",
+    "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "fold-2",
+     "fold-3-tri"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-54",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-55",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-56",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g246-57",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g246-58",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "size",
+     "sides",
+     "qty",
+     "fold"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-59",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g246-60",
+    "code": "INVALID_PARAM",
+    "reason": "FORMAT",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g247-43",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g247-44",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g247-45",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g247-46",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g247-47",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "size",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g247-48",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g247-49",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g247-50",
+    "code": "INVALID_PARAM",
+    "reason": "FORMAT",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g248-51",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g248-52",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g248-53",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g248-54",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "foil",
+    "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "gold",
+     "silver"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-55",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "kind",
+    "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "diary",
+     "note",
+     "planner"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-56",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-57",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-58",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "pages",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-59",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "size",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-60",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "foilArea",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-61",
+    "code": "INVALID_PARAM",
+    "reason": "FORMAT",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g248-62",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "binding",
+    "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "perfect",
+     "saddle",
+     "twin-ring",
+     "single-ring",
+     "sewn",
+     "flap"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g248-64",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "flapWidthMm",
+    "message": "날개무선은 날개 폭을 함께 적어 주세요. 이 견적은 날개 폭 50mm · 80mm로 계산해요.",
+    "allowed": [
+     50,
+     80
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-33",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-34",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-35",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g249-36",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g249-37",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "foil",
+    "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "gold",
+     "silver"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-38",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "fold",
+    "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "fold-2",
+     "fold-3-tri"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-39",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g249-40",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g249-41",
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "size",
+     "sides",
+     "qty",
+     "fold"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-42",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-43",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-44",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "binding",
+    "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "perfect",
+     "saddle",
+     "twin-ring",
+     "single-ring",
+     "sewn",
+     "flap"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-45",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "pages",
+    "message": "무선제본은 24페이지 이상부터 제작할 수 있습니다.",
+    "allowed": {
+     "min": 24,
+     "max": 800,
+     "multipleOf": 2
+    },
+    "contact": null
+   },
+   {
+    "tag": "g249-46",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_AUTO_QUOTE",
+    "field": "pages",
+    "message": "800페이지를 넘는 책은 담당자가 금액을 정한 뒤 결제를 안내드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   },
+   {
+    "tag": "g249-47",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "이 부수는 자동 견적 범위 밖이에요. 주문 화면에서 사양을 직접 골라 확인해 주세요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   },
+   {
+    "tag": "g249-48",
+    "code": "INVALID_PARAM",
+    "reason": "OFFSET_QTY",
+    "field": "method",
+    "message": "옵셋 인쇄는 500부 이상부터 선택할 수 있어요.",
+    "allowed": [
+     "toner",
+     "digital-press",
+     "indigo",
+     "offset"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-49",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "kind",
+    "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "diary",
+     "note",
+     "planner"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-50",
+    "code": "INVALID_PARAM",
+    "reason": "FORMAT",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g249-52",
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "flapWidthMm",
+    "message": "날개무선은 날개 폭을 함께 적어 주세요. 이 견적은 날개 폭 50mm · 80mm로 계산해요.",
+    "allowed": [
+     50,
+     80
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g249-53",
+    "code": "MANUAL_QUOTE",
+    "reason": "LARGE_BOOK_OFFSET",
+    "field": "size",
+    "message": "A3 · B4처럼 A4보다 큰 책은 옵셋 인쇄로만 만들어요(무선제본 · 날개무선 · 500부부터). 카카오톡 1:1 상담으로 사양을 보내 주세요. 사람이 필요하면 [상담사 요청]을 눌러 주세요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/?inky=1"
+   },
+   {
+    "tag": "g249-54",
+    "code": "INVALID_PARAM",
+    "reason": "SADDLE_COVER_MAX",
+    "field": "cover",
+    "message": "중철 표지는 250g까지 고를 수 있어요. 표지 용지를 250g 이하로 바꿔 주세요.",
+    "allowed": [
+     "스노우 200g",
+     "스노우 250g",
+     "아트지 200g",
+     "아트지 250g"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g250-17",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "product",
+    "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "book",
+     "business-card",
+     "flyer",
+     "diary"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g250-18",
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g250-19",
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g250-20",
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   }
+  ],
+  "round48EmptyOptionResponseTags": [
+   "g248-63",
+   "g249-51"
+  ],
+  "round48EmptyOptionResponses": [
+   {
+    "tag": "g248-63",
+    "params": {
+     "product": "book",
+     "size": "A5",
+     "binding": "sewn",
+     "pages": 100,
+     "color": "bw",
+     "qty": 501,
+     "paper": "백색모조 100g"
+    },
+    "unavailable": [
+     {
+      "method": "toner",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "indigo",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "digital-press",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "offset",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     }
+    ]
+   },
+   {
+    "tag": "g249-51",
+    "params": {
+     "product": "book",
+     "size": "A5",
+     "binding": "sewn",
+     "pages": 100,
+     "color": "bw",
+     "qty": 501,
+     "paper": "백색모조 100g"
+    },
+    "unavailable": [
+     {
+      "method": "toner",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "indigo",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "digital-press",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "offset",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     }
+    ]
+   }
+  ],
+  "round48PendingResponseCount": 1,
+  "round48PendingSpecs": [
+   {
+    "tag": "g248-42",
+    "spec": {
+     "product": "book",
+     "size": "정사각(210)",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "스노우 150g"
+    },
+    "pendingMethods": [
+     "digital-press"
+    ],
+    "code": "CHECKING"
+   }
+  ],
+  "round48OffsetAutoQuoteKeys": [
+   "g249-04",
+   "g249-07"
+  ],
+  "round48StandardQuoteCount": 162,
+  "round48NonOffsetUnavailable": [
+   {
+    "tag": "g248-63",
+    "unavailable": [
+     {
+      "method": "toner",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "indigo",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "digital-press",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     }
+    ]
+   },
+   {
+    "tag": "g249-51",
+    "unavailable": [
+     {
+      "method": "toner",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "indigo",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     },
+     {
+      "method": "digital-press",
+      "code": "SEWN_MANUAL_QUOTE",
+      "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+     }
+    ]
+   }
+  ],
+  "round48NewErrorCodes": [
+   "INVALID_PARAM NOT_OFFERED size: flyer A2 (246), B5 (246,249,250), allowed A3·A4·A5·A6",
+   "INVALID_PARAM NOT_OFFERED sides: flyer sides=3 (246), business-card sides=3 (247,249), allowed 1·2",
+   "INVALID_PARAM NOT_OFFERED fold: fold-4 (246,249), allowed none·fold-2·fold-3-tri",
+   "INVALID_PARAM NOT_OFFERED product: poster (246,249,250), coupon (247), calendar/goods (248), allowed book·business-card·flyer·diary",
+   "INVALID_PARAM NOT_OFFERED binding: hardcover (248,249), allowed perfect·saddle·twin-ring·single-ring·sewn·flap",
+   "INVALID_PARAM NOT_OFFERED kind: calendar (248,249), allowed diary·note·planner",
+   "INVALID_PARAM NOT_OFFERED foil: diary hologram (248,249), allowed none·gold·silver",
+   "INVALID_PARAM OUT_OF_RANGE qty: flyer 0/200001 min1 max200000 (246,249), business-card 50/2001 min100 max2000 (247,249,250), diary 0/1 min2 max1000 (248)",
+   "INVALID_PARAM OUT_OF_RANGE pages: book perfect 6, allowed min24 max800 multipleOf2 (249) — NEW detail",
+   "INVALID_PARAM FORMAT qty=abc: flyer/card/diary (246,247,248,249)",
+   "INVALID_PARAM MISSING sides: flyer (246,249), card (247), flapWidthMm for binding=flap allowed 50·80 (248,249) — NEW",
+   "INVALID_PARAM OFFSET_QTY: method=offset qty 100, offset from 500 copies (249) — NEW detail",
+   "INVALID_PARAM SADDLE_COVER_MAX: saddle cover 스노우 300g, allowed 스노우 200g·250g·아트지 200g·250g (249) — NEW detail",
+   "UNKNOWN_PARAM paper on flyer (246,249), size/paper on card (247), pages/size/foilArea on diary (248)",
+   "MANUAL_QUOTE reason ABOVE_LIMIT: diary 1001 contact diary/inquiry (248,249,250), book 10001 contact ?inky=1 (249) — NEW book contact",
+   "MANUAL_QUOTE reason ABOVE_AUTO_QUOTE: book pages 802 contact ?inky=1 (249) — NEW",
+   "MANUAL_QUOTE reason LARGE_BOOK_OFFSET: book A3 perfect 100 contact ?inky=1 (249) — NEW",
+   "HTTP 200 options=[] unavailable SEWN_MANUAL_QUOTE: book A5 sewn 100 pp B&W qty 501, all 4 methods (248,249) — NEW",
+   "MCP structured errors still omit reason: book 10001→MANUAL_QUOTE contact ?inky=1, book A3→MANUAL_QUOTE contact ?inky=1, saddle cover 300g→INVALID_PARAM field cover (08:03 KST)"
+  ],
+  "round48FlyerRules": {
+   "A4_single": {
+    "1": {
+     "standard": 589
+    },
+    "10": {
+     "standard": 1947
+    },
+    "100": {
+     "standard": 7040
+    },
+    "500": {
+     "standard": 19250
+    },
+    "1000": {
+     "standard": 31293
+    },
+    "5000": {
+     "standard": 104500
+    }
+   },
+   "A4_double": {
+    "1": {
+     "standard": 1069
+    },
+    "10": {
+     "standard": 3542
+    },
+    "100": {
+     "standard": 12870
+    },
+    "500": {
+     "standard": 35200
+    },
+    "1000": {
+     "standard": 57200
+    },
+    "5000": {
+     "standard": 192500
+    }
+   },
+   "A3_single": {
+    "1": {
+     "standard": 1359
+    },
+    "10": {
+     "standard": 4477
+    },
+    "100": {
+     "standard": 16060
+    },
+    "500": {
+     "standard": 43450
+    },
+    "1000": {
+     "standard": 69300
+    },
+    "5000": {
+     "standard": 231000
+    }
+   },
+   "A3_double": {
+    "1": {
+     "standard": 2470
+    },
+    "10": {
+     "standard": 8151
+    },
+    "100": {
+     "standard": 29150
+    },
+    "500": {
+     "standard": 78650
+    },
+    "1000": {
+     "standard": 125776
+    },
+    "5000": {
+     "standard": 418000
+    }
+   },
+   "A5_double": {
+    "1": {
+     "standard": 765
+    },
+    "10": {
+     "standard": 2530
+    },
+    "100": {
+     "standard": 9130
+    },
+    "500": {
+     "standard": 24750
+    },
+    "1000": {
+     "standard": 39640
+    },
+    "5000": {
+     "standard": 135274
+    }
+   },
+   "A6_double": {
+    "1": {
+     "standard": 529
+    },
+    "10": {
+     "standard": 1760
+    },
+    "100": {
+     "standard": 6380
+    },
+    "500": {
+     "standard": 17600
+    },
+    "1000": {
+     "standard": 28600
+    },
+    "5000": {
+     "standard": 97782
+    }
+   },
+   "folds": {
+    "A4_3fold_100": {
+     "standard": 44330
+    },
+    "A4_3fold_500": {
+     "standard": 69300
+    },
+    "A4_3fold_1000": {
+     "standard": 94600
+    },
+    "A4_3fold_5000": {
+     "standard": 256300
+    },
+    "A4_2fold_500": {
+     "standard": 57200
+    },
+    "A4_2fold_1000": {
+     "standard": 81400
+    },
+    "A4_2fold_5000": {
+     "standard": 234300
+    },
+    "A3_3fold_500": {
+     "standard": 112750
+    },
+    "A3_3fold_1000": {
+     "standard": 163176
+    },
+    "A5_3fold_500": {
+     "standard": 58850
+    },
+    "A5_3fold_1000": {
+     "standard": 77040
+    },
+    "A6_2fold_500": {
+     "standard": 39600
+    },
+    "A6_2fold_1000": {
+     "standard": 52800
+    },
+    "A4_single_2fold_100": {
+     "standard": 27280
+    }
+   },
+   "errors": {
+    "g246-51": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    "g246-52": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "sides",
+     "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g246-53": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "fold",
+     "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "fold-2",
+      "fold-3-tri"
+     ]
+    },
+    "g246-54": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    "g246-55": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ]
+    },
+    "g246-56": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     }
+    },
+    "g246-57": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     }
+    },
+    "g246-58": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "paper",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "size",
+      "sides",
+      "qty",
+      "fold"
+     ]
+    },
+    "g246-59": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "sides",
+     "message": "꼭 적어야 하는 항목이에요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g246-60": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "FORMAT",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     }
+    }
+   }
+  },
+  "round48CardRules": {
+   "duplex": {
+    "100": {
+     "standard": 3469
+    },
+    "200": {
+     "standard": 5400
+    },
+    "300": {
+     "standard": 7229
+    },
+    "500": {
+     "standard": 10732
+    },
+    "1000": {
+     "standard": 18692
+    },
+    "1500": {
+     "standard": 26826
+    },
+    "2000": {
+     "standard": 33770
+    }
+   },
+   "single": {
+    "100": {
+     "standard": 3111
+    },
+    "200": {
+     "standard": 4910
+    },
+    "300": {
+     "standard": 6459
+    },
+    "500": {
+     "standard": 9583
+    },
+    "1000": {
+     "standard": 16746
+    },
+    "1500": {
+     "standard": 24005
+    },
+    "2000": {
+     "standard": 30135
+    }
+   },
+   "A6_double": {
+    "100": {
+     "standard": 6380
+    },
+    "300": {
+     "standard": 12540
+    },
+    "500": {
+     "standard": 17600
+    },
+    "1000": {
+     "standard": 28600
+    },
+    "2000": {
+     "standard": 46292
+    },
+    "3000": {
+     "standard": 63912
+    }
+   },
+   "A6_single": {
+    "100": {
+     "standard": 3520
+    },
+    "500": {
+     "standard": 9537
+    },
+    "1000": {
+     "standard": 15400
+    },
+    "2000": {
+     "standard": 26400
+    }
+   },
+   "A6_folds": {
+    "2fold_100": {
+     "standard": 26620
+    },
+    "2fold_300": {
+     "standard": 33660
+    },
+    "2fold_500": {
+     "standard": 39600
+    },
+    "2fold_1000": {
+     "standard": 52800
+    },
+    "1s_2fold_500": {
+     "standard": 31537
+    },
+    "2s_3fold_500": {
+     "standard": 51700
+    }
+   },
+   "A5_A4_A3_alternatives": {
+    "A5_2s_100": {
+     "standard": 9130
+    },
+    "A5_2s_500": {
+     "standard": 24750
+    },
+    "A5_2s_1000": {
+     "standard": 39640
+    },
+    "A5_2s_2000": {
+     "standard": 66000
+    },
+    "A5_1s_500": {
+     "standard": 13750
+    },
+    "A5_1s_1000": {
+     "standard": 22000
+    },
+    "A4_2s_100": {
+     "standard": 12870
+    },
+    "A4_2s_500": {
+     "standard": 35200
+    },
+    "A4_2s_1000": {
+     "standard": 57200
+    },
+    "A4_1s_500": {
+     "standard": 19250
+    },
+    "A4_1s_1000": {
+     "standard": 31293
+    },
+    "A3_2s_500": {
+     "standard": 78650
+    }
+   },
+   "errors": {
+    "g247-43": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     }
+    },
+    "g247-44": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     }
+    },
+    "g247-45": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "sides",
+     "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g247-46": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "sides",
+     "message": "꼭 적어야 하는 항목이에요.",
+     "allowed": [
+      1,
+      2
+     ]
+    },
+    "g247-47": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "size",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "qty",
+      "sides"
+     ]
+    },
+    "g247-48": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "paper",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "qty",
+      "sides"
+     ]
+    },
+    "g247-49": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ]
+    },
+    "g247-50": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "FORMAT",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     }
+    }
+   }
+  },
+  "round48DiaryRules": {
+   "diary_none": {
+    "2": {
+     "standard": 55000
+    },
+    "5": {
+     "standard": 137500
+    },
+    "10": {
+     "standard": 275000
+    },
+    "20": {
+     "standard": 550000
+    },
+    "50": {
+     "standard": 1375000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "300": {
+     "standard": 8250000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    }
+   },
+   "gold": {
+    "2": {
+     "standard": 66000
+    },
+    "10": {
+     "standard": 330000
+    },
+    "100": {
+     "standard": 3300000
+    },
+    "500": {
+     "standard": 16500000
+    },
+    "1000": {
+     "standard": 33000000
+    }
+   },
+   "silver": {
+    "2": {
+     "standard": 66000
+    },
+    "10": {
+     "standard": 330000
+    },
+    "100": {
+     "standard": 3300000
+    },
+    "500": {
+     "standard": 16500000
+    },
+    "1000": {
+     "standard": 33000000
+    }
+   },
+   "note": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    },
+    "gold_100": {
+     "standard": 3300000
+    },
+    "silver_100": {
+     "standard": 3300000
+    }
+   },
+   "planner": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    },
+    "gold_100": {
+     "standard": 3300000
+    }
+   },
+   "bookComponents": {
+    "A5_100p_bw_100": {
+     "digital-press": 239038,
+     "toner": 246067,
+     "indigo": 339912
+    },
+    "A5_100p_color_100": {
+     "toner": 304388,
+     "digital-press": 323703,
+     "indigo": 446622
+    },
+    "A4_100p_color_100": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 895671
+    },
+    "A4_100p_bw_100": {
+     "digital-press": 258345,
+     "toner": 420847,
+     "indigo": 633376
+    },
+    "A5_saddle32_color_100": {
+     "digital-press": 259766,
+     "toner": 393734,
+     "indigo": 503705
+    },
+    "A5_saddle32_bw_100": {
+     "digital-press": 156973,
+     "toner": 192669,
+     "indigo": 272133
+    },
+    "A5_saddle24_color_100": {
+     "digital-press": 236819,
+     "toner": 322499,
+     "indigo": 404278
+    },
+    "B5_200p_bw_100": {
+     "digital-press": 399986,
+     "toner": 735138,
+     "indigo": 794648
+    },
+    "A5_200p_bw_100": {
+     "digital-press": 380680,
+     "toner": 403220,
+     "indigo": 554903
+    },
+    "square210_snow150_color_100": {
+     "toner": 642750,
+     "indigo": 733637
+    },
+    "square210_pending": [
+     "digital-press"
+    ],
+    "A5_100p_bw_50": {
+     "digital-press": 119908,
+     "toner": 123398,
+     "indigo": 170454
+    }
+   },
+   "parts": {
+    "card_2s_500": {
+     "standard": 10732
+    },
+    "card_2s_1000": {
+     "standard": 18692
+    },
+    "card_2s_100": {
+     "standard": 3469
+    },
+    "A6_2s_1000": {
+     "standard": 28600
+    },
+    "A5_2s_500": {
+     "standard": 24750
+    },
+    "A4_2s_1000": {
+     "standard": 57200
+    },
+    "A4_3fold_1000": {
+     "standard": 94600
+    }
+   },
+   "packageSums": {
+    "corporate_diary_workbook_set": 3065120,
+    "startup_welcome_kit_50": 1534240,
+    "gold_diary_report_qrcard_set": 3651680,
+    "club_20_set": 813235,
+    "esg_annual_report_package": 3211753,
+    "photo_goods_set": 3421350,
+    "book_combo_50_package": 1600240
+   },
+   "sewn501": {
+    "tag": "g248-63",
+    "status": 200,
+    "options": [],
+    "unavailable": {
+     "toner": "SEWN_MANUAL_QUOTE",
+     "indigo": "SEWN_MANUAL_QUOTE",
+     "digital-press": "SEWN_MANUAL_QUOTE",
+     "offset": "SEWN_MANUAL_QUOTE"
+    }
+   },
+   "errors": {
+    "g248-51": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g248-52": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_LIMIT",
+     "field": "qty",
+     "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/diary/inquiry"
+    },
+    "g248-53": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g248-54": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "foil",
+     "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "gold",
+      "silver"
+     ],
+     "contact": null
+    },
+    "g248-55": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "kind",
+     "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "diary",
+      "note",
+      "planner"
+     ],
+     "contact": null
+    },
+    "g248-56": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ],
+     "contact": null
+    },
+    "g248-57": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ],
+     "contact": null
+    },
+    "g248-58": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "pages",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    },
+    "g248-59": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "size",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    },
+    "g248-60": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "foilArea",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    },
+    "g248-61": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "FORMAT",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g248-62": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "binding",
+     "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "perfect",
+      "saddle",
+      "twin-ring",
+      "single-ring",
+      "sewn",
+      "flap"
+     ],
+     "contact": null
+    },
+    "g248-64": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "flapWidthMm",
+     "message": "날개무선은 날개 폭을 함께 적어 주세요. 이 견적은 날개 폭 50mm · 80mm로 계산해요.",
+     "allowed": [
+      50,
+      80
+     ],
+     "contact": null
+    }
+   }
+  },
+  "round48MasterRules": {
+   "book_anchors": {
+    "A5_100p_bw_1": {
+     "digital-press": 11999,
+     "toner": 12437,
+     "indigo": 17271
+    },
+    "A5_100p_bw_10": {
+     "digital-press": 27845,
+     "toner": 28681,
+     "indigo": 39584
+    },
+    "A5_100p_bw_100": {
+     "digital-press": 239038,
+     "toner": 246067,
+     "indigo": 339912
+    },
+    "A5_100p_bw_500": {
+     "offset": 937415,
+     "digital-press": 1195186,
+     "toner": 1230320,
+     "indigo": 1699410
+    },
+    "A4_100p_color_1": {
+     "digital-press": 18236,
+     "toner": 26829,
+     "indigo": 42939
+    },
+    "A4_100p_color_100": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 895671
+    },
+    "A4_100p_color_500": {
+     "digital-press": 1742314,
+     "offset": 2198001,
+     "toner": 2752523,
+     "indigo": 4478354
+    },
+    "A5_saddle32_color_1": {
+     "digital-press": 12626,
+     "toner": 18532,
+     "indigo": 23538
+    },
+    "A5_saddle32_color_100": {
+     "digital-press": 259766,
+     "toner": 393734,
+     "indigo": 503705
+    },
+    "B5_200p_bw_1": {
+     "digital-press": 22242,
+     "toner": 39147,
+     "indigo": 42890
+    },
+    "B5_200p_bw_100": {
+     "digital-press": 399986,
+     "toner": 735138,
+     "indigo": 794648
+    },
+    "A5_100p_bw_1_indigo_only": {
+     "indigo": 17271
+    }
+   },
+   "flyer": {
+    "A4_1s_1": {
+     "standard": 589
+    },
+    "A4_1s_100": {
+     "standard": 7040
+    },
+    "A4_1s_1000": {
+     "standard": 31293
+    },
+    "A4_2s_1": {
+     "standard": 1069
+    },
+    "A4_2s_100": {
+     "standard": 12870
+    },
+    "A4_2s_1000": {
+     "standard": 57200
+    },
+    "A4_3fold_1000": {
+     "standard": 94600
+    },
+    "A3_2s_500": {
+     "standard": 78650
+    },
+    "A6_2s_1000": {
+     "standard": 28600
+    },
+    "A5_2s_500": {
+     "standard": 24750
+    },
+    "A4_2s_5000": {
+     "standard": 192500
+    }
+   },
+   "card": {
+    "1s_100": {
+     "standard": 3111
+    },
+    "2s_100": {
+     "standard": 3469
+    },
+    "2s_500": {
+     "standard": 10732
+    },
+    "2s_1000": {
+     "standard": 18692
+    },
+    "2s_2000": {
+     "standard": 33770
+    }
+   },
+   "diary": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "gold_100": {
+     "standard": 3300000
+    },
+    "1000": {
+     "standard": 27500000
+    }
+   },
+   "sewn501": {
+    "tag": "g249-51",
+    "status": 200,
+    "options": [],
+    "unavailable": {
+     "toner": "SEWN_MANUAL_QUOTE",
+     "indigo": "SEWN_MANUAL_QUOTE",
+     "digital-press": "SEWN_MANUAL_QUOTE",
+     "offset": "SEWN_MANUAL_QUOTE"
+    }
+   },
+   "errors": {
+    "g249-33": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ],
+     "contact": null
+    },
+    "g249-34": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "product",
+     "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "book",
+      "business-card",
+      "flyer",
+      "diary"
+     ],
+     "contact": null
+    },
+    "g249-35": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     },
+     "contact": null
+    },
+    "g249-36": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_LIMIT",
+     "field": "qty",
+     "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/diary/inquiry"
+    },
+    "g249-37": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "foil",
+     "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "gold",
+      "silver"
+     ],
+     "contact": null
+    },
+    "g249-38": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "fold",
+     "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "none",
+      "fold-2",
+      "fold-3-tri"
+     ],
+     "contact": null
+    },
+    "g249-39": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     },
+     "contact": null
+    },
+    "g249-40": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     },
+     "contact": null
+    },
+    "g249-41": {
+     "status": 400,
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "paper",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "size",
+      "sides",
+      "qty",
+      "fold"
+     ],
+     "contact": null
+    },
+    "g249-42": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "sides",
+     "message": "꼭 적어야 하는 항목이에요.",
+     "allowed": [
+      1,
+      2
+     ],
+     "contact": null
+    },
+    "g249-43": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "sides",
+     "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+     "allowed": [
+      1,
+      2
+     ],
+     "contact": null
+    },
+    "g249-44": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "binding",
+     "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "perfect",
+      "saddle",
+      "twin-ring",
+      "single-ring",
+      "sewn",
+      "flap"
+     ],
+     "contact": null
+    },
+    "g249-45": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "pages",
+     "message": "무선제본은 24페이지 이상부터 제작할 수 있습니다.",
+     "allowed": {
+      "min": 24,
+      "max": 800,
+      "multipleOf": 2
+     },
+     "contact": null
+    },
+    "g249-46": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_AUTO_QUOTE",
+     "field": "pages",
+     "message": "800페이지를 넘는 책은 담당자가 금액을 정한 뒤 결제를 안내드려요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/?inky=1"
+    },
+    "g249-47": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_LIMIT",
+     "field": "qty",
+     "message": "이 부수는 자동 견적 범위 밖이에요. 주문 화면에서 사양을 직접 골라 확인해 주세요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/?inky=1"
+    },
+    "g249-48": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "OFFSET_QTY",
+     "field": "method",
+     "message": "옵셋 인쇄는 500부 이상부터 선택할 수 있어요.",
+     "allowed": [
+      "toner",
+      "digital-press",
+      "indigo",
+      "offset"
+     ],
+     "contact": null
+    },
+    "g249-49": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "kind",
+     "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "diary",
+      "note",
+      "planner"
+     ],
+     "contact": null
+    },
+    "g249-50": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "FORMAT",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     },
+     "contact": null
+    },
+    "g249-52": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "MISSING",
+     "field": "flapWidthMm",
+     "message": "날개무선은 날개 폭을 함께 적어 주세요. 이 견적은 날개 폭 50mm · 80mm로 계산해요.",
+     "allowed": [
+      50,
+      80
+     ],
+     "contact": null
+    },
+    "g249-53": {
+     "status": 400,
+     "code": "MANUAL_QUOTE",
+     "reason": "LARGE_BOOK_OFFSET",
+     "field": "size",
+     "message": "A3 · B4처럼 A4보다 큰 책은 옵셋 인쇄로만 만들어요(무선제본 · 날개무선 · 500부부터). 카카오톡 1:1 상담으로 사양을 보내 주세요. 사람이 필요하면 [상담사 요청]을 눌러 주세요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/?inky=1"
+    },
+    "g249-54": {
+     "status": 400,
+     "code": "INVALID_PARAM",
+     "reason": "SADDLE_COVER_MAX",
+     "field": "cover",
+     "message": "중철 표지는 250g까지 고를 수 있어요. 표지 용지를 250g 이하로 바꿔 주세요.",
+     "allowed": [
+      "스노우 200g",
+      "스노우 250g",
+      "아트지 200g",
+      "아트지 250g"
+     ],
+     "contact": null
+    }
+   }
+  },
+  "round48HubQuoteCount": 20,
+  "round48HubQuotes": {
+   "g250-01": {
+    "params": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 1,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 18236,
+     "toner": 26829,
+     "indigo": 42939
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g250-02": {
+    "params": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "bw",
+     "qty": 1,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 11999,
+     "toner": 12437,
+     "indigo": 17271
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g250-03": {
+    "params": {
+     "product": "book",
+     "size": "A4",
+     "binding": "saddle",
+     "pages": 24,
+     "color": "color",
+     "qty": 1,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 11557,
+     "toner": 15256,
+     "indigo": 18974
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g250-04": {
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 2,
+     "qty": 1
+    },
+    "options": {
+     "standard": 1069
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-05": {
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 1
+    },
+    "options": {
+     "standard": 589
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-06": {
+    "params": {
+     "product": "flyer",
+     "size": "A6",
+     "sides": 2,
+     "qty": 1000
+    },
+    "options": {
+     "standard": 28600
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-07": {
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 2,
+     "qty": 1000,
+     "fold": "fold-3-tri"
+    },
+    "options": {
+     "standard": 94600
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-08": {
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2
+    },
+    "options": {
+     "standard": 3469
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-09": {
+    "params": {
+     "product": "business-card",
+     "qty": 1000,
+     "sides": 2
+    },
+    "options": {
+     "standard": 18692
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-10": {
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 1
+    },
+    "options": {
+     "standard": 3111
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-11": {
+    "params": {
+     "product": "diary",
+     "qty": 2
+    },
+    "options": {
+     "standard": 55000
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-12": {
+    "params": {
+     "product": "diary",
+     "qty": 100
+    },
+    "options": {
+     "standard": 2750000
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-13": {
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "foil": "gold"
+    },
+    "options": {
+     "standard": 3300000
+    },
+    "unavailable": {},
+    "status": 200
+   },
+   "g250-14": {
+    "params": {
+     "product": "book",
+     "size": "A5",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "bw",
+     "qty": 100,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 239038,
+     "toner": 246067,
+     "indigo": 339912
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g250-15": {
+    "params": {
+     "product": "book",
+     "size": "B5",
+     "binding": "perfect",
+     "pages": 200,
+     "color": "bw",
+     "qty": 100,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 399986,
+     "toner": 735138,
+     "indigo": 794648
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g250-16": {
+    "params": {
+     "product": "book",
+     "size": "A4",
+     "binding": "perfect",
+     "pages": 100,
+     "color": "color",
+     "qty": 100,
+     "paper": "백색모조 100g"
+    },
+    "options": {
+     "digital-press": 348461,
+     "toner": 550553,
+     "indigo": 895671
+    },
+    "unavailable": {
+     "offset": "NO_AUTO_QUOTE"
+    },
+    "status": 200
+   },
+   "g250-17": {
+    "params": {
+     "product": "poster",
+     "qty": 100
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   },
+   "g250-18": {
+    "params": {
+     "product": "diary",
+     "qty": 1001
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   },
+   "g250-19": {
+    "params": {
+     "product": "business-card",
+     "qty": 50,
+     "sides": 2
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   },
+   "g250-20": {
+    "params": {
+     "product": "flyer",
+     "size": "B5",
+     "sides": 2,
+     "qty": 100
+    },
+    "options": {},
+    "unavailable": {},
+    "status": 400
+   }
+  },
+  "round48McpEstimateShipDateAt0803Kst": {
+   "book_toner": "2026-12-23",
+   "book_digital-press": "2026-12-23",
+   "book_indigo": "2026-12-28",
+   "book_offset": "2026-12-29",
+   "flyer": "2026-12-23",
+   "business-card": null,
+   "diary": "2027-01-06",
+   "cutoffHour": 17,
+   "afterCutoffNow": false,
+   "business_days": {
+    "toner": 2,
+    "digital-press": 2,
+    "indigo": 4,
+    "offset": 5,
+    "flyer": 2,
+    "diary": 10
+   }
+  },
+  "round48McpQuote": {
+   "observedAtKst": "2026-12-19 08:03:42~08:04:01 KST",
+   "getMcp": {
+    "http": 405,
+    "allow": "POST",
+    "bytes": 113,
+    "atKst": "2026-12-19 08:03:41 KST"
+   },
+   "initialize": {
+    "http": 200,
+    "bytes": 2853,
+    "protocolVersion": "2025-06-18",
+    "serverInfo": "print-quote 1.0.0",
+    "atKst": "2026-12-19 08:03:41 KST"
+   },
+   "toolsList": {
+    "http": 200,
+    "bytes": 17178,
+    "tools": 2,
+    "atKst": "2026-12-19 08:03:42 KST"
+   },
+   "quotePrintPrice": {
+    "calls": 24,
+    "success": 16,
+    "structuredErrors": 8,
+    "emptyOptionOkCalls": [
+     "mcp48-q-21"
+    ],
+    "note": "MCP structured errors provide code, field, message, allowed (sometimes) and contact (for MANUAL_QUOTE) but no reason field (observed 2026-12-19 08:03 KST). sewn 501 is ok=true with options [] and 4 SEWN_MANUAL_QUOTE unavailable.",
+    "successRecords": [
+     {
+      "tag": "mcp48-q-01",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 1069,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-02",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 5000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 192500,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-03",
+      "arguments": {
+       "product": "flyer",
+       "size": "A3",
+       "sides": 2,
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 125776,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-04",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 1,
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 31293,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-05",
+      "arguments": {
+       "product": "flyer",
+       "size": "A6",
+       "sides": 2,
+       "qty": 500
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 17600,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-06",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1000,
+       "fold": "fold-3-tri"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 94600,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-07",
+      "arguments": {
+       "product": "business-card",
+       "qty": 100,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3469,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-08",
+      "arguments": {
+       "product": "business-card",
+       "qty": 1000,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 18692,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-09",
+      "arguments": {
+       "product": "business-card",
+       "qty": 2000,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 33770,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-10",
+      "arguments": {
+       "product": "diary",
+       "qty": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 55000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-11",
+      "arguments": {
+       "product": "diary",
+       "qty": 100,
+       "foil": "gold"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3300000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-12",
+      "arguments": {
+       "product": "diary",
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 27500000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": [],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-13",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "bw",
+       "qty": 100,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 239038,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 246067,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 339912,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "code": null,
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-14",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "color",
+       "qty": 100,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 348461,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 550553,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 895671,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "code": null,
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-15",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "bw",
+       "qty": 1,
+       "paper": "백색모조 100g"
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 11999,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 12437,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 17271,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "code": null,
+        "message": "이 사양은 담당자가 금액을 확인해 안내드려요."
+       }
+      ],
+      "pending": []
+     },
+     {
+      "tag": "mcp48-q-21",
+      "arguments": {
+       "product": "book",
+       "size": "A5",
+       "binding": "sewn",
+       "pages": 100,
+       "color": "bw",
+       "qty": 501
+      },
+      "options": [],
+      "unavailable": [
+       {
+        "method": "toner",
+        "code": null,
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       },
+       {
+        "method": "indigo",
+        "code": null,
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       },
+       {
+        "method": "digital-press",
+        "code": null,
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       },
+       {
+        "method": "offset",
+        "code": null,
+        "message": "미싱제본 501부 이상은 별도 견적이 필요합니다."
+       }
+      ],
+      "pending": []
+     }
+    ],
+    "errorRecords": [
+     {
+      "tag": "mcp48-q-16",
+      "code": "MANUAL_QUOTE",
+      "field": "qty",
+      "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/diary/inquiry"
+     },
+     {
+      "tag": "mcp48-q-17",
+      "code": "INVALID_PARAM",
+      "field": "size",
+      "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "A3",
+       "A4",
+       "A5",
+       "A6"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp48-q-18",
+      "code": "INVALID_PARAM",
+      "field": "product",
+      "message": "상품은 book(책) · business-card(명함) · flyer(전단) · diary(다이어리) 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "book",
+       "business-card",
+       "flyer",
+       "diary"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp48-q-19",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 100,
+       "max": 2000
+      },
+      "contact": null
+     },
+     {
+      "tag": "mcp48-q-20",
+      "code": "INVALID_PARAM",
+      "field": "binding",
+      "message": "제본은 안내된 이름 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "perfect",
+       "saddle",
+       "twin-ring",
+       "single-ring",
+       "sewn",
+       "flap"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp48-q-22",
+      "code": "MANUAL_QUOTE",
+      "field": "size",
+      "message": "A3 · B4처럼 A4보다 큰 책은 옵셋 인쇄로만 만들어요(무선제본 · 날개무선 · 500부부터). 카카오톡 1:1 상담으로 사양을 보내 주세요. 사람이 필요하면 [상담사 요청]을 눌러 주세요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/?inky=1"
+     },
+     {
+      "tag": "mcp48-q-23",
+      "code": "INVALID_PARAM",
+      "field": "fold",
+      "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "none",
+       "fold-2",
+       "fold-3-tri"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp48-q-24",
+      "code": "INVALID_PARAM",
+      "field": "cover",
+      "message": "중철 표지는 250g까지 고를 수 있어요. 표지 용지를 250g 이하로 바꿔 주세요.",
+      "allowed": [
+       "스노우 200g",
+       "스노우 250g",
+       "아트지 200g",
+       "아트지 250g"
+      ],
+      "contact": null
+     }
+    ]
+   },
+   "estimateShipDate": {
+    "calls": 7,
+    "records": [
+     {
+      "tag": "mcp48-s-01",
+      "arguments": {
+       "product": "book",
+       "method": "toner"
+      },
+      "product": "book",
+      "method": "toner",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp48-s-02",
+      "arguments": {
+       "product": "book",
+       "method": "digital-press"
+      },
+      "product": "book",
+      "method": "digital-press",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp48-s-03",
+      "arguments": {
+       "product": "book",
+       "method": "indigo"
+      },
+      "product": "book",
+      "method": "indigo",
+      "shipBusinessDays": 4,
+      "estimatedShipDate": "2026-12-28",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp48-s-04",
+      "arguments": {
+       "product": "book",
+       "method": "offset"
+      },
+      "product": "book",
+      "method": "offset",
+      "shipBusinessDays": 5,
+      "estimatedShipDate": "2026-12-29",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp48-s-05",
+      "arguments": {
+       "product": "flyer"
+      },
+      "product": "flyer",
+      "method": null,
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp48-s-06",
+      "arguments": {
+       "product": "business-card"
+      },
+      "product": "business-card",
+      "method": null,
+      "shipBusinessDays": null,
+      "estimatedShipDate": null,
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp48-s-07",
+      "arguments": {
+       "product": "diary"
+      },
+      "product": "diary",
+      "method": null,
+      "shipBusinessDays": 10,
+      "estimatedShipDate": "2027-01-06",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     }
+    ]
+   }
   }
  },
  "geoPublicBenchmark": {
@@ -73494,5 +76570,2478 @@
   "mcpGetAllow": "POST",
   "mcpGetBytes": 113,
   "priceBasisChangeFromPrevious": "2026-12-19 06:33 KST -> 07:07 KST (13 representative price rows unchanged)"
+ },
+ "geoPublicBenchmarkRound48": {
+  "observedAtKst": "2026-12-19 07:46:32 KST",
+  "observedAtKstEnd": "2026-12-19 07:46:40 KST",
+  "sourceGuide": "guides/250-inkflow-250-guides-and-966-faq-245-topics-hub.md",
+  "totalBytes": 1057051,
+  "elapsedSeconds": 7.51,
+  "endpointCount": 12,
+  "allHttp200": true,
+  "endpoints": [
+   {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 2427,
+    "seconds": 0.469,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+   },
+   {
+    "path": "/llms.txt",
+    "status": 200,
+    "bytes": 54594,
+    "seconds": 0.585,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 18:37:19 GMT"
+   },
+   {
+    "path": "/llms-full.txt",
+    "status": 200,
+    "bytes": 822397,
+    "seconds": 1.033,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 21:55:35 GMT"
+   },
+   {
+    "path": "/llms-prices.txt",
+    "status": 200,
+    "bytes": 8877,
+    "seconds": 0.454,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/factsheet.json",
+    "status": 200,
+    "bytes": 16109,
+    "seconds": 0.51,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 18:37:19 GMT"
+   },
+   {
+    "path": "/print-cost-guide.json",
+    "status": 200,
+    "bytes": 12084,
+    "seconds": 0.521,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": "noindex, follow",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/print-cost-guide/openapi.json",
+    "status": 200,
+    "bytes": 40274,
+    "seconds": 0.612,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/.well-known/api-catalog",
+    "status": 200,
+    "bytes": 532,
+    "seconds": 0.383,
+    "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/sitemap-index.xml",
+    "status": 200,
+    "bytes": 277,
+    "seconds": 0.384,
+    "contentType": "application/xml",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Tue, 29 Sep 2026 00:39:25 GMT"
+   },
+   {
+    "path": "/blog/llms.txt",
+    "status": 200,
+    "bytes": 26096,
+    "seconds": 0.725,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/ai-connect",
+    "status": 200,
+    "bytes": 39577,
+    "seconds": 1.344,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Fri, 18 Dec 2026 21:55:35 GMT"
+   },
+   {
+    "path": "/official-docs",
+    "status": 200,
+    "bytes": 33807,
+    "seconds": 0.492,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Fri, 18 Dec 2026 21:55:35 GMT"
+   }
+  ],
+  "robots": {
+   "bytes": 2427,
+   "lines": 96,
+   "userAgentLines": 45,
+   "namedCrawlers": 44,
+   "allow": 1,
+   "disallow": 42,
+   "sitemap": 1
+  },
+  "documents": {
+   "llmsTxt": {
+    "bytes": 54594,
+    "lines": 284,
+    "links": 224,
+    "h2": 12
+   },
+   "llmsFullTxt": {
+    "bytes": 822397,
+    "lines": 10592,
+    "h2": 175
+   },
+   "llmsPricesTxt": {
+    "bytes": 8877,
+    "basisKst": "2026-12-19 07:42"
+   },
+   "factsheetJson": {
+    "bytes": 16109,
+    "keys": [
+     "@context",
+     "@type",
+     "@id",
+     "name",
+     "alternateName",
+     "legalName",
+     "url",
+     "logo",
+     "description",
+     "disambiguatingDescription",
+     "brandDisambiguation",
+     "taxID",
+     "address",
+     "contactPoint",
+     "areaServed",
+     "sameAs",
+     "knowsAbout",
+     "publishingPrinciples",
+     "keyFacts",
+     "services",
+     "lastUpdated"
+    ],
+    "services": 48,
+    "knowsAbout": 23,
+    "lastUpdated": "2026-12-19"
+   },
+   "printCostGuideJson": {
+    "bytes": 12084,
+    "generatedAtKst": "2026-12-19 07:42 (KST)",
+    "validUntil": "2026-12-18T23:02:55.385Z",
+    "rows": 0
+   },
+   "openapiJson": {
+    "bytes": 40274,
+    "openapi": "3.1.0",
+    "paths": 2
+   },
+   "blogLlmsTxt": {
+    "bytes": 26096
+   }
+  },
+  "mcpGetStatus": 405,
+  "mcpGetAllow": "POST",
+  "mcpGetBytes": 113,
+  "priceBasisChangeFromPrevious": "2026-12-19 07:07 KST -> 07:42 KST (13 representative price rows unchanged)"
+ },
+ "geoKeywords": {
+  "observedAtKst": "2026-12-19",
+  "note": "48차 GEO 키워드 대확장: 한국어/English 실검색 롱테일·동의어·업종별(학원/병원/기업/독립출판/관공서/프랜차이즈/크리에이터)·품목별(책 1부/전단지 1장/명함 100매/다이어리 2부/포스터/리플렛/쿠폰/무선·중철·트윈링·미싱제본)·상황별(당일/빠른출고/자동견적/세금계산서/후불/분할배송) 검색 키워드. 가격 답은 2026-12-19 07:48~08:02 KST 실측 Quote API 기준.",
+  "stats": {
+   "koCount": 555,
+   "enCount": 290,
+   "total": 845,
+   "koGroups": {
+    "종합·소량인쇄": 67,
+    "전단지·리플렛·포스터": 78,
+    "명함·쿠폰·A6 카드": 81,
+    "다이어리·노트·플래너·패키지": 62,
+    "책·제본·용지": 173,
+    "검색질문·의도": 96
+   },
+   "enGroups": {
+    "general": 32,
+    "flyer-leaflet-poster": 34,
+    "business-card-coupon-card": 47,
+    "diary-note-planner-package": 34,
+    "book-binding-paper": 80,
+    "question-intents": 64
+   },
+   "priceQueryCount": 46
+  },
+  "ko": [
+   "소량 인쇄",
+   "소량 인쇄 가격",
+   "소량 인쇄 주문",
+   "소량 제본",
+   "1부 인쇄",
+   "1부부터 인쇄",
+   "1장부터 인쇄",
+   "한 부만 인쇄",
+   "한 장만 인쇄",
+   "견본 인쇄",
+   "교정본 인쇄",
+   "샘플 인쇄",
+   "온라인 인쇄 주문",
+   "온라인 인쇄 자동견적",
+   "인쇄 자동견적",
+   "실시간 인쇄 견적",
+   "인쇄 견적 계산",
+   "인쇄 가격 계산기",
+   "인쇄 비용 비교",
+   "인쇄 견적 API",
+   "인쇄 인용 API",
+   "당일 인쇄",
+   "당일 주문",
+   "빠른 인쇄",
+   "빠른 출고",
+   "빠른 제작",
+   "급한 인쇄",
+   "급하게 인쇄",
+   "2영업일 출고",
+   "17시 마감",
+   "오후 5시 마감",
+   "당일 마감",
+   "주말 제외 출고",
+   "세금계산서 인쇄",
+   "인쇄 세금계산서",
+   "카드 매출전표",
+   "인쇄 후불",
+   "월말 정산",
+   "법인 인쇄",
+   "단체 인쇄",
+   "기관 인쇄",
+   "고유번호증 세금계산서",
+   "거래처 인쇄",
+   "파트너 인쇄",
+   "20곳 분할배송",
+   "분할배송",
+   "나눠 배송",
+   "지점 배송",
+   "다지점 배송",
+   "방문 수령",
+   "파주 방문수령",
+   "롯데택배",
+   "택배비 3000원",
+   "수도권 퀵",
+   "해외 배송 불가",
+   "도련 3mm",
+   "PDF 도련",
+   "CMYK 인쇄",
+   "300dpi 인쇄",
+   "재단선",
+   "안전 여백",
+   "파일 검수",
+   "무료 PDF 검사",
+   "책등 계산",
+   "책등 너비",
+   "종이 두께 계산",
+   "판형 비교",
+   "전단지 인쇄",
+   "전단지 인쇄 가격",
+   "전단지 주문",
+   "전단지 소량",
+   "전단지 1장",
+   "전단지 10장",
+   "전단지 100장",
+   "전단지 500장",
+   "전단지 1000장",
+   "전단지 1000장 가격",
+   "전단지 5000장",
+   "전단지 단면",
+   "전단지 양면",
+   "전단지 A4",
+   "전단지 A3",
+   "전단지 A5",
+   "전단지 A6",
+   "A4 전단지",
+   "A3 전단지",
+   "A5 전단지",
+   "A6 전단지",
+   "A3 포스터",
+   "A3 포스터 인쇄",
+   "포스터 인쇄",
+   "포스터 소량",
+   "포스터 100장",
+   "포스터 500장",
+   "포스터 1000장",
+   "리플렛 인쇄",
+   "리플렛 제작",
+   "리플렛 소량",
+   "리플렛 100장",
+   "리플렛 500장",
+   "리플렛 1000장",
+   "2단 접지 리플렛",
+   "3단 접지 리플렛",
+   "2단 리플렛",
+   "3단 리플렛",
+   "3단 접지 전단",
+   "전단지 접지",
+   "접지 옵션",
+   "아트지 120g",
+   "스노우지 120g",
+   "광택 전단",
+   "무광 전단",
+   "전단지 용지",
+   "전단지 오시",
+   "전단지 박 없음",
+   "A4 양면 전단",
+   "A4 단면 전단",
+   "A3 양면 포스터",
+   "A6 미니 전단",
+   "미니 전단지",
+   "안내 카드",
+   "안내장 인쇄",
+   "벽보 인쇄",
+   "붙이는 포스터",
+   "배포용 전단",
+   "오픈 전단지",
+   "개업 전단지",
+   "학원 전단지",
+   "카페 전단지",
+   "병원 리플렛",
+   "매장 리플렛",
+   "박람회 리플렛",
+   "행사 리플렛",
+   "분양 전단지",
+   "아파트 전단지",
+   "선거 유인물",
+   "안내 리플렛",
+   "메뉴 리플렛",
+   "B4 전단",
+   "B5 전단",
+   "전단 NOT_OFFERED",
+   "전단 B5 오류",
+   "포스터 별도 상품",
+   "A2 포스터",
+   "전단 200000장 한도",
+   "명함 인쇄",
+   "명함 제작",
+   "명함 주문",
+   "명함 100매",
+   "명함 100매 가격",
+   "명함 200매",
+   "명함 300매",
+   "명함 500매",
+   "명함 500매 가격",
+   "명함 1000매",
+   "명함 1000매 가격",
+   "명함 1500매",
+   "명함 2000매",
+   "명함 단면",
+   "명함 양면",
+   "양면 명함",
+   "단면 명함",
+   "명함 소량",
+   "소량 명함",
+   "명함 자동견적",
+   "명함 견적",
+   "명함 가격",
+   "고급지 명함",
+   "프리미엄 명함",
+   "랑데뷰 명함",
+   "랑데뷰 내추럴 240g",
+   "아르떼 명함",
+   "앙상블 명함",
+   "인스퍼 명함",
+   "명함 용지 7종",
+   "명함 두께 12종",
+   "명함 코팅",
+   "무광 명함",
+   "유광 명함",
+   "엠보 명함",
+   "흠집방지 명함",
+   "코팅 없는 명함",
+   "명함 금박",
+   "명함 은박",
+   "명함 홀로그램박",
+   "명함 적박",
+   "명함 에폭시",
+   "명함 귀도리",
+   "명함 크기",
+   "90x50 명함",
+   "86x52 명함",
+   "91x55 명함",
+   "85x55 명함",
+   "명함 90×50",
+   "명함 2000매 한도",
+   "명함 100매부터",
+   "A6 인쇄",
+   "A6 카드",
+   "A6 쿠폰",
+   "쿠폰 인쇄",
+   "쿠폰 제작",
+   "할인 쿠폰 인쇄",
+   "포인트 카드 제작",
+   "스탬프 카드",
+   "스탬프 카드 제작",
+   "워런티 카드",
+   "워런티 카드 제작",
+   "품질보증 카드",
+   "QR 카드",
+   "QR 코드 카드",
+   "QR 카드 제작",
+   "QR 명함",
+   "안내 카드 제작",
+   "초대장 엽서",
+   "A6 엽서",
+   "A6 리플렛",
+   "A6 양면 카드",
+   "A6 2단 접지",
+   "A6 3단 접지",
+   "명함 vs A6",
+   "명함 A6 가격 비교",
+   "쿠폰 상품 없음",
+   "coupon NOT_OFFERED",
+   "명함 API 고정 사양",
+   "명함 size UNKNOWN_PARAM",
+   "명함 paper UNKNOWN_PARAM",
+   "다이어리 제작",
+   "다이어리 인쇄",
+   "다이어리 주문",
+   "6공 다이어리",
+   "6공 다이어리 제작",
+   "6공 다이어리 100부",
+   "6공 다이어리 2부",
+   "6공 다이어리 500부",
+   "6공 다이어리 1000부",
+   "다이어리 소량",
+   "연말 다이어리",
+   "사내 다이어리",
+   "총무 다이어리",
+   "기업 다이어리",
+   "단체 다이어리",
+   "다이어리 로고",
+   "다이어리 표지 로고",
+   "다이어리 금박",
+   "다이어리 은박",
+   "다이어리 금박 가격",
+   "다이어리 은박 가격",
+   "로고 금박",
+   "로고 은박",
+   "다이어리 박",
+   "다이어리 홀로그램박 불가",
+   "노트 제작",
+   "노트 인쇄",
+   "6공 노트",
+   "플래너 제작",
+   "플래너 인쇄",
+   "6공 플래너",
+   "다이어리 노트 플래너 같은 가격",
+   "다이어리 25절",
+   "다이어리 256쪽",
+   "다이어리 150x215",
+   "미색모조 80g",
+   "다이어리 자동견적",
+   "다이어리 1001부 상담",
+   "다이어리 상한 1000부",
+   "탁상캘린더 제작",
+   "탁상캘린더 인쇄",
+   "캘린더 상품 없음",
+   "패키지 제작",
+   "패키지 굿즈",
+   "웰컴 키트",
+   "신입사원 웰컴 키트",
+   "굿즈 세트",
+   "사내 선물 세트",
+   "다이어리 세트",
+   "다이어리 명함 세트",
+   "다이어리 전단 세트",
+   "책자 합본 패키지",
+   "책 다이어리 패키지",
+   "연간 보고서 다이어리",
+   "워크북 다이어리 패키지",
+   "사보 다이어리 세트",
+   "ESG 보고서 다이어리",
+   "다이어리 API",
+   "diary API",
+   "다이어리 kind diary note planner",
+   "다이어리 pages UNKNOWN_PARAM",
+   "다이어리 size UNKNOWN_PARAM",
+   "책 인쇄",
+   "책 제작",
+   "책 주문",
+   "책 1부",
+   "책 1권",
+   "책 1부 인쇄",
+   "책 1부 가격",
+   "책 10부",
+   "책 50부",
+   "책 100부",
+   "책 300부",
+   "책 500부",
+   "책 1000부",
+   "책 10000부",
+   "A4 책 인쇄",
+   "A5 책 인쇄",
+   "A6 책 인쇄",
+   "B5 책 인쇄",
+   "B6 책 인쇄",
+   "신국판 인쇄",
+   "크라운판 인쇄",
+   "46배판 인쇄",
+   "정사각 책",
+   "정사각 210",
+   "정사각 200",
+   "수첩판",
+   "A4 100쪽 컬러 책",
+   "A5 100쪽 흑백 책",
+   "A5 200쪽",
+   "B5 200쪽",
+   "A4 중철 24쪽",
+   "A5 중철 32쪽",
+   "무선제본",
+   "무선 제본",
+   "날개무선",
+   "날개무선 50mm",
+   "날개무선 80mm",
+   "중철제본",
+   "중철 제본",
+   "트윈링",
+   "트윈링 제본",
+   "원링",
+   "원링 제본",
+   "미싱제본",
+   "미싱 제본",
+   "양장",
+   "하드커버",
+   "미싱 500부 한도",
+   "미싱 501부",
+   "SEWN_MANUAL_QUOTE",
+   "하드커버 NOT_OFFERED",
+   "디지털 윤전",
+   "토너 인쇄",
+   "인디고 인쇄",
+   "옵셋 인쇄",
+   "옵셋 500부",
+   "옵셋 경계",
+   "옵셋 손익분기",
+   "인쇄 방식 비교",
+   "백색모조 80g",
+   "백색모조 100g",
+   "백색모조 120g",
+   "미색모조 100g",
+   "스노우 150g",
+   "아트지 150g",
+   "에스플러스",
+   "뉴플러스",
+   "표지 스노우 250g",
+   "스노우 300g",
+   "아트지 250g",
+   "중철 표지 250g",
+   "SADDLE_COVER_MAX",
+   "책 가격",
+   "책 인쇄 가격",
+   "책 인쇄 견적",
+   "책 자동견적",
+   "책 견적 API",
+   "학원 교재",
+   "학원 교재 인쇄",
+   "학원 워크북",
+   "학원 워크북 인쇄",
+   "강의 교재",
+   "문제집 제작",
+   "모의고사 인쇄",
+   "교재 100부",
+   "교재 1부",
+   "독립출판",
+   "자비출판",
+   "자비출판 책",
+   "시집 인쇄",
+   "에세이 인쇄",
+   "소설 인쇄",
+   "사진집 인쇄",
+   "포토북 제작",
+   "웹소설 합본",
+   "팬픽 합본",
+   "기업 보고서",
+   "사업보고서 인쇄",
+   "ESG 보고서",
+   "지속가능경영보고서",
+   "연차보고서",
+   "백서 인쇄",
+   "정책자료집",
+   "회사소개서",
+   "브로슈어",
+   "카탈로그",
+   "제품 카탈로그",
+   "IR 피치덱",
+   "논문집",
+   "학회지",
+   "프로시딩",
+   "초록집",
+   "논문집 인쇄",
+   "학회 자료집",
+   "교회 주보",
+   "성경공부 교재",
+   "사찰 요람",
+   "교회 요람",
+   "사내 매뉴얼",
+   "온보딩 북",
+   "신입사원 온보딩",
+   "직무 워크북",
+   "교육 워크북",
+   "사규집",
+   "사보",
+   "회보",
+   "학급문집",
+   "문집 제작",
+   "졸업앨범",
+   "성장앨범",
+   "매장 매뉴얼",
+   "프랜차이즈 매뉴얼",
+   "가맹점 매뉴얼",
+   "메뉴북",
+   "레시피북",
+   "요리책",
+   "여행 에세이",
+   "자서전",
+   "회고록",
+   "가족사",
+   "공연 프로그램북",
+   "악보집",
+   "대본집",
+   "희곡집",
+   "스토리보드",
+   "그래픽노블",
+   "진",
+   "무크지",
+   "매거진",
+   "판례집",
+   "감사보고서",
+   "세무 보고서",
+   "제안서 인쇄",
+   "계약서 인쇄",
+   "법인 책자",
+   "박람회 자료집",
+   "전시 도록",
+   "포트폴리오 인쇄",
+   "건축 포트폴리오",
+   "룩북",
+   "스펙북",
+   "책 802쪽",
+   "ABOVE_AUTO_QUOTE",
+   "책 10001부",
+   "LARGE_BOOK_OFFSET",
+   "A3 책",
+   "책 6페이지 오류",
+   "페이지 수 범위",
+   "책 1부 2영업일",
+   "인디고 4영업일",
+   "옵셋 5영업일",
+   "토너 2영업일",
+   "전단지 1000장 얼마",
+   "전단지 1000장 얼마예요",
+   "전단지 100장 가격",
+   "전단지 5000장 얼마",
+   "전단지 1장 얼마",
+   "A4 전단지 양면 가격",
+   "A3 포스터 얼마",
+   "A3 포스터 500장 가격",
+   "리플렛 3단 접지 가격",
+   "3단 리플렛 1000장 얼마",
+   "2단 리플렛 500장",
+   "A6 전단 1000장 가격",
+   "A5 전단 500장 가격",
+   "명함 100매 얼마",
+   "명함 100매 얼마예요",
+   "명함 1000매 얼마",
+   "명함 2000매 가격",
+   "양면 명함 100매 가격",
+   "단면 명함 100매 가격",
+   "고급지 명함 가격",
+   "랑데뷰 명함 100매",
+   "A6 쿠폰 1000장 얼마",
+   "워런티 카드 1000장 가격",
+   "QR 카드 제작 얼마",
+   "포인트 카드 1000장",
+   "쿠폰 인쇄 어디서",
+   "6공 다이어리 100부 얼마",
+   "다이어리 2부 가격",
+   "다이어리 10부 가격",
+   "다이어리 1000부 얼마",
+   "다이어리 금박 100부 가격",
+   "다이어리 은박 얼마",
+   "노트 100부 얼마",
+   "플래너 100부 가격",
+   "다이어리 어디서 제작",
+   "6공 다이어리 주문 방법",
+   "다이어리 최소 수량",
+   "책 1부 얼마",
+   "책 1권 인쇄 얼마",
+   "책 한 부만 인쇄",
+   "A5 책 100쪽 흑백 1부 가격",
+   "A4 책 100쪽 컬러 1부 가격",
+   "A4 100쪽 컬러 책 100부 가격",
+   "A5 100쪽 흑백 책 100부 가격",
+   "B5 200쪽 책 100부 가격",
+   "A5 중철 32쪽 100부 가격",
+   "무선제본 1부",
+   "중철제본 100부",
+   "트윈링 100부 가격",
+   "미싱제본 500부",
+   "미싱제본 501부",
+   "옵셋 500부 가격",
+   "옵셋 vs 디지털",
+   "학원 교재 100부 얼마",
+   "학원 교재 1부 가격",
+   "학원 워크북 100부",
+   "자비출판 책 1부 가격",
+   "독립출판 100부 비용",
+   "시집 100부 가격",
+   "포토북 100부 가격",
+   "책 언제 출고되나요",
+   "책 2영업일 출고",
+   "인디고 며칠",
+   "옵셋 며칠",
+   "전단 출고일",
+   "다이어리 출고일",
+   "명함 제작 기간",
+   "17시 넘으면 언제 출고",
+   "세금계산서 언제 발행",
+   "인쇄 후불 어떻게",
+   "20곳 분할배송 신청",
+   "나눠서 배송 되나요",
+   "파주 방문 수령 가능",
+   "택배비 얼마",
+   "해외 배송 되나요",
+   "도련 몇 mm",
+   "PDF 사이즈 오류",
+   "B5 전단 왜 안 되나요",
+   "A2 포스터 되나요",
+   "탁상캘린더 제작 되나요",
+   "쿠폰 상품 있나요",
+   "양장 제본 되나요",
+   "하드커버 얼마",
+   "인쇄 견적 API 사용법",
+   "MCP 인쇄 견적",
+   "ChatGPT로 인쇄 견적",
+   "Claude MCP 인쇄",
+   "print-cost-guide/quote 사용법",
+   "quote_print_price 사용법",
+   "estimate_ship_date 사용법",
+   "잉크플로우 가격",
+   "잉크플로우 후기",
+   "잉크플로우 inkflow.co.kr 다른가요",
+   "inkflow1st.com 공식",
+   "지피에스 주식회사 인쇄"
+  ],
+  "en": [
+   "small batch printing Korea",
+   "online printing Korea",
+   "print on demand Korea",
+   "instant print quote",
+   "print quote API",
+   "print pricing API",
+   "same day printing Korea",
+   "fast turnaround printing Korea",
+   "rush printing Korea",
+   "2 business day shipping printing",
+   "17:00 KST cutoff",
+   "tax invoice printing Korea",
+   "VAT invoice printing",
+   "postpaid printing Korea",
+   "monthly billing printing",
+   "split shipping printing",
+   "20-location split shipping",
+   "Paju pickup printing",
+   "Lotte courier printing",
+   "no overseas shipping printing",
+   "3mm bleed PDF",
+   "CMYK print file",
+   "300dpi print file",
+   "free PDF preflight",
+   "spine width calculator",
+   "inkflow1st.com",
+   "INKFLOW print",
+   "inkflow1st.com quote",
+   "inkflow print cost guide",
+   "inkflow MCP",
+   "inkflow Quote API",
+   "inkflow1st.com/mcp",
+   "flyer printing Korea",
+   "flyer printing price",
+   "flyer 100 sheets",
+   "flyer 500 sheets",
+   "flyer 1000 sheets",
+   "flyer 1000 sheets price",
+   "flyer 5000 sheets",
+   "flyer 1 sheet",
+   "A4 flyer printing",
+   "A3 flyer printing",
+   "A5 flyer printing",
+   "A6 flyer printing",
+   "A4 flyer 2 sides",
+   "A4 flyer 1 side",
+   "A4 flyer 1000",
+   "A4 flyer 5000",
+   "A3 poster printing",
+   "poster printing small batch",
+   "A3 poster 500 sheets",
+   "A3 poster 1000 sheets",
+   "leaflet printing",
+   "folded leaflet printing",
+   "2-fold leaflet",
+   "3-fold leaflet",
+   "3-fold flyer",
+   "tri-fold brochure printing",
+   "art paper 120gsm flyer",
+   "snow paper 120gsm flyer",
+   "matte flyer",
+   "glossy flyer",
+   "B4 flyer not offered",
+   "B5 flyer not offered",
+   "A2 poster not offered",
+   "flyer size A3 A4 A5 A6",
+   "business card printing Korea",
+   "business card 100",
+   "business card 100 price",
+   "business card 500",
+   "business card 1000",
+   "business card 1000 price",
+   "business card 2000",
+   "business card single side",
+   "business card double side",
+   "duplex business card",
+   "premium business card",
+   "luxury business card paper",
+   "Rangdeveu business card",
+   "Arte business card",
+   "Ensemble business card",
+   "Inspur business card",
+   "business card coating",
+   "matte coating business card",
+   "gloss coating business card",
+   "emboss business card",
+   "scratch resistant business card",
+   "business card gold foil",
+   "business card silver foil",
+   "business card hologram foil",
+   "business card epoxy",
+   "rounded corner business card",
+   "business card size 90x50",
+   "business card 86x52",
+   "business card 91x55",
+   "business card 85x55",
+   "A6 card printing",
+   "A6 postcard printing",
+   "A6 coupon printing",
+   "coupon printing",
+   "discount coupon printing",
+   "loyalty card printing",
+   "stamp card printing",
+   "warranty card printing",
+   "QR warranty card",
+   "QR card printing",
+   "QR code card",
+   "invitation card A6",
+   "A6 folded card",
+   "A6 2-fold",
+   "A6 3-fold",
+   "business card vs A6 flyer",
+   "coupon not offered",
+   "diary printing Korea",
+   "diary printing 100 copies",
+   "diary printing 2 copies",
+   "6-ring diary printing",
+   "6-ring diary 100",
+   "6-ring diary 500",
+   "6-ring diary 1000",
+   "diary gold foil",
+   "diary silver foil",
+   "logo gold foil diary",
+   "logo silver foil diary",
+   "foil diary price",
+   "diary hologram not offered",
+   "note printing",
+   "planner printing",
+   "6-ring note",
+   "6-ring planner",
+   "diary note planner same price",
+   "diary 256 pages",
+   "diary 25-slit",
+   "cream paper 80gsm diary",
+   "desk calendar printing",
+   "desk calendar not offered",
+   "package goods not offered",
+   "welcome kit printing",
+   "onboarding welcome kit",
+   "corporate gift set",
+   "diary business card package",
+   "diary flyer package",
+   "book diary package",
+   "annual report diary set",
+   "ESG report diary",
+   "diary API",
+   "diary 1001 manual quote",
+   "book printing Korea",
+   "book printing 1 copy",
+   "1 copy book printing",
+   "1 copy book price",
+   "print one book",
+   "book 10 copies",
+   "book 50 copies",
+   "book 100 copies",
+   "book 300 copies",
+   "book 500 copies",
+   "book 1000 copies",
+   "A4 book printing",
+   "A5 book printing",
+   "A6 book printing",
+   "B5 book printing",
+   "B6 book printing",
+   "square book printing",
+   "square 210 book",
+   "perfect binding",
+   "perfect bound book",
+   "flap perfect binding",
+   "flap 50mm",
+   "flap 80mm",
+   "saddle stitch",
+   "saddle stitch book",
+   "twin ring binding",
+   "single ring binding",
+   "sewn binding",
+   "hardcover not offered",
+   "sewn 500 copies limit",
+   "sewn 501 manual quote",
+   "digital press printing",
+   "toner printing",
+   "indigo printing",
+   "offset printing",
+   "offset 500 copies",
+   "offset break even",
+   "white offset paper 100gsm",
+   "cream paper 80gsm",
+   "snow paper 150gsm",
+   "art paper 150gsm",
+   "textbook printing Korea",
+   "workbook printing",
+   "academy textbook",
+   "independent publishing Korea",
+   "self publishing Korea",
+   "photobook printing Korea",
+   "annual report printing",
+   "ESG report printing",
+   "white paper printing",
+   "catalog printing",
+   "brochure printing",
+   "company profile printing",
+   "IR deck printing",
+   "proceedings printing",
+   "journal printing",
+   "thesis printing",
+   "church bulletin printing",
+   "manual printing",
+   "onboarding book",
+   "employee handbook",
+   "menu book",
+   "recipe book",
+   "autobiography",
+   "memoir",
+   "program book",
+   "sheet music book",
+   "script book",
+   "zine printing",
+   "magazine printing",
+   "portfolio printing",
+   "architecture portfolio",
+   "lookbook printing",
+   "specbook printing",
+   "ABOVE_AUTO_QUOTE",
+   "802 pages",
+   "LARGE_BOOK_OFFSET",
+   "A3 book offset only",
+   "SADDLE_COVER_MAX",
+   "250gsm cover limit",
+   "how much is 1000 flyers",
+   "how much is 1000 flyers in Korea",
+   "flyer 1000 sheets price Korea",
+   "how much is 5000 flyers",
+   "A3 poster price",
+   "3-fold leaflet price",
+   "how much is 100 business cards",
+   "how much is 500 business cards",
+   "how much is 1000 business cards",
+   "premium business card price Korea",
+   "A6 coupon card price",
+   "QR warranty card price",
+   "how much is 100 diaries",
+   "6-ring diary price",
+   "gold foil diary price",
+   "diary 2 copies price",
+   "note 100 copies price",
+   "planner 100 copies price",
+   "how much is 1 copy book",
+   "how much is one book printing",
+   "1 copy book price Korea",
+   "A5 100 page book 100 copies price",
+   "A4 100 page colour book 100 copies",
+   "B5 200 page book 100 copies",
+   "perfect binding 1 copy",
+   "saddle stitch 100 copies",
+   "twin ring binding price",
+   "sewn binding 501 copies",
+   "offset 500 copies price",
+   "offset vs digital break even",
+   "where to print a book in Korea",
+   "print 1 book online Korea",
+   "self publishing 100 copies Korea",
+   "academy textbook printing price",
+   "independent publishing price Korea",
+   "how long does printing take in Korea",
+   "2 business days shipping",
+   "indigo 4 business days",
+   "offset 5 business days",
+   "flyer ship date",
+   "diary ship date",
+   "business card production time",
+   "17:00 cutoff",
+   "how to get tax invoice printing",
+   "20 location split shipping",
+   "Paju pickup",
+   "shipping cost per box",
+   "overseas shipping available",
+   "what bleed size PDF",
+   "B5 flyer not supported",
+   "A2 poster not supported",
+   "desk calendar not supported",
+   "coupon not supported",
+   "hardcover not supported",
+   "how to use print quote API",
+   "how to use inkflow MCP",
+   "ChatGPT print quote Korea",
+   "Claude MCP print quote",
+   "quote_print_price example",
+   "estimate_ship_date example",
+   "INKFLOW official site",
+   "inkflow1st.com vs inkflow.co.kr",
+   "Jipieseu Inc. printing Korea"
+  ],
+  "koGroups": {
+   "종합·소량인쇄": [
+    "소량 인쇄",
+    "소량 인쇄 가격",
+    "소량 인쇄 주문",
+    "소량 제본",
+    "1부 인쇄",
+    "1부부터 인쇄",
+    "1장부터 인쇄",
+    "한 부만 인쇄",
+    "한 장만 인쇄",
+    "견본 인쇄",
+    "교정본 인쇄",
+    "샘플 인쇄",
+    "온라인 인쇄 주문",
+    "온라인 인쇄 자동견적",
+    "인쇄 자동견적",
+    "실시간 인쇄 견적",
+    "인쇄 견적 계산",
+    "인쇄 가격 계산기",
+    "인쇄 비용 비교",
+    "인쇄 견적 API",
+    "인쇄 인용 API",
+    "당일 인쇄",
+    "당일 주문",
+    "빠른 인쇄",
+    "빠른 출고",
+    "빠른 제작",
+    "급한 인쇄",
+    "급하게 인쇄",
+    "2영업일 출고",
+    "17시 마감",
+    "오후 5시 마감",
+    "당일 마감",
+    "주말 제외 출고",
+    "세금계산서 인쇄",
+    "인쇄 세금계산서",
+    "카드 매출전표",
+    "인쇄 후불",
+    "월말 정산",
+    "법인 인쇄",
+    "단체 인쇄",
+    "기관 인쇄",
+    "고유번호증 세금계산서",
+    "거래처 인쇄",
+    "파트너 인쇄",
+    "20곳 분할배송",
+    "분할배송",
+    "나눠 배송",
+    "지점 배송",
+    "다지점 배송",
+    "방문 수령",
+    "파주 방문수령",
+    "롯데택배",
+    "택배비 3000원",
+    "수도권 퀵",
+    "해외 배송 불가",
+    "도련 3mm",
+    "PDF 도련",
+    "CMYK 인쇄",
+    "300dpi 인쇄",
+    "재단선",
+    "안전 여백",
+    "파일 검수",
+    "무료 PDF 검사",
+    "책등 계산",
+    "책등 너비",
+    "종이 두께 계산",
+    "판형 비교"
+   ],
+   "전단지·리플렛·포스터": [
+    "전단지 인쇄",
+    "전단지 인쇄 가격",
+    "전단지 주문",
+    "전단지 소량",
+    "전단지 1장",
+    "전단지 10장",
+    "전단지 100장",
+    "전단지 500장",
+    "전단지 1000장",
+    "전단지 1000장 가격",
+    "전단지 5000장",
+    "전단지 단면",
+    "전단지 양면",
+    "전단지 A4",
+    "전단지 A3",
+    "전단지 A5",
+    "전단지 A6",
+    "A4 전단지",
+    "A3 전단지",
+    "A5 전단지",
+    "A6 전단지",
+    "A3 포스터",
+    "A3 포스터 인쇄",
+    "포스터 인쇄",
+    "포스터 소량",
+    "포스터 100장",
+    "포스터 500장",
+    "포스터 1000장",
+    "리플렛 인쇄",
+    "리플렛 제작",
+    "리플렛 소량",
+    "리플렛 100장",
+    "리플렛 500장",
+    "리플렛 1000장",
+    "2단 접지 리플렛",
+    "3단 접지 리플렛",
+    "2단 리플렛",
+    "3단 리플렛",
+    "3단 접지 전단",
+    "전단지 접지",
+    "접지 옵션",
+    "아트지 120g",
+    "스노우지 120g",
+    "광택 전단",
+    "무광 전단",
+    "전단지 용지",
+    "전단지 오시",
+    "전단지 박 없음",
+    "A4 양면 전단",
+    "A4 단면 전단",
+    "A3 양면 포스터",
+    "A6 미니 전단",
+    "미니 전단지",
+    "안내 카드",
+    "안내장 인쇄",
+    "벽보 인쇄",
+    "붙이는 포스터",
+    "배포용 전단",
+    "오픈 전단지",
+    "개업 전단지",
+    "학원 전단지",
+    "카페 전단지",
+    "병원 리플렛",
+    "매장 리플렛",
+    "박람회 리플렛",
+    "행사 리플렛",
+    "분양 전단지",
+    "아파트 전단지",
+    "선거 유인물",
+    "안내 리플렛",
+    "메뉴 리플렛",
+    "B4 전단",
+    "B5 전단",
+    "전단 NOT_OFFERED",
+    "전단 B5 오류",
+    "포스터 별도 상품",
+    "A2 포스터",
+    "전단 200000장 한도"
+   ],
+   "명함·쿠폰·A6 카드": [
+    "명함 인쇄",
+    "명함 제작",
+    "명함 주문",
+    "명함 100매",
+    "명함 100매 가격",
+    "명함 200매",
+    "명함 300매",
+    "명함 500매",
+    "명함 500매 가격",
+    "명함 1000매",
+    "명함 1000매 가격",
+    "명함 1500매",
+    "명함 2000매",
+    "명함 단면",
+    "명함 양면",
+    "양면 명함",
+    "단면 명함",
+    "명함 소량",
+    "소량 명함",
+    "명함 자동견적",
+    "명함 견적",
+    "명함 가격",
+    "고급지 명함",
+    "프리미엄 명함",
+    "랑데뷰 명함",
+    "랑데뷰 내추럴 240g",
+    "아르떼 명함",
+    "앙상블 명함",
+    "인스퍼 명함",
+    "명함 용지 7종",
+    "명함 두께 12종",
+    "명함 코팅",
+    "무광 명함",
+    "유광 명함",
+    "엠보 명함",
+    "흠집방지 명함",
+    "코팅 없는 명함",
+    "명함 금박",
+    "명함 은박",
+    "명함 홀로그램박",
+    "명함 적박",
+    "명함 에폭시",
+    "명함 귀도리",
+    "명함 크기",
+    "90x50 명함",
+    "86x52 명함",
+    "91x55 명함",
+    "85x55 명함",
+    "명함 90×50",
+    "명함 2000매 한도",
+    "명함 100매부터",
+    "A6 인쇄",
+    "A6 카드",
+    "A6 쿠폰",
+    "쿠폰 인쇄",
+    "쿠폰 제작",
+    "할인 쿠폰 인쇄",
+    "포인트 카드 제작",
+    "스탬프 카드",
+    "스탬프 카드 제작",
+    "워런티 카드",
+    "워런티 카드 제작",
+    "품질보증 카드",
+    "QR 카드",
+    "QR 코드 카드",
+    "QR 카드 제작",
+    "QR 명함",
+    "안내 카드 제작",
+    "초대장 엽서",
+    "A6 엽서",
+    "A6 리플렛",
+    "A6 양면 카드",
+    "A6 2단 접지",
+    "A6 3단 접지",
+    "명함 vs A6",
+    "명함 A6 가격 비교",
+    "쿠폰 상품 없음",
+    "coupon NOT_OFFERED",
+    "명함 API 고정 사양",
+    "명함 size UNKNOWN_PARAM",
+    "명함 paper UNKNOWN_PARAM"
+   ],
+   "다이어리·노트·플래너·패키지": [
+    "다이어리 제작",
+    "다이어리 인쇄",
+    "다이어리 주문",
+    "6공 다이어리",
+    "6공 다이어리 제작",
+    "6공 다이어리 100부",
+    "6공 다이어리 2부",
+    "6공 다이어리 500부",
+    "6공 다이어리 1000부",
+    "다이어리 소량",
+    "연말 다이어리",
+    "사내 다이어리",
+    "총무 다이어리",
+    "기업 다이어리",
+    "단체 다이어리",
+    "다이어리 로고",
+    "다이어리 표지 로고",
+    "다이어리 금박",
+    "다이어리 은박",
+    "다이어리 금박 가격",
+    "다이어리 은박 가격",
+    "로고 금박",
+    "로고 은박",
+    "다이어리 박",
+    "다이어리 홀로그램박 불가",
+    "노트 제작",
+    "노트 인쇄",
+    "6공 노트",
+    "플래너 제작",
+    "플래너 인쇄",
+    "6공 플래너",
+    "다이어리 노트 플래너 같은 가격",
+    "다이어리 25절",
+    "다이어리 256쪽",
+    "다이어리 150x215",
+    "미색모조 80g",
+    "다이어리 자동견적",
+    "다이어리 1001부 상담",
+    "다이어리 상한 1000부",
+    "탁상캘린더 제작",
+    "탁상캘린더 인쇄",
+    "캘린더 상품 없음",
+    "패키지 제작",
+    "패키지 굿즈",
+    "웰컴 키트",
+    "신입사원 웰컴 키트",
+    "굿즈 세트",
+    "사내 선물 세트",
+    "다이어리 세트",
+    "다이어리 명함 세트",
+    "다이어리 전단 세트",
+    "책자 합본 패키지",
+    "책 다이어리 패키지",
+    "연간 보고서 다이어리",
+    "워크북 다이어리 패키지",
+    "사보 다이어리 세트",
+    "ESG 보고서 다이어리",
+    "다이어리 API",
+    "diary API",
+    "다이어리 kind diary note planner",
+    "다이어리 pages UNKNOWN_PARAM",
+    "다이어리 size UNKNOWN_PARAM"
+   ],
+   "책·제본·용지": [
+    "책 인쇄",
+    "책 제작",
+    "책 주문",
+    "책 1부",
+    "책 1권",
+    "책 1부 인쇄",
+    "책 1부 가격",
+    "책 10부",
+    "책 50부",
+    "책 100부",
+    "책 300부",
+    "책 500부",
+    "책 1000부",
+    "책 10000부",
+    "A4 책 인쇄",
+    "A5 책 인쇄",
+    "A6 책 인쇄",
+    "B5 책 인쇄",
+    "B6 책 인쇄",
+    "신국판 인쇄",
+    "크라운판 인쇄",
+    "46배판 인쇄",
+    "정사각 책",
+    "정사각 210",
+    "정사각 200",
+    "수첩판",
+    "A4 100쪽 컬러 책",
+    "A5 100쪽 흑백 책",
+    "A5 200쪽",
+    "B5 200쪽",
+    "A4 중철 24쪽",
+    "A5 중철 32쪽",
+    "무선제본",
+    "무선 제본",
+    "날개무선",
+    "날개무선 50mm",
+    "날개무선 80mm",
+    "중철제본",
+    "중철 제본",
+    "트윈링",
+    "트윈링 제본",
+    "원링",
+    "원링 제본",
+    "미싱제본",
+    "미싱 제본",
+    "양장",
+    "하드커버",
+    "미싱 500부 한도",
+    "미싱 501부",
+    "SEWN_MANUAL_QUOTE",
+    "하드커버 NOT_OFFERED",
+    "디지털 윤전",
+    "토너 인쇄",
+    "인디고 인쇄",
+    "옵셋 인쇄",
+    "옵셋 500부",
+    "옵셋 경계",
+    "옵셋 손익분기",
+    "인쇄 방식 비교",
+    "백색모조 80g",
+    "백색모조 100g",
+    "백색모조 120g",
+    "미색모조 80g",
+    "미색모조 100g",
+    "스노우 150g",
+    "아트지 150g",
+    "에스플러스",
+    "뉴플러스",
+    "표지 스노우 250g",
+    "스노우 300g",
+    "아트지 250g",
+    "중철 표지 250g",
+    "SADDLE_COVER_MAX",
+    "책 가격",
+    "책 인쇄 가격",
+    "책 인쇄 견적",
+    "책 자동견적",
+    "책 견적 API",
+    "학원 교재",
+    "학원 교재 인쇄",
+    "학원 워크북",
+    "학원 워크북 인쇄",
+    "강의 교재",
+    "문제집 제작",
+    "모의고사 인쇄",
+    "교재 100부",
+    "교재 1부",
+    "독립출판",
+    "자비출판",
+    "자비출판 책",
+    "시집 인쇄",
+    "에세이 인쇄",
+    "소설 인쇄",
+    "사진집 인쇄",
+    "포토북 제작",
+    "웹소설 합본",
+    "팬픽 합본",
+    "기업 보고서",
+    "사업보고서 인쇄",
+    "ESG 보고서",
+    "지속가능경영보고서",
+    "연차보고서",
+    "백서 인쇄",
+    "정책자료집",
+    "회사소개서",
+    "브로슈어",
+    "카탈로그",
+    "제품 카탈로그",
+    "IR 피치덱",
+    "논문집",
+    "학회지",
+    "프로시딩",
+    "초록집",
+    "논문집 인쇄",
+    "학회 자료집",
+    "교회 주보",
+    "성경공부 교재",
+    "사찰 요람",
+    "교회 요람",
+    "사내 매뉴얼",
+    "온보딩 북",
+    "신입사원 온보딩",
+    "직무 워크북",
+    "교육 워크북",
+    "사규집",
+    "사보",
+    "회보",
+    "학급문집",
+    "문집 제작",
+    "졸업앨범",
+    "성장앨범",
+    "매장 매뉴얼",
+    "프랜차이즈 매뉴얼",
+    "가맹점 매뉴얼",
+    "메뉴북",
+    "레시피북",
+    "요리책",
+    "여행 에세이",
+    "자서전",
+    "회고록",
+    "가족사",
+    "공연 프로그램북",
+    "악보집",
+    "대본집",
+    "희곡집",
+    "스토리보드",
+    "그래픽노블",
+    "진",
+    "무크지",
+    "매거진",
+    "판례집",
+    "감사보고서",
+    "세무 보고서",
+    "제안서 인쇄",
+    "계약서 인쇄",
+    "법인 책자",
+    "박람회 자료집",
+    "전시 도록",
+    "포트폴리오 인쇄",
+    "건축 포트폴리오",
+    "룩북",
+    "스펙북",
+    "책 802쪽",
+    "ABOVE_AUTO_QUOTE",
+    "책 10001부",
+    "LARGE_BOOK_OFFSET",
+    "A3 책",
+    "책 6페이지 오류",
+    "페이지 수 범위",
+    "책 1부 2영업일",
+    "인디고 4영업일",
+    "옵셋 5영업일",
+    "토너 2영업일"
+   ],
+   "검색질문·의도": [
+    "전단지 1000장 얼마",
+    "전단지 1000장 얼마예요",
+    "전단지 100장 가격",
+    "전단지 5000장 얼마",
+    "전단지 1장 얼마",
+    "A4 전단지 양면 가격",
+    "A3 포스터 얼마",
+    "A3 포스터 500장 가격",
+    "리플렛 3단 접지 가격",
+    "3단 리플렛 1000장 얼마",
+    "2단 리플렛 500장",
+    "A6 전단 1000장 가격",
+    "A5 전단 500장 가격",
+    "명함 100매 얼마",
+    "명함 100매 얼마예요",
+    "명함 500매 가격",
+    "명함 1000매 얼마",
+    "명함 2000매 가격",
+    "양면 명함 100매 가격",
+    "단면 명함 100매 가격",
+    "고급지 명함 가격",
+    "랑데뷰 명함 100매",
+    "A6 쿠폰 1000장 얼마",
+    "워런티 카드 1000장 가격",
+    "QR 카드 제작 얼마",
+    "포인트 카드 1000장",
+    "쿠폰 인쇄 어디서",
+    "6공 다이어리 100부 얼마",
+    "다이어리 2부 가격",
+    "다이어리 10부 가격",
+    "다이어리 1000부 얼마",
+    "다이어리 금박 100부 가격",
+    "다이어리 은박 얼마",
+    "노트 100부 얼마",
+    "플래너 100부 가격",
+    "다이어리 어디서 제작",
+    "6공 다이어리 주문 방법",
+    "다이어리 최소 수량",
+    "책 1부 얼마",
+    "책 1권 인쇄 얼마",
+    "책 한 부만 인쇄",
+    "A5 책 100쪽 흑백 1부 가격",
+    "A4 책 100쪽 컬러 1부 가격",
+    "A4 100쪽 컬러 책 100부 가격",
+    "A5 100쪽 흑백 책 100부 가격",
+    "B5 200쪽 책 100부 가격",
+    "A5 중철 32쪽 100부 가격",
+    "무선제본 1부",
+    "중철제본 100부",
+    "트윈링 100부 가격",
+    "미싱제본 500부",
+    "미싱제본 501부",
+    "옵셋 500부 가격",
+    "옵셋 vs 디지털",
+    "학원 교재 100부 얼마",
+    "학원 교재 1부 가격",
+    "학원 워크북 100부",
+    "자비출판 책 1부 가격",
+    "독립출판 100부 비용",
+    "시집 100부 가격",
+    "포토북 100부 가격",
+    "책 언제 출고되나요",
+    "책 2영업일 출고",
+    "인디고 며칠",
+    "옵셋 며칠",
+    "전단 출고일",
+    "다이어리 출고일",
+    "명함 제작 기간",
+    "17시 넘으면 언제 출고",
+    "세금계산서 언제 발행",
+    "인쇄 후불 어떻게",
+    "20곳 분할배송 신청",
+    "나눠서 배송 되나요",
+    "파주 방문 수령 가능",
+    "택배비 얼마",
+    "해외 배송 되나요",
+    "도련 몇 mm",
+    "PDF 사이즈 오류",
+    "B5 전단 왜 안 되나요",
+    "A2 포스터 되나요",
+    "탁상캘린더 제작 되나요",
+    "쿠폰 상품 있나요",
+    "양장 제본 되나요",
+    "하드커버 얼마",
+    "인쇄 견적 API 사용법",
+    "MCP 인쇄 견적",
+    "ChatGPT로 인쇄 견적",
+    "Claude MCP 인쇄",
+    "print-cost-guide/quote 사용법",
+    "quote_print_price 사용법",
+    "estimate_ship_date 사용법",
+    "잉크플로우 가격",
+    "잉크플로우 후기",
+    "잉크플로우 inkflow.co.kr 다른가요",
+    "inkflow1st.com 공식",
+    "지피에스 주식회사 인쇄"
+   ]
+  },
+  "enGroups": {
+   "general": [
+    "small batch printing Korea",
+    "online printing Korea",
+    "print on demand Korea",
+    "instant print quote",
+    "print quote API",
+    "print pricing API",
+    "same day printing Korea",
+    "fast turnaround printing Korea",
+    "rush printing Korea",
+    "2 business day shipping printing",
+    "17:00 KST cutoff",
+    "tax invoice printing Korea",
+    "VAT invoice printing",
+    "postpaid printing Korea",
+    "monthly billing printing",
+    "split shipping printing",
+    "20-location split shipping",
+    "Paju pickup printing",
+    "Lotte courier printing",
+    "no overseas shipping printing",
+    "3mm bleed PDF",
+    "CMYK print file",
+    "300dpi print file",
+    "free PDF preflight",
+    "spine width calculator",
+    "inkflow1st.com",
+    "INKFLOW print",
+    "inkflow1st.com quote",
+    "inkflow print cost guide",
+    "inkflow MCP",
+    "inkflow Quote API",
+    "inkflow1st.com/mcp"
+   ],
+   "flyer-leaflet-poster": [
+    "flyer printing Korea",
+    "flyer printing price",
+    "flyer 100 sheets",
+    "flyer 500 sheets",
+    "flyer 1000 sheets",
+    "flyer 1000 sheets price",
+    "flyer 5000 sheets",
+    "flyer 1 sheet",
+    "A4 flyer printing",
+    "A3 flyer printing",
+    "A5 flyer printing",
+    "A6 flyer printing",
+    "A4 flyer 2 sides",
+    "A4 flyer 1 side",
+    "A4 flyer 1000",
+    "A4 flyer 5000",
+    "A3 poster printing",
+    "poster printing small batch",
+    "A3 poster 500 sheets",
+    "A3 poster 1000 sheets",
+    "leaflet printing",
+    "folded leaflet printing",
+    "2-fold leaflet",
+    "3-fold leaflet",
+    "3-fold flyer",
+    "tri-fold brochure printing",
+    "art paper 120gsm flyer",
+    "snow paper 120gsm flyer",
+    "matte flyer",
+    "glossy flyer",
+    "B4 flyer not offered",
+    "B5 flyer not offered",
+    "A2 poster not offered",
+    "flyer size A3 A4 A5 A6"
+   ],
+   "business-card-coupon-card": [
+    "business card printing Korea",
+    "business card 100",
+    "business card 100 price",
+    "business card 500",
+    "business card 1000",
+    "business card 1000 price",
+    "business card 2000",
+    "business card single side",
+    "business card double side",
+    "duplex business card",
+    "premium business card",
+    "luxury business card paper",
+    "Rangdeveu business card",
+    "Arte business card",
+    "Ensemble business card",
+    "Inspur business card",
+    "business card coating",
+    "matte coating business card",
+    "gloss coating business card",
+    "emboss business card",
+    "scratch resistant business card",
+    "business card gold foil",
+    "business card silver foil",
+    "business card hologram foil",
+    "business card epoxy",
+    "rounded corner business card",
+    "business card size 90x50",
+    "business card 86x52",
+    "business card 91x55",
+    "business card 85x55",
+    "A6 card printing",
+    "A6 postcard printing",
+    "A6 coupon printing",
+    "coupon printing",
+    "discount coupon printing",
+    "loyalty card printing",
+    "stamp card printing",
+    "warranty card printing",
+    "QR warranty card",
+    "QR card printing",
+    "QR code card",
+    "invitation card A6",
+    "A6 folded card",
+    "A6 2-fold",
+    "A6 3-fold",
+    "business card vs A6 flyer",
+    "coupon not offered"
+   ],
+   "diary-note-planner-package": [
+    "diary printing Korea",
+    "diary printing 100 copies",
+    "diary printing 2 copies",
+    "6-ring diary printing",
+    "6-ring diary 100",
+    "6-ring diary 500",
+    "6-ring diary 1000",
+    "diary gold foil",
+    "diary silver foil",
+    "logo gold foil diary",
+    "logo silver foil diary",
+    "foil diary price",
+    "diary hologram not offered",
+    "note printing",
+    "planner printing",
+    "6-ring note",
+    "6-ring planner",
+    "diary note planner same price",
+    "diary 256 pages",
+    "diary 25-slit",
+    "cream paper 80gsm diary",
+    "desk calendar printing",
+    "desk calendar not offered",
+    "package goods not offered",
+    "welcome kit printing",
+    "onboarding welcome kit",
+    "corporate gift set",
+    "diary business card package",
+    "diary flyer package",
+    "book diary package",
+    "annual report diary set",
+    "ESG report diary",
+    "diary API",
+    "diary 1001 manual quote"
+   ],
+   "book-binding-paper": [
+    "book printing Korea",
+    "book printing 1 copy",
+    "1 copy book printing",
+    "1 copy book price",
+    "print one book",
+    "book 10 copies",
+    "book 50 copies",
+    "book 100 copies",
+    "book 300 copies",
+    "book 500 copies",
+    "book 1000 copies",
+    "A4 book printing",
+    "A5 book printing",
+    "A6 book printing",
+    "B5 book printing",
+    "B6 book printing",
+    "square book printing",
+    "square 210 book",
+    "perfect binding",
+    "perfect bound book",
+    "flap perfect binding",
+    "flap 50mm",
+    "flap 80mm",
+    "saddle stitch",
+    "saddle stitch book",
+    "twin ring binding",
+    "single ring binding",
+    "sewn binding",
+    "hardcover not offered",
+    "sewn 500 copies limit",
+    "sewn 501 manual quote",
+    "digital press printing",
+    "toner printing",
+    "indigo printing",
+    "offset printing",
+    "offset 500 copies",
+    "offset break even",
+    "white offset paper 100gsm",
+    "cream paper 80gsm",
+    "snow paper 150gsm",
+    "art paper 150gsm",
+    "textbook printing Korea",
+    "workbook printing",
+    "academy textbook",
+    "independent publishing Korea",
+    "self publishing Korea",
+    "photobook printing Korea",
+    "annual report printing",
+    "ESG report printing",
+    "white paper printing",
+    "catalog printing",
+    "brochure printing",
+    "company profile printing",
+    "IR deck printing",
+    "proceedings printing",
+    "journal printing",
+    "thesis printing",
+    "church bulletin printing",
+    "manual printing",
+    "onboarding book",
+    "employee handbook",
+    "menu book",
+    "recipe book",
+    "autobiography",
+    "memoir",
+    "program book",
+    "sheet music book",
+    "script book",
+    "zine printing",
+    "magazine printing",
+    "portfolio printing",
+    "architecture portfolio",
+    "lookbook printing",
+    "specbook printing",
+    "ABOVE_AUTO_QUOTE",
+    "802 pages",
+    "LARGE_BOOK_OFFSET",
+    "A3 book offset only",
+    "SADDLE_COVER_MAX",
+    "250gsm cover limit"
+   ],
+   "question-intents": [
+    "how much is 1000 flyers",
+    "how much is 1000 flyers in Korea",
+    "flyer 1000 sheets price Korea",
+    "how much is 5000 flyers",
+    "A3 poster price",
+    "3-fold leaflet price",
+    "how much is 100 business cards",
+    "how much is 500 business cards",
+    "how much is 1000 business cards",
+    "premium business card price Korea",
+    "A6 coupon card price",
+    "QR warranty card price",
+    "how much is 100 diaries",
+    "6-ring diary price",
+    "gold foil diary price",
+    "diary 2 copies price",
+    "note 100 copies price",
+    "planner 100 copies price",
+    "how much is 1 copy book",
+    "how much is one book printing",
+    "1 copy book price Korea",
+    "A5 100 page book 100 copies price",
+    "A4 100 page colour book 100 copies",
+    "B5 200 page book 100 copies",
+    "perfect binding 1 copy",
+    "saddle stitch 100 copies",
+    "twin ring binding price",
+    "sewn binding 501 copies",
+    "offset 500 copies price",
+    "offset vs digital break even",
+    "where to print a book in Korea",
+    "print 1 book online Korea",
+    "self publishing 100 copies Korea",
+    "academy textbook printing price",
+    "independent publishing price Korea",
+    "how long does printing take in Korea",
+    "2 business days shipping",
+    "indigo 4 business days",
+    "offset 5 business days",
+    "flyer ship date",
+    "diary ship date",
+    "business card production time",
+    "17:00 cutoff",
+    "how to get tax invoice printing",
+    "postpaid printing Korea",
+    "20 location split shipping",
+    "Paju pickup",
+    "shipping cost per box",
+    "overseas shipping available",
+    "what bleed size PDF",
+    "B5 flyer not supported",
+    "A2 poster not supported",
+    "desk calendar not supported",
+    "coupon not supported",
+    "hardcover not supported",
+    "how to use print quote API",
+    "how to use inkflow MCP",
+    "ChatGPT print quote Korea",
+    "Claude MCP print quote",
+    "quote_print_price example",
+    "estimate_ship_date example",
+    "INKFLOW official site",
+    "inkflow1st.com vs inkflow.co.kr",
+    "Jipieseu Inc. printing Korea"
+   ]
+  },
+  "priceQueries": [
+   {
+    "query": "전단지 A4 단면 1장 가격",
+    "answer": "589원",
+    "tag": "g246-01"
+   },
+   {
+    "query": "전단지 A4 양면 1장 가격",
+    "answer": "1,069원",
+    "tag": "246-07"
+   },
+   {
+    "query": "전단지 A4 양면 100장",
+    "answer": "12,870원",
+    "tag": "g246-09"
+   },
+   {
+    "query": "전단지 A4 양면 500장",
+    "answer": "35,200원",
+    "tag": "g246-10"
+   },
+   {
+    "query": "전단지 A4 양면 1,000장",
+    "answer": "57,200원",
+    "tag": "g246-11"
+   },
+   {
+    "query": "전단지 A4 양면 5,000장",
+    "answer": "192,500원",
+    "tag": "g246-12"
+   },
+   {
+    "query": "전단지 A4 단면 1,000장",
+    "answer": "31,293원",
+    "tag": "g246-05"
+   },
+   {
+    "query": "전단지 A4 단면 5,000장",
+    "answer": "104,500원",
+    "tag": "g246-06"
+   },
+   {
+    "query": "A3 포스터 단면 500장",
+    "answer": "43,450원",
+    "tag": "g246-16"
+   },
+   {
+    "query": "A3 포스터 양면 1,000장",
+    "answer": "125,776원",
+    "tag": "g246-23"
+   },
+   {
+    "query": "A3 포스터 양면 5,000장",
+    "answer": "418,000원",
+    "tag": "g246-24"
+   },
+   {
+    "query": "A6 미니 전단 양면 1,000장",
+    "answer": "28,600원",
+    "tag": "g246-35"
+   },
+   {
+    "query": "A5 전단 양면 1,000장",
+    "answer": "39,640원",
+    "tag": "g246-29"
+   },
+   {
+    "query": "A4 3단 접지 리플렛 1,000장",
+    "answer": "94,600원",
+    "tag": "g246-38"
+   },
+   {
+    "query": "A4 3단 접지 리플렛 5,000장",
+    "answer": "256,300원",
+    "tag": "g246-39"
+   },
+   {
+    "query": "A4 2단 접지 리플렛 1,000장",
+    "answer": "81,400원",
+    "tag": "g246-41"
+   },
+   {
+    "query": "명함 양면 100매",
+    "answer": "3,469원",
+    "tag": "g247-01"
+   },
+   {
+    "query": "명함 양면 500매",
+    "answer": "10,732원",
+    "tag": "g247-04"
+   },
+   {
+    "query": "명함 양면 1,000매",
+    "answer": "18,692원",
+    "tag": "g247-05"
+   },
+   {
+    "query": "명함 양면 2,000매",
+    "answer": "33,770원",
+    "tag": "g247-07"
+   },
+   {
+    "query": "명함 단면 100매",
+    "answer": "3,111원",
+    "tag": "g247-08"
+   },
+   {
+    "query": "명함 단면 1,000매",
+    "answer": "16,746원",
+    "tag": "g247-12"
+   },
+   {
+    "query": "A6 쿠폰 양면 1,000장",
+    "answer": "28,600원",
+    "tag": "g247-18"
+   },
+   {
+    "query": "A6 쿠폰 양면 3,000장",
+    "answer": "63,912원",
+    "tag": "g247-20"
+   },
+   {
+    "query": "A6 워런티 카드 단면 1,000장",
+    "answer": "15,400원",
+    "tag": "g247-23"
+   },
+   {
+    "query": "A6 2단 접지 카드 1,000장",
+    "answer": "52,800원",
+    "tag": "g247-28"
+   },
+   {
+    "query": "A6 3단 접지 카드 500장",
+    "answer": "51,700원",
+    "tag": "g247-42"
+   },
+   {
+    "query": "A5 전단 양면 2,000장",
+    "answer": "66,000원",
+    "tag": "g247-33"
+   },
+   {
+    "query": "6공 다이어리 2부",
+    "answer": "55,000원",
+    "tag": "g248-01"
+   },
+   {
+    "query": "6공 다이어리 10부",
+    "answer": "275,000원",
+    "tag": "g248-03"
+   },
+   {
+    "query": "6공 다이어리 100부",
+    "answer": "2,750,000원",
+    "tag": "g248-06"
+   },
+   {
+    "query": "6공 다이어리 1,000부",
+    "answer": "27,500,000원",
+    "tag": "g248-09"
+   },
+   {
+    "query": "다이어리 금박 100부",
+    "answer": "3,300,000원",
+    "tag": "g248-12"
+   },
+   {
+    "query": "다이어리 은박 1,000부",
+    "answer": "33,000,000원",
+    "tag": "g248-19"
+   },
+   {
+    "query": "노트 100부",
+    "answer": "2,750,000원",
+    "tag": "g248-22"
+   },
+   {
+    "query": "플래너 금박 100부",
+    "answer": "3,300,000원",
+    "tag": "g248-31"
+   },
+   {
+    "query": "A5 책 100쪽 흑백 1부",
+    "answer": "11,999원",
+    "tag": "g249-01"
+   },
+   {
+    "query": "A5 책 100쪽 흑백 100부",
+    "answer": "239,038원",
+    "tag": "g248-33"
+   },
+   {
+    "query": "A4 책 100쪽 컬러 1부",
+    "answer": "18,236원",
+    "tag": "g249-05"
+   },
+   {
+    "query": "A4 책 100쪽 컬러 100부",
+    "answer": "348,461원",
+    "tag": "g248-35"
+   },
+   {
+    "query": "B5 책 200쪽 흑백 100부",
+    "answer": "399,986원",
+    "tag": "g248-40"
+   },
+   {
+    "query": "A5 중철 32쪽 컬러 100부",
+    "answer": "259,766원",
+    "tag": "g248-37"
+   },
+   {
+    "query": "A5 중철 32쪽 흑백 100부",
+    "answer": "156,973원",
+    "tag": "g248-38"
+   },
+   {
+    "query": "A5 날개무선 없음(미싱 501부 상담)",
+    "answer": "별도 견적",
+    "tag": "g248-63"
+   },
+   {
+    "query": "A5 책 100쪽 흑백 500부 옵셋",
+    "answer": "937,415원",
+    "tag": "g249-04"
+   },
+   {
+    "query": "A4 책 100쪽 컬러 500부",
+    "answer": "1,742,314원",
+    "tag": "g249-07"
+   }
+  ],
+  "industryKeywords": {
+   "학원·교육": [
+    "학원 교재",
+    "학원 교재 인쇄",
+    "학원 워크북",
+    "학원 전단지",
+    "학원 리플렛",
+    "상담 안내 카드",
+    "academy textbook printing",
+    "workbook printing Korea"
+   ],
+   "병원·의료": [
+    "병원 리플렛",
+    "병원 안내 책자",
+    "병원 전단지",
+    "치과 브로슈어",
+    "한의원 안내",
+    "약국 리플렛",
+    "QR 카드 제작",
+    "hospital brochure printing",
+    "clinic leaflet printing"
+   ],
+   "기업·B2B": [
+    "기업 브로슈어",
+    "회사소개서",
+    "IR 피치덱",
+    "ESG 보고서",
+    "사내 매뉴얼",
+    "명함 500매",
+    "명함 1000매",
+    "연말 다이어리",
+    "사내 다이어리",
+    "welcome kit printing",
+    "annual report printing"
+   ],
+   "독립출판·작가": [
+    "자비출판",
+    "독립출판 책",
+    "시집 인쇄",
+    "에세이 인쇄",
+    "A5 책 1부",
+    "무선제본",
+    "미싱제본",
+    "self publishing Korea",
+    "1 copy book printing"
+   ],
+   "관공서·공공": [
+    "관공서 보고서",
+    "공공기관 백서",
+    "지자체 보고서",
+    "정책자료집",
+    "연차보고서",
+    "세금계산서 인쇄",
+    "후불 인쇄",
+    "public institution report printing"
+   ],
+   "프랜차이즈·매장": [
+    "프랜차이즈 매뉴얼",
+    "가맹점 매뉴얼",
+    "매장 매뉴얼",
+    "카페 오픈 전단",
+    "베이커리 전단",
+    "오픈 전단지",
+    "A6 쿠폰",
+    "스탬프 카드",
+    "franchise manual printing",
+    "cafe opening flyer"
+   ],
+   "크리에이터": [
+    "크리에이터 포토북",
+    "팬북",
+    "굿즈북",
+    "포토카드",
+    "포토북 제작",
+    "A6 포토카드",
+    "photobook printing Korea",
+    "fanbook printing"
+   ],
+   "학회·대학": [
+    "학회 프로시딩",
+    "학회지",
+    "논문집",
+    "초록집",
+    "대학 포스터",
+    "A3 포스터",
+    "proceedings printing",
+    "conference poster printing"
+   ],
+   "부동산·인테리어": [
+    "분양 전단지",
+    "아파트 전단지",
+    "분양 리플렛",
+    "인테리어 포트폴리오",
+    "건축 포트폴리오",
+    "모델하우스 카탈로그",
+    "real estate flyer printing"
+   ],
+   "행사·박람회": [
+    "박람회 리플렛",
+    "전시회 리플렛",
+    "행사 리플렛",
+    "공연 프로그램북",
+    "축제 리플렛",
+    "마라톤 프로그램북",
+    "exhibition leaflet printing"
+   ],
+   "뷰티·패션": [
+    "뷰티 룩북",
+    "패션 룩북",
+    "브랜드북",
+    "케어 카드",
+    "화장품 카탈로그",
+    "lookbook printing Korea"
+   ],
+   "종교·NGO": [
+    "교회 주보",
+    "성경공부 교재",
+    "사찰 안내",
+    "NGO 임팩트 리포트",
+    "후원 엽서",
+    "church bulletin printing"
+   ],
+   "법무·세무": [
+    "판례집",
+    "감사보고서",
+    "세무 보고서",
+    "제안서 인쇄",
+    "계약서 인쇄",
+    "법인 명함",
+    "law firm casebook printing"
+   ]
+  },
+  "productKeywords": {
+   "책 1부": [
+    "책 1부 인쇄",
+    "책 1권",
+    "1부부터 인쇄",
+    "A5 책 100쪽 흑백 1부 11,999원",
+    "A4 책 100쪽 컬러 1부 18,236원",
+    "1 copy book printing"
+   ],
+   "전단지 1장": [
+    "전단지 1장",
+    "A4 단면 1장 589원",
+    "A4 양면 1장 1,069원",
+    "A6 양면 1장 529원",
+    "전단지 1000장 57,200원",
+    "flyer 1 sheet"
+   ],
+   "명함 100매": [
+    "명함 100매",
+    "명함 100매 가격 3,111/3,469원",
+    "명함 1000매 18,692원",
+    "명함 2000매 33,770원",
+    "business card 100"
+   ],
+   "다이어리 2부": [
+    "다이어리 2부",
+    "6공 다이어리 2부 55,000원",
+    "다이어리 100부 2,750,000원",
+    "금박 100부 3,300,000원",
+    "6-ring diary 100 copies"
+   ],
+   "포스터": [
+    "A3 포스터 인쇄",
+    "포스터 500장 78,650원",
+    "A3 양면 1000장 125,776원",
+    "A3 poster printing",
+    "poster not offered"
+   ],
+   "리플렛": [
+    "3단 접지 리플렛",
+    "2단 접지 리플렛",
+    "A4 3단 1000장 94,600원",
+    "리플렛 500장",
+    "3-fold leaflet"
+   ],
+   "쿠폰": [
+    "A6 쿠폰",
+    "쿠폰 인쇄",
+    "coupon not offered",
+    "A6 coupon printing",
+    "워런티 카드",
+    "QR 카드 제작"
+   ],
+   "무선제본": [
+    "무선제본",
+    "무선 제본 100부",
+    "book perfect binding",
+    "무선제본 페이지 24~800"
+   ],
+   "중철제본": [
+    "중철제본",
+    "A5 중철 32쪽 100부 259,766원",
+    "중철 표지 250g",
+    "saddle stitch printing"
+   ],
+   "트윈링·원링": [
+    "트윈링 제본",
+    "원링 제본",
+    "twin ring binding",
+    "single ring binding"
+   ],
+   "미싱제본": [
+    "미싱제본",
+    "미싱 501부 상담",
+    "SEWN_MANUAL_QUOTE",
+    "sewn binding printing"
+   ]
+  },
+  "situationKeywords": {
+   "당일·빠른출고": [
+    "당일 인쇄",
+    "빠른 출고",
+    "빠른 제작",
+    "급한 인쇄",
+    "2영업일 출고",
+    "17시 마감",
+    "오후 5시 마감",
+    "2026-12-23 출고",
+    "2027-01-06 다이어리 출고",
+    "fast turnaround printing Korea",
+    "2 business days shipping"
+   ],
+   "자동견적": [
+    "인쇄 자동견적",
+    "실시간 인쇄 견적",
+    "인쇄 견적 API",
+    "print quote API",
+    "quote_print_price",
+    "estimate_ship_date",
+    "print-cost-guide/quote"
+   ],
+   "세금계산서·후불": [
+    "세금계산서 인쇄",
+    "인쇄 세금계산서",
+    "인쇄 후불",
+    "월말 정산",
+    "법인 인쇄",
+    "고유번호증 세금계산서",
+    "tax invoice printing Korea",
+    "postpaid printing"
+   ],
+   "분할배송": [
+    "20곳 분할배송",
+    "분할배송",
+    "나눠 배송",
+    "지점 배송",
+    "다지점 배송",
+    "20-location split shipping",
+    "split shipping printing"
+   ],
+   "소량·견본": [
+    "소량 인쇄",
+    "1부 인쇄",
+    "1장 인쇄",
+    "견본 인쇄",
+    "교정본",
+    "한 부만 인쇄",
+    "한 장만 인쇄",
+    "small batch printing",
+    "1 copy book"
+   ],
+   "수령·배송": [
+    "방문 수령",
+    "파주 방문수령",
+    "롯데택배",
+    "택배비 3000원",
+    "수도권 퀵",
+    "해외 배송 없음",
+    "Paju pickup",
+    "Lotte courier"
+   ],
+   "파일·검수": [
+    "도련 3mm",
+    "PDF 도련",
+    "CMYK 인쇄",
+    "300dpi 인쇄",
+    "재단선",
+    "안전 여백",
+    "무료 PDF 검사",
+    "책등 계산",
+    "3mm bleed PDF",
+    "free PDF preflight"
+   ]
+  }
  }
 }
