@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 06:02 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 06:33 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -6914,6 +6914,166 @@
       "question": "235편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
       "answer": "45차 확장으로 가이드 235편(1~235번)·FAQ 906문항·230개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 06:11 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다(레지스트리 이름 com.inkflow1st/print-quote 1.0.0). 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
       "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/235-inkflow-235-guides-and-906-faq-230-topics-hub.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "interior236-specbook-prices",
+      "category": "인테리어·건축·부동산·분양 스펙북·포트폴리오·사업설명회 카탈로그·전단지·명함 실전 인쇄",
+      "question": "인테리어·건축 스펙북 A4·A5 무선 가격과 1부 교정본은?",
+      "answer": "2026-12-19 06:43 KST 실측(부가세 포함·배송비 별도): A4 무선 백색모조 100g 컬러는 100쪽 30부 112,208원·100부 348,461원·300부 1,045,388원·500부 1,742,314원(디지털 윤전 최저; 옵셋 2,198,001원보다 20.7% 낮음), 200쪽 컬러 100부 547,282원, 100쪽 흑백 100부 258,345원, 200쪽 흑백 100부 399,986원입니다. A5 100쪽 컬러 100부 토너 304,388원(디지털 윤전 323,703원), A5 200쪽 컬러 100부 522,526원, A4 100쪽 컬러 1부 교정본은 18,236원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/236-interior-architecture-realestate-specbook-brochure-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:43 KST"
+    },
+    {
+      "id": "interior236-premium-square",
+      "category": "인테리어·건축·부동산·분양 스펙북·포트폴리오·사업설명회 카탈로그·전단지·명함 실전 인쇄",
+      "question": "아트지 150g·스노우 150g 고급 스펙북과 정사각·크라운판·46배판 가격은?",
+      "answer": "2026-12-19 06:43~06:44 KST 실측: A4 100쪽 컬러 100부 아트지 150g 토너 652,416원·인디고 1,059,010원(디지털 윤전 CHECKING)이며 스노우 150g도 같은 금액입니다. 미색모조 80g은 316,367원(-9.2%), A5 100쪽 아트지 150g은 30부 114,385원·100부 토너 355,322원, B5 100쪽 아트지 150g 100부는 토너 652,416원(인디고 747,401원)입니다. 정사각(210)·정사각(200) 100쪽 컬러 스노우 150g 100부는 둘 다 토너 642,750원·30부 207,246원, 크라운판(176×248mm) 100쪽 컬러 100부는 디지털 윤전 323,703원(A4보다 7.1% 낮음), 46배판(188×257mm)은 348,461원(A4와 동일, 인디고 FINISH_NOT_SUPPORTED)입니다. 표지 아트지 250g로 바꾼 A4 100쪽 100부도 348,461원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/236-interior-architecture-realestate-specbook-brochure-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:43~06:44 KST"
+    },
+    {
+      "id": "interior236-flap-sewn-saddle",
+      "category": "인테리어·건축·부동산·분양 스펙북·포트폴리오·사업설명회 카탈로그·전단지·명함 실전 인쇄",
+      "question": "날개무선·미싱·중철 사업설명회 카탈로그·트윈링 가격과 오류는?",
+      "answer": "2026-12-19 06:44~06:45 KST 실측: A4 날개무선 80mm 100쪽 컬러 100부 디지털 윤전 481,902원(토너 707,027원, 인디고 BINDING_NOT_SUPPORTED; 무선 348,461원보다 38.3% 높음), A5 날개무선 80mm 100쪽 100부 토너 387,124원입니다. A5 미싱 100쪽 스노우 150g 100부 토너 575,322원, A4 미싱 872,416원입니다. A4 중철 아트지 150g 100부는 16쪽 284,494원·24쪽 365,959원·32쪽 447,425원, A5 24쪽 353,207원(토너 최저, 디지털 윤전 CHECKING)입니다. A4 트윈링 100쪽 컬러 100부 384,117원, A4 원링 384,117원입니다. 오류: 중철 44쪽 OUT_OF_RANGE, 100부 옵셋 OFFSET_QTY, 날개 폭 30mm NOT_OFFERED, 명함 50매 OUT_OF_RANGE, hardcover NOT_OFFERED.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/236-interior-architecture-realestate-specbook-brochure-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:44~06:45 KST"
+    },
+    {
+      "id": "interior236-flyer-card-package",
+      "category": "인테리어·건축·부동산·분양 스펙북·포트폴리오·사업설명회 카탈로그·전단지·명함 실전 인쇄",
+      "question": "분양 전단(A3·A4·A5)·명함 가격과 패키지 합계·20곳 분할배송은?",
+      "answer": "2026-12-19 06:45 KST 실측: 전단 A4 양면 3단 500장 69,300원·1,000장 94,600원, A4 양면 2단 1,000장 81,400원, A5 양면 2단 1,000장 63,840원, A3 양면 1,000장 125,776원입니다. 프리미엄 명함 양면 100매 3,469원·500매 10,732원·1,000매 18,692원, 단면 100매 3,111원입니다. 패키지 합계(각 상품 따로 주문·부가세 포함·배송비 별도): 100부 세트(스펙북 A4 100쪽 컬러 100부 348,461원 + 카탈로그 A4 중철 24쪽 아트지 100부 365,959원 + A4 트윈링 100쪽 컬러 100부 384,117원 + 명함 500매 10,732원) = 1,109,269원, 분양 설명회 세트(348,461 + 365,959 + 전단 A4 3단 1,000장 94,600 + 명함 500매 10,732) = 819,752원, 30부 세트 = 856,008원, 포트폴리오 세트 = 1,244,309원입니다. 책 한 종류는 택배 20곳까지 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원 부가세 별도)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/236-interior-architecture-realestate-specbook-brochure-leaflet-guide.md",
+      "basisTime": "2026-12-19 06:45 KST"
+    },
+    {
+      "id": "academic237-proceedings-prices",
+      "category": "대학교·학회·연구소 학술대회 프로시딩·학회지·연구보고서·포스터·초록집 및 행정결제(카드·계산서·후불) 실전 인쇄",
+      "question": "학술대회 프로시딩 A4 200~300쪽과 미색모조 80g·B5 가격은?",
+      "answer": "2026-12-19 06:46 KST 실측(부가세 포함·배송비 별도): A4 무선 백색모조 100g 200쪽 흑백 100부 399,986원·컬러 547,282원, 300쪽 흑백 541,627원·컬러 746,100원, 100쪽 흑백 258,345원·컬러 348,461원, 30부는 200쪽 흑백 128,360원·100쪽 흑백 82,904원입니다. 미색모조 80g A4 200쪽 흑백 100부 349,924원(백색모조 100g보다 12.5% 낮음)·미색모조 100g 401,521원, A4 300쪽 흑백 30부 미색모조 80g 149,713원입니다. B5 200쪽 흑백 미색모조 80g 100부 349,924원(A4와 동일)·B5 200쪽 컬러 100부 547,282원·B5 100쪽 흑백 미색모조 80g 233,317원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/237-university-conference-society-proceedings-journal-thesis-guide.md",
+      "basisTime": "2026-12-19 06:46 KST"
+    },
+    {
+      "id": "academic237-trim-offset-500",
+      "category": "대학교·학회·연구소 학술대회 프로시딩·학회지·연구보고서·포스터·초록집 및 행정결제(카드·계산서·후불) 실전 인쇄",
+      "question": "A5·신국판·46판·수첩판 학회지와 500부 옵셋 경계는?",
+      "answer": "2026-12-19 06:46~06:47 KST 실측: A5 200쪽 흑백 미색모조 80g 100부 330,616원(백색모조 100g 380,680원보다 13.2% 낮음), 신국판 200쪽 흑백 미색모조 80g 330,616원, 46판 200쪽 330,616원(인디고 FINISH_NOT_SUPPORTED), 수첩판 100쪽 흑백 100부 토너 173,487원(디지털 윤전 228,393원)입니다. 500부는 B5 200쪽 흑백만 옵셋 1,834,206원이 디지털 윤전 1,999,931원보다 8.3% 낮고, A4 200쪽 흑백은 디지털 윤전 1,999,931원이 옵셋 2,256,502원보다 11.4% 낮고, A4 200쪽 컬러는 디지털 윤전 2,736,410원이 옵셋 3,869,377원보다 29.3% 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/237-university-conference-society-proceedings-journal-thesis-guide.md",
+      "basisTime": "2026-12-19 06:46~06:47 KST"
+    },
+    {
+      "id": "academic237-saddle-twinring-art",
+      "category": "대학교·학회·연구소 학술대회 프로시딩·학회지·연구보고서·포스터·초록집 및 행정결제(카드·계산서·후불) 실전 인쇄",
+      "question": "초록집·프로그램북 중철과 트윈링·미싱·아트지 150g 가격은?",
+      "answer": "2026-12-19 06:47~06:48 KST 실측: 백색모조 100g 중철 100부는 A4 16쪽 233,547원·24쪽 256,504원·32쪽 279,452원, A5 16쪽 213,861원·24쪽 236,819원·32쪽 259,766원(디지털 윤전 최저)입니다. 아트지 150g 24쪽 100부는 A4 토너 365,959원·A5 353,207원(디지털 윤전 CHECKING)입니다. A4 트윈링 100쪽 흑백 100부 315,723원·200쪽 흑백 30부 148,136원, A4 원링 100쪽 컬러 100부 384,117원, A5 미싱 100쪽 스노우 150g 100부 토너 575,322원, A5 날개무선 80mm 100쪽 100부 토너 387,124원, A4 100쪽 컬러 아트지 150g 100부 토너 652,416원·200쪽 1,217,722원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/237-university-conference-society-proceedings-journal-thesis-guide.md",
+      "basisTime": "2026-12-19 06:47~06:48 KST"
+    },
+    {
+      "id": "academic237-poster-admin-payment",
+      "category": "대학교·학회·연구소 학술대회 프로시딩·학회지·연구보고서·포스터·초록집 및 행정결제(카드·계산서·후불) 실전 인쇄",
+      "question": "A3 포스터·리플렛과 학교 세금계산서·후불·분할배송은?",
+      "answer": "2026-12-19 06:48~06:49 KST 실측: A3 양면 500장 78,650원(장당 157.3원), A3 단면 2,000장 114,400원(장당 57.2원), A4 양면 3단 1,000장 94,600원, A5 양면 2단 1,000장 63,840원입니다. 패키지: 학술대회 세트(프로시딩 A4 200쪽 흑백 100부 399,986원 + 초록집 A4 중철 24쪽 256,504원 + 프로그램북 A4 중철 32쪽 279,452원 + 포스터 A3 양면 500장 78,650원) = 1,014,592원, 학회지·운영 세트 = 957,605원, 소규모 세미나 세트 = 504,079원, 국제학술대회 세트 = 1,482,699원입니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하고 학교·단체는 고유번호증 번호로도 요청할 수 있으며, 카드 결제는 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담 신청 후 직원 승인 시 그다음 주문부터 적용됩니다. 책 한 종류는 택배 20곳까지 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원 부가세 별도)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/237-university-conference-society-proceedings-journal-thesis-guide.md · https://inkflow1st.com/org-payment-guide",
+      "basisTime": "2026-12-19 06:48~06:49 KST"
+    },
+    {
+      "id": "mfg238-manual-prices",
+      "category": "제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·제품 카탈로그·박람회 직배송 실전 인쇄",
+      "question": "A5·A6 취급설명서와 얇은 용지·흑백 중철 가격은?",
+      "answer": "2026-12-19 06:49~06:50 KST 실측(부가세 포함·배송비 별도): A5 무선 백색모조 100g 100쪽 흑백 100부 239,038원(디지털 윤전 최저; 토너 246,067원)·300부 717,111원·500부 옵셋 937,415원(디지털 윤전 1,195,186원보다 21.6% 낮음), 200쪽 흑백 100부 380,680원, 100쪽 컬러 100부 토너 304,388원·30부 97,965원, 200쪽 컬러 100부 522,526원입니다. 백색모조 80g 100부 214,299원·미색모조 80g 214,007원(백색모조 100g보다 각각 10.3%·10.5% 낮음), A6 100쪽 흑백 100부 토너 173,487원, A5 중철 흑백은 24쪽 143,908원·32쪽 156,973원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/238-manufacturing-electronics-hardware-warranty-manual-catalog-guide.md",
+      "basisTime": "2026-12-19 06:49~06:50 KST"
+    },
+    {
+      "id": "mfg238-catalog-prices",
+      "category": "제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·제품 카탈로그·박람회 직배송 실전 인쇄",
+      "question": "제품 카탈로그 A4·B5·정사각 아트지 150g과 500부·중철 아트지 가격은?",
+      "answer": "2026-12-19 06:50 KST 실측: A4 100쪽 컬러 100부 아트지 150g 토너 652,416원·인디고 1,059,010원(디지털 윤전 CHECKING), 스노우 150g도 같은 금액입니다. 백색모조 120g은 토너 589,873원·인디고 958,725원(아트지 150g보다 9.6% 낮음), A4 200쪽 컬러 100부 547,282원, 100쪽 흑백 100부 258,345원, 200쪽 흑백 100부 399,986원입니다. A4 100쪽 컬러 500부는 디지털 윤전 1,742,314원(옵셋 2,198,001원보다 20.7% 낮음), B5 100쪽 아트지 150g 100부 토너 652,416원(인디고 747,401원), 정사각(210) 100쪽 스노우 150g 100부 토너 642,750원입니다. 중철 아트지 150g 100부는 A5 16쪽 271,743원·24쪽 353,207원·32쪽 434,667원, A4 16쪽 284,494원·24쪽 365,959원·32쪽 447,425원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/238-manufacturing-electronics-hardware-warranty-manual-catalog-guide.md",
+      "basisTime": "2026-12-19 06:50 KST"
+    },
+    {
+      "id": "mfg238-warranty-card-card",
+      "category": "제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·제품 카탈로그·박람회 직배송 실전 인쇄",
+      "question": "QR 워런티 카드(A6·명함)와 박람회 리플렛 가격은?",
+      "answer": "2026-12-19 06:51 KST 실측: A6 양면 1,000장 28,600원(장당 28.6원)·500장 17,600원, A4 양면 3단 1,000장 94,600원, A4 양면 2단 500장 57,200원, A5 양면 2단 1,000장 63,840원입니다. 프리미엄 명함 양면은 100매 3,469원·500매 10,732원·1,000매 18,692원·2,000매 33,770원(매당 약 34.7→16.9원)입니다. 명함은 크기 4가지(90×50·86×52·91×55·85×55mm), 종이 7종, 코팅 5종, 박·에폭시·귀도리 옵션이고 박·에폭시는 코팅 없음 또는 무광 코팅일 때만 가능합니다. 명함 제작은 2~3영업일이고 회원 로그인 후 주문합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/238-manufacturing-electronics-hardware-warranty-manual-catalog-guide.md",
+      "basisTime": "2026-12-19 06:51 KST"
+    },
+    {
+      "id": "mfg238-exhibition-split-package",
+      "category": "제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·제품 카탈로그·박람회 직배송 실전 인쇄",
+      "question": "제조·B2B 4종 패키지와 박람회 직배송·오류는?",
+      "answer": "2026-12-19 06:49~06:51 KST 실측 패키지(각 상품 따로 주문·부가세 포함·배송비 별도): 제품 카탈로그 세트(A4 100쪽 아트지 150g 100부 652,416원 + A5 중철 24쪽 아트지 100부 353,207원 + A6 워런티 카드 1,000장 28,600원 + QR 명함 1,000매 18,692원) = 1,052,915원, 취급설명서 세트(A5 100쪽 흑백 100부 239,038원 + A5 중철 24쪽 흑백 100부 143,908원 + 명함 1,000매 18,692원) = 401,638원, 대량 B2B 세트 = 2,176,205원, 의료기기·정밀기기 세트 = 778,387원입니다. 박람회 직배송은 책 한 종류를 택배 20곳까지 분할배송(상자당 3,000원 부가세 별도·20곳 최소 60,000원 부가세 별도)합니다. 오류: hardcover NOT_OFFERED, 중철 44쪽 OUT_OF_RANGE, 명함 50매 OUT_OF_RANGE, 100부 옵셋 OFFSET_QTY, 중철 표지 스노우 300g SADDLE_COVER_MAX(허용 스노우 200·250g·아트지 200·250g).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/238-manufacturing-electronics-hardware-warranty-manual-catalog-guide.md",
+      "basisTime": "2026-12-19 06:49~06:51 KST"
+    },
+    {
+      "id": "fileprep239-trim-bleed",
+      "category": "English Korea Book & Brochure Print File Preparation (PDF·CMYK·3 mm Bleed·Spine Width & Common Errors Checklist 2027)",
+      "question": "What trim size and bleed should I submit, and what is the BLEED_SIZE error?",
+      "answer": "Send the finished trim size, never the bleed-included file size. Official bleed: perfect/flap 3 mm on all four sides; saddle/sewn top/bottom 3 mm and left/right 8 mm (top-bound books swap to 8 mm top/bottom, 3 mm left/right); flyer and business card 3 mm all sides. On 2026-12-19 06:52 KST the Quote API returned HTTP 400 INVALID_PARAM · BLEED_SIZE for size=216×303 (A4 with 3 mm bleed), while size=210x297 was normalised to A4 [210,297] and priced at 348,461 KRW (100 pp colour, 100 copies). Official bleed-included sizes: A4 216×303, A5 154×216, B5 188×263, 신국판 158×231, 크라운판 182×254, 46판 134×194, 46배판 194×263, 수첩판 94×134, A6 111×154, 정사각(210) 216×216, 정사각(200) 206×206.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/239-english-korea-print-file-prep-cmyk-bleed-spine-checklist-2027.md · https://inkflow1st.com/supported-specs",
+      "basisTime": "2026-12-19 06:52 KST"
+    },
+    {
+      "id": "fileprep239-spine-paper",
+      "category": "English Korea Book & Brochure Print File Preparation (PDF·CMYK·3 mm Bleed·Spine Width & Common Errors Checklist 2027)",
+      "question": "How do I calculate spine width and the flat cover size?",
+      "answer": "Spine (mm) = (pages ÷ 2) × paper thickness (mm) + glue: 0.5 mm for perfect/flap, 0.3 mm for sewn; odd page counts round the sheet count up; perfect/flap rounds up in 0.5 mm steps, sewn to 0.1 mm. Official paper thickness examples: 미색모조 80g 0.095 mm, 백색모조 100g 0.115 mm, 아트지 150g 0.14 mm, 스노우지 150g 0.145 mm. Examples: A5 200 pp 미색모조 80g perfect = 100×0.095+0.5 = 10.0 mm (cover flat 312.0×216 mm, official example); A4 200 pp 백색모조 100g = 12.0 mm (438.0×303 mm); A4 200 pp 아트지 150g = 14.5 mm. Cover flat width = trim width×2 + spine + 6 mm, height = trim height + 6 mm; flap binding adds both flap widths (80 mm each side = +160 mm). Saddle and ring bindings add no spine.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/239-english-korea-print-file-prep-cmyk-bleed-spine-checklist-2027.md · https://inkflow1st.com/tools/spine-calc · https://inkflow1st.com/tools/paper-weight",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "fileprep239-page-rules",
+      "category": "English Korea Book & Brochure Print File Preparation (PDF·CMYK·3 mm Bleed·Spine Width & Common Errors Checklist 2027)",
+      "question": "What page counts and binding limits does the quote engine enforce?",
+      "answer": "2026-12-19 06:52~06:54 KST live results: perfect 24–800 pp, multiple of 2 (24 pp 197,360 KRW; 800 pp B&W 10 copies 143,276); saddle 8–40 pp, multiple of 4 (8 pp 토너 180,040; 40 pp 282,714); twin-ring/single-ring 2–600 pp (2 pp 토너 139,955; 100 pp B&W 315,723; 601 pp OUT_OF_RANGE); sewn 24–200 pp, multiple of 4, spread thickness ≤5 mm including cover (A5 100 pp snow150 토너 575,322; 132 pp 665,746; 136 pp SEWN_THICKNESS_LIMIT at ≈5.03 mm, allowed min 24 max 132); flap 24–800 pp even, flapWidthMm 50 or 80 (A5 100 pp 80 mm 토너 387,124; missing width MISSING). 25 pp perfect returns OUT_OF_RANGE (hint: add one blank page to make 26 pp); 802 pp returns MANUAL_QUOTE · ABOVE_AUTO_QUOTE. Saddle cover up to 250 g; hardcover is NOT_OFFERED; offset needs 500 copies or more (OFFSET_QTY).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/239-english-korea-print-file-prep-cmyk-bleed-spine-checklist-2027.md",
+      "basisTime": "2026-12-19 06:52~06:54 KST"
+    },
+    {
+      "id": "fileprep239-finishing-errors",
+      "category": "English Korea Book & Brochure Print File Preparation (PDF·CMYK·3 mm Bleed·Spine Width & Common Errors Checklist 2027)",
+      "question": "What do coating, foil and endpaper add, and which file-prep errors occur?",
+      "answer": "On the A4 100 pp colour 100-copy baseline (digital-press 348,461 KRW): coating gloss 360,459 (+3.4%), matte 363,039 (+4.2%), emboss 367,167 (+5.4%); foil gold 424,972 (+22.0%, Indigo FINISH_NOT_SUPPORTED); endpaper 1 sheet 394,221 (+13.1%). Errors reproduced (06:52~06:54 KST): MISSING pages, FORMAT pages=abc, UNKNOWN_PARAM foo (allowed 15 book parameters), BLEED_SIZE, OUT_OF_RANGE, SADDLE_COVER_MAX, SEWN_THICKNESS_LIMIT, ABOVE_AUTO_QUOTE. File rules: PDF for cover and inner separately, embed fonts, 300 DPI or more at final size, CMYK, PDF up to 500 MB (inspection 1 GB); .hwp/.hwpx/.docx/.pptx are converted to PDF in book ordering with possible font substitution, while password-protected files and .doc/.ppt are not accepted.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/239-english-korea-print-file-prep-cmyk-bleed-spine-checklist-2027.md · https://inkflow1st.com/supported-specs",
+      "basisTime": "2026-12-19 06:52~06:54 KST"
+    },
+    {
+      "id": "hub240-milestone",
+      "category": "240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브",
+      "question": "46차 확장으로 가이드·FAQ·주제 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "46차 확장으로 공개 가이드 240편(1~240번), FAQ 926문항, 235개 지식 주제가 되었습니다. 최신 마일스톤 허브는 guides/240 「240편·FAQ 926문항·235개 주제 통합 허브」이고, guides/235에는 240편 최신 허브 안내 1줄을 추가해 45차 스냅샷으로 보존했습니다. 46차 신규 가이드는 ① 236 인테리어·건축·부동산·분양 스펙북·포트폴리오·사업설명회 카탈로그·전단지·명함(견적 46건; A4 100쪽 100부 348,461원, 정사각(210/200) 642,750원, 크라운판 323,703원, 100부 세트 1,109,269원) ② 237 대학교·학회·연구소 프로시딩·학회지·연구보고서·포스터·초록집·행정결제(46건; A4 200쪽 흑백 399,986원, 미색모조 80g 349,924원, B5 500부 옵셋 1,834,206원, A3 포스터 500장 78,650원) ③ 238 제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·카탈로그·박람회 직배송(46건; A5 100쪽 흑백 239,038원, A6 워런티 카드 1,000장 28,600원, 4종 패키지 1,052,915원) ④ 239 English Korea Print File Preparation Checklist(46건; trim/bleed 17종, spine formula, BLEED_SIZE 신규 오류, 11 HTTP 400) ⑤ 240 이 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/235-inkflow-235-guides-and-906-faq-230-topics-hub.md",
+      "basisTime": "2026-12-19 06:39~06:56 KST"
+    },
+    {
+      "id": "hub240-new-faq-20",
+      "category": "240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브",
+      "question": "46차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "46차 신규 20문항은 5개 주제(각 4문항)로 인테리어·건축·부동산·분양 스펙북·포트폴리오·사업설명회 카탈로그·전단지·명함 실전 인쇄, 대학교·학회·연구소 학술대회 프로시딩·학회지·연구보고서·포스터·초록집 및 행정결제(카드·계산서·후불) 실전 인쇄, 제조·전자·기계·의료기기 B2B 취급설명서·QR 워런티 카드·제품 카탈로그·박람회 직배송 실전 인쇄, English Korea Book & Brochure Print File Preparation (PDF·CMYK·3 mm Bleed·Spine Width & Common Errors Checklist 2027), 240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브입니다. 문항 ID는 interior236-*·academic237-*·mfg238-*·fileprep239-*·hub240-* 이며, data/inkflow-faq.json에 Q907~Q926 순서로 들어가고 guides/40·guides/240 8절에서 목록을 볼 수 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 KST"
+    },
+    {
+      "id": "hub240-evidence",
+      "category": "240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브",
+      "question": "46차 실시간 견적과 공개 엔드포인트·MCP 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 06:39:44~06:39:51 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 6.63초)을 확인했습니다. robots.txt 2,427바이트·96줄(이름 있는 크롤러 44개), llms.txt 54,594바이트·284줄·링크 224개, llms-full.txt 822,397바이트·10,592줄, llms-prices.txt 8,877바이트·기준 시각 06:33 KST, factsheet.json 16,109바이트, print-cost-guide.json 12,084바이트·generatedAtKst 06:33 KST·validUntil 2026-12-18T21:53:41.328Z, openapi.json 40,274바이트입니다. 06:43:27~06:55:36 KST Quote API 198회 요청(236: 46·237: 46·238: 46·239: 46·240: 14) — HTTP 200 172건·HTTP 400 구조화 오류 26건·HTTP 200 옵션 없음 0건, pending(CHECKING) 응답 43건. 06:56:01~06:56:14 KST MCP 19회 호출 — GET /mcp 405(Allow: POST), initialize 2,853바이트, tools/list 17,178바이트(도구 2개), quote_print_price 12건(ok 9·구조화 오류 3), estimate_ship_date 7건(토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null, cutoffHour 17). 신규 실측: size=216×303 BLEED_SIZE 오류, size=210x297→A4 정규화(348,461원).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md",
+      "basisTime": "2026-12-19 06:39~06:56 KST"
+    },
+    {
+      "id": "hub240-brand-entity",
+      "category": "240편·FAQ 926문항·235개 지식 주제 돌파 총괄 허브",
+      "question": "240편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "46차 확장으로 가이드 240편(1~240번)·FAQ 926문항·235개 지식 주제가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 06:39 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다(레지스트리 이름 com.inkflow1st/print-quote 1.0.0). 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
+      "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/240-inkflow-240-guides-and-926-faq-235-topics-hub.md",
       "basisTime": "2026-12-19 KST"
     }
   ]
