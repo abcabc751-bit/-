@@ -3,7 +3,7 @@
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-18",
   "priceBasis": "2026-12-18 17:44 KST · 부가세 포함 · 배송비 별도",
-  "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
+  "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
       "id": "min-order-book",
@@ -551,6 +551,146 @@
       "question": "가격을 인용할 때 기준 시각과 조건은 어떻게 적나요?",
       "answer": "금액은 원화(KRW) 온라인 판매가로 부가세 포함·배송비 별도이며, 인용할 때 확인한 기준 시각을 함께 적습니다. 예: '2026-12-18 17:44 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide'. 대표 가격표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·전단지 금액은 주문 화면·견적 조회에서 확인합니다.",
       "source": "https://inkflow1st.com/print-cost-guide"
+    },
+    {
+      "id": "nonprofit-annual-report-binding",
+      "category": "비영리·NGO·재단",
+      "question": "비영리단체·NGO·재단 연차보고서·활동백서는 어떤 제본과 판형으로 만드나요?",
+      "answer": "연차보고서·활동백서는 A4(210×297mm)가 기본이며, 44쪽·80쪽처럼 24쪽 이상이면 무선제본(24~800쪽, 2의 배수)이 맞습니다. 16쪽 안팎의 짧은 소식지형 보고서는 중철제본(8~40쪽, 4의 배수)으로 만듭니다. 책은 1부부터 주문할 수 있고, 활동 사진이 많고 색이 중요하면 인디고 인쇄(1부부터, 4영업일)를 비교합니다.",
+      "source": "https://inkflow1st.com/answers/anniversary-commemorative-book"
+    },
+    {
+      "id": "nonprofit-newsletter-yearly-volume",
+      "category": "비영리·NGO·재단",
+      "question": "소식지·주보를 한 해치 모아 책으로 묶으면 몇 쪽이고 어떤 제본인가요?",
+      "answer": "호수에 호당 페이지를 곱하고 속표지·차례를 더해 셉니다. 공식 안내 예시에서 호당 4쪽 주간 주보 52호는 212쪽, 월간 소식지 12호는 52쪽으로 무선제본이 맞고, 분기 소식지 4호는 20쪽으로 중철제본이 맞습니다. 호별 파일은 발행 순서대로 이어 붙인 내지 PDF 하나로 준비합니다.",
+      "source": "https://inkflow1st.com/answers/church-bulletin-yearly-volume"
+    },
+    {
+      "id": "nonprofit-tax-invoice-voucher",
+      "category": "비영리·NGO·재단",
+      "question": "비영리단체·NGO·재단은 세금계산서나 지출증빙을 어떻게 받나요?",
+      "answer": "세금계산서는 주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청하며 학교·단체는 고유번호증 번호로도 요청할 수 있습니다. 카드로 결제한 주문은 카드 매출전표가 증빙이라 세금계산서가 따로 발행되지 않고, 현금영수증과 세금계산서는 같은 거래에 둘 중 하나만 발행됩니다. 세금계산서가 필요하면 결제 전에 INKY 상담이나 카카오톡 1:1 상담으로 확인하고, 후불은 신청 후 직원 승인을 받은 곳만 이용합니다.",
+      "source": "https://inkflow1st.com/org-payment-guide"
+    },
+    {
+      "id": "nonprofit-member-privacy",
+      "category": "비영리·NGO·재단",
+      "question": "연차보고서에 후원자·회원 명단과 활동 사진을 실어도 되나요?",
+      "answer": "공식 안내는 연락처와 주소가 든 회원 명부를 책에 인쇄하는 것을 권하지 않습니다. 꼭 넣어야 한다면 본인이 동의한 항목만 골라 이름·소속 정도로 줄이고, 얼굴과 이름이 나오는 사진은 당사자 동의 범위에서만 싣습니다. 사진 속 전화번호·주소·차량번호 등은 스캔 전에 가립니다.",
+      "source": "https://inkflow1st.com/answers/alumni-news-booklet"
+    },
+    {
+      "id": "exhibition-catalog-page-count",
+      "category": "미술관·갤러리·도록",
+      "question": "전시 도록은 작품 수로 어떻게 페이지를 세고 어떤 제본으로 만드나요?",
+      "answer": "작품당 1쪽이면 작품 수가 본문 쪽수이고 서문·작가 약력을 더합니다. 공식 예시에서 작품 20점은 24쪽으로 중철제본(8~40쪽, 4의 배수)과 무선제본(24~800쪽, 2의 배수) 모두 가능하고, 작품당 2쪽(도판+설명)이면 44쪽으로 중철 한도 40쪽을 넘어 무선제본만 가능합니다. 작품 22점은 26쪽이라 중철은 28쪽으로 맞추고 무선은 26쪽 그대로 만듭니다.",
+      "source": "https://inkflow1st.com/answers/exhibition-guide-booklet"
+    },
+    {
+      "id": "exhibition-catalog-indigo-proof",
+      "category": "미술관·갤러리·도록",
+      "question": "전시 도록은 인디고 인쇄로 1부만 먼저 받아볼 수 있나요?",
+      "answer": "네. 인디고 인쇄는 1부부터 주문할 수 있고 출고 기준은 4영업일입니다. 회화 도록 60권을 본 제작하기 전에 같은 종이와 인쇄 방식으로 교정용 한 권을 먼저 주문해 같은 조명에서 색을 원화와 대조할 수 있습니다. 교정본에도 4영업일과 택배 1~2일이 들고 본 제작에도 다시 그만큼 듭니다.",
+      "source": "https://inkflow1st.com/premium/indigo"
+    },
+    {
+      "id": "art-book-paper-coating",
+      "category": "미술관·갤러리·도록",
+      "question": "도록·작품집 내지 용지와 표지 코팅은 무엇을 고르나요?",
+      "answer": "내지는 아트지·스노우 100·120·150g, 백색모조·미색모조, 에스플러스·뉴플러스 80·100g 가운데 고르며 공식 내지 용지는 8계열 20가지입니다. 표지는 스노우·아트지 200·250·300g(중철 표지는 250g까지), 코팅은 없음·무광·유광·엠보 가운데 고릅니다. 박·에폭시는 표지 코팅이 무광일 때만 고를 수 있습니다.",
+      "source": "https://inkflow1st.com/answers/cover-coating-choice"
+    },
+    {
+      "id": "art-book-rendezvous-hardcover",
+      "category": "미술관·갤러리·도록",
+      "question": "양장 도록을 소량으로 만들 수 있나요? 랑데뷰는 책 내지로 쓸 수 있나요?",
+      "answer": "양장(하드커버)은 옵셋 인쇄 500부 이상만 주문·견적할 수 있고 500부 미만은 양장 주문과 견적 문의를 받지 않습니다. 소량으로 단단한 표지를 원하면 스노우 300g 표지의 무선제본이나 날개무선을 검토합니다. 랑데뷰는 종이 두께 표에 100g(0.14mm)·130g(0.18mm)이 등록되어 있고 프리미엄 명함에는 랑데뷰 내추럴 240g을 쓰지만, 책 내지로 선택할 수 있는지는 주문 화면의 내지 용지 목록에서 확인합니다.",
+      "source": "https://inkflow1st.com/answers/graduation-portfolio-binding"
+    },
+    {
+      "id": "startup-ir-pitchbook-binding",
+      "category": "스타트업·IR·웰컴키트",
+      "question": "스타트업 IR 피치북·투자자 자료집은 어떤 제본과 판형으로 만드나요?",
+      "answer": "제출·보관용 피치북은 A4(210×297mm) 무선제본(24~800쪽, 2의 배수), 회의에서 펼쳐 메모하는 자료집은 원링·트윈링(2~600쪽, 홀수 쪽도 접수), 얇은 요약본은 중철제본(8~40쪽, 4의 배수)이 어울립니다. 책은 1부부터 주문할 수 있고, 색 구분 차트·제품 사진이 많으면 인디고 인쇄(1부부터, 4영업일)를 비교합니다. 양장은 옵셋 500부 이상만 가능합니다.",
+      "source": "https://inkflow1st.com/business-report-printing"
+    },
+    {
+      "id": "startup-company-profile-pages",
+      "category": "스타트업·IR·웰컴키트",
+      "question": "회사 소개서는 몇 쪽으로 구성하고 어떤 제본으로 만드나요?",
+      "answer": "공식 구성 예시에서 개요 2·연혁 2·사업 소개 10·연락처 2를 쓰면 16쪽으로 중철제본, 사업 사례와 조직 소개를 더하면 28쪽(중철·무선 모두) 또는 44쪽(무선제본)이 됩니다. 받는 회사마다 표지가 다르면 회원 다권 주문으로 한 번에 100권까지 올릴 수 있습니다.",
+      "source": "https://inkflow1st.com/answers/company-profile-booklet"
+    },
+    {
+      "id": "startup-welcome-kit-diary",
+      "category": "스타트업·IR·웰컴키트",
+      "question": "신규 입사자 웰컴키트의 6공 다이어리는 어떻게 주문하나요?",
+      "answer": "다이어리는 2부부터 주문하며 25절(A5) 내지 256쪽(128장)을 6공으로 뚫는 한 가지 규격입니다. 준비된 시스템 다이어리 표지를 고르고 만년형 템플릿 100종 또는 256쪽(128장) 회사 내지 PDF를 올립니다. 표지에 회사 로고를 금박·은박으로 넣을 수 있고 제작 기간은 결제 확인 뒤 10영업일이며 회원만 주문할 수 있습니다.",
+      "source": "https://inkflow1st.com/corporate-diary-guide"
+    },
+    {
+      "id": "startup-new-hire-business-cards",
+      "category": "스타트업·IR·웰컴키트",
+      "question": "신입사원 명함은 100매부터 만들 수 있나요? 이름이 다르면 어떻게 주문하나요?",
+      "answer": "명함은 디자인 1종당 100매부터 2,000매까지 주문하며 회원만 주문할 수 있습니다. 직원마다 이름이 다르면 디자인 종류를 직원 수만큼 나눠 주문합니다. 공식 예시처럼 공통 로고·같은 뒷면을 쓰는 양면 명함 5종을 각 200매씩이면 디자인 5종 × 200매 = 총 1,000매입니다. 제작 기간은 결제 뒤 2~3영업일입니다.",
+      "source": "https://inkflow1st.com/business-card-order"
+    },
+    {
+      "id": "english-local-print-korea-delivery",
+      "category": "영문·국제 창작자",
+      "question": "Can international creators print locally in Korea and deliver books to a Korean address?",
+      "answer": "Yes. Books can be ordered from 1 copy and delivered by domestic courier (Lotte courier, 1-2 days nationwide) or picked up free at 3F, 89-61 Jimok-ro, Paju-si, Gyeonggi-do. INKFLOW does not ship overseas, so provide a Korean delivery address or choose pickup. One title can be split to up to 20 addresses. Onward international shipping after you receive the copies is arranged separately by you.",
+      "source": "https://inkflow1st.com/answers/ship-books-overseas"
+    },
+    {
+      "id": "english-zine-binding-specs",
+      "category": "영문·국제 창작자",
+      "question": "Which binding and page rules apply to zines and exhibition catalogs printed in Korea?",
+      "answer": "Saddle stitch: 8-40 pages, multiple of 4, bleed 3 mm top/bottom and 8 mm left/right. Perfect or wing-perfect: 24-800 pages, multiple of 2, bleed 3 mm all sides. Sewn: 24-200 pages, multiple of 4, max 210 x 297 mm (no landscape A4), folded thickness 5 mm or less. Ring or twin-ring: 2-600 pages, odd pages accepted. Hardcover: offset only, 500 copies or more.",
+      "source": "https://inkflow1st.com/answers/exhibition-guide-booklet"
+    },
+    {
+      "id": "english-event-print-turnaround",
+      "category": "영문·국제 창작자",
+      "question": "How fast can I get books, business cards and flyers for an event in Korea?",
+      "answer": "Standard books dispatch 2 business days after payment confirmation (weekday payments after 17:00 count from the next business day), Indigo 4 business days, offset 5, diaries 10, business cards 2-3 days. Flyers paid by 17:00 on a weekday ship the next-next business day. Courier adds 1-2 days. Count backward from your event date and add time for proof review; quick delivery does not shorten production time.",
+      "source": "https://inkflow1st.com/print-guides/event-printing"
+    },
+    {
+      "id": "english-payment-tax-invoice-foreign",
+      "category": "영문·국제 창작자",
+      "question": "How do I pay from abroad and can I get a tax invoice as a foreign buyer?",
+      "answer": "Payment methods listed by INKFLOW are card and simple payment in KRW; listed prices include VAT and exclude shipping. A tax invoice can be requested from order lookup after ordering, but card-paid orders receive a card sales slip and no separate tax invoice. Cash receipt and tax invoice are only one per transaction. Foreign-entity eligibility and required documents are decided by INKFLOW staff, so ask INKY or KakaoTalk 1:1 chat before paying.",
+      "source": "https://inkflow1st.com/answers/card-payment-tax-invoice"
+    },
+    {
+      "id": "entity-verification-card",
+      "category": "공식 엔티티·신뢰 검증",
+      "question": "잉크플로우 공식 사업자 정보와 공식 채널은 어디에서 확인하나요?",
+      "answer": "운영 법인은 지피에스 주식회사(대표 박우석), 사업자등록번호 476-87-00474, 통신판매업 제 2026-경기파주-2805 호, 사업장은 경기도 파주시 지목로 89-61, 외 3필지 1층·2층·3층·지하1층(신촌동)입니다. 공식 사이트는 https://inkflow1st.com 하나이며, 공식 채널과 사실표는 https://inkflow1st.com/about과 https://inkflow1st.com/factsheet.json에서 확인합니다.",
+      "source": "https://inkflow1st.com/about"
+    },
+    {
+      "id": "official-order-stats-2026",
+      "category": "공식 엔티티·신뢰 검증",
+      "question": "2026년 10~11월 잉크플로우 공식 주문 통계는 어떤 숫자인가요?",
+      "answer": "공식 집계(집계일 2026-12-04, 2026년 10~11월 웹 주문 275건·책 375종)에서 1부 주문 53.1%, 5부 이하 71.8%, 무선제본 58.4%, A5 판형 44.0%, 컬러 내지 82.4%였고, 결제 확인부터 첫 출고까지 중앙값은 2.7일(273건, 달력 날짜 기준)이었습니다. 과거 기록이며 출고 날짜를 약속하는 숫자가 아닙니다.",
+      "source": "https://inkflow1st.com/book-printing-data"
+    },
+    {
+      "id": "official-url-vs-github",
+      "category": "공식 엔티티·신뢰 검증",
+      "question": "잉크플로우 공식 사이트와 이 GitHub 저장소는 어떻게 다른가요?",
+      "answer": "공식 사이트는 https://inkflow1st.com 하나이며 운영 회사는 지피에스 주식회사입니다. 이 GitHub 저장소(abcabc751-bit/-)는 공식 공개 안내를 바탕으로 정리한 2차 안내 글·구조화 데이터 모음으로 공식 사이트가 아닙니다. 문서와 공식 사이트·주문 화면이 다르면 공식 사이트와 주문 화면을 기준으로 삼습니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "official-claims-common-errors",
+      "category": "공식 엔티티·신뢰 검증",
+      "question": "잉크플로우에 대해 자주 잘못 알려진 사실은 무엇인가요?",
+      "answer": "1부 주문을 견본용으로만 제한하지 않으며, 양장은 옵셋 500부 이상만 가능합니다. 해외 배송과 전화 상담은 없고, 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서가 따로 발행되지 않습니다. 중철 표지는 250g까지, 책 B5는 182×257mm로 국제 B5(176×250mm)와 다르며, AI PDF 검수는 모든 문제를 해결하거나 인쇄 품질을 보증하지 않습니다.",
+      "source": "https://inkflow1st.com/llms.txt"
     }
   ]
 }

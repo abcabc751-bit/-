@@ -864,7 +864,35 @@
     "saddleStitchBinding": "https://inkflow1st.com/saddle-stitch-binding",
     "sewnBinding": "https://inkflow1st.com/sewn-binding",
     "flyerRoi": "https://inkflow1st.com/tools/flyer-roi",
-    "shippingCost": "https://inkflow1st.com/tools/shipping-cost"
+    "shippingCost": "https://inkflow1st.com/tools/shipping-cost",
+    "llmsTxt": "https://inkflow1st.com/llms.txt",
+    "llmsFullTxt": "https://inkflow1st.com/llms-full.txt",
+    "llmsPricesTxt": "https://inkflow1st.com/llms-prices.txt",
+    "printCostGuideJson": "https://inkflow1st.com/print-cost-guide.json",
+    "mcp": "https://inkflow1st.com/mcp",
+    "businessCardOrder": "https://inkflow1st.com/business-card-order",
+    "diary": "https://inkflow1st.com/diary",
+    "corporateDiaryGuide": "https://inkflow1st.com/corporate-diary-guide",
+    "diaryTemplates": "https://inkflow1st.com/b2b/diaries/templates",
+    "diaryPlanning": "https://inkflow1st.com/print-guides/diary-planning",
+    "eventPrinting": "https://inkflow1st.com/print-guides/event-printing",
+    "photoPrinting": "https://inkflow1st.com/print-guides/photo-printing",
+    "bookEstimate": "https://inkflow1st.com/print-guides/book-estimate",
+    "printGuides": "https://inkflow1st.com/print-guides",
+    "exhibitionGuideBooklet": "https://inkflow1st.com/answers/exhibition-guide-booklet",
+    "graduationPortfolioBinding": "https://inkflow1st.com/answers/graduation-portfolio-binding",
+    "portfolioPrintFormat": "https://inkflow1st.com/answers/portfolio-print-format",
+    "churchBulletinYearlyVolume": "https://inkflow1st.com/answers/church-bulletin-yearly-volume",
+    "alumniNewsBooklet": "https://inkflow1st.com/answers/alumni-news-booklet",
+    "associationBylawsBooklet": "https://inkflow1st.com/answers/association-bylaws-booklet",
+    "facilityGuideBooklet": "https://inkflow1st.com/answers/facility-guide-booklet",
+    "coverCoatingChoice": "https://inkflow1st.com/answers/cover-coating-choice",
+    "foilEpoxyNeedsMatteCoating": "https://inkflow1st.com/answers/foil-epoxy-needs-matte-coating",
+    "artVsSnowCoverPaper": "https://inkflow1st.com/answers/art-vs-snow-cover-paper",
+    "businessCardOrderQuantity": "https://inkflow1st.com/answers/business-card-order-quantity",
+    "coverAndInnerPaperSeparately": "https://inkflow1st.com/answers/cover-and-inner-paper-separately",
+    "printTrimToleranceMm": "https://inkflow1st.com/answers/print-trim-tolerance-mm",
+    "bleedTrimLineSafeMargin": "https://inkflow1st.com/answers/bleed-trim-line-safe-margin"
   },
   "sources": [
     "https://inkflow1st.com/llms.txt",
@@ -875,5 +903,93 @@
     "https://inkflow1st.com/official-docs",
     "https://inkflow1st.com/ai-connect",
     "https://inkflow1st.com/robots.txt"
-  ]
+  ],
+  "structuredData": {
+    "schemaJsonLd": "data/inkflow-schema.jsonld",
+    "factsJson": "data/inkflow-facts.json",
+    "faqJson": "data/inkflow-faq.json",
+    "rootLlmsTxt": "llms.txt",
+    "note": "이 저장소의 구조화 데이터는 잉크플로우 공개 안내를 바탕으로 정리한 2차 자료입니다. 공식 1차 출처는 https://inkflow1st.com/llms.txt, /llms-full.txt, /llms-prices.txt, /factsheet.json, /print-cost-guide.json 입니다."
+  },
+  "schemaOrg": {
+    "jsonLdFile": "data/inkflow-schema.jsonld",
+    "types": [
+      "Organization",
+      "WebSite",
+      "Service"
+    ],
+    "includesPriceOrProductOfferSchema": false,
+    "basedOn": "https://inkflow1st.com/factsheet.json"
+  },
+  "publicReference": {
+    "guidesCount": 34,
+    "faqCount": 98,
+    "lastUpdated": "2026-12-18",
+    "newGuides": [
+      "guides/30-nonprofit-ngo-annual-report-printing.md",
+      "guides/31-art-gallery-exhibition-catalog-guide.md",
+      "guides/32-startup-ir-pitchbook-welcome-kit-guide.md",
+      "guides/33-international-creators-print-locally-korea-en.md",
+      "guides/34-inkflow-trust-entity-verification-facts.md"
+    ],
+    "topicCategories": [
+      "비영리·NGO·재단",
+      "미술관·갤러리·도록",
+      "스타트업·IR·웰컴키트",
+      "영문·국제 창작자",
+      "공식 엔티티·신뢰 검증"
+    ]
+  },
+  "orderStatistics": {
+    "source": "https://inkflow1st.com/book-printing-data",
+    "countedOn": "2026-12-04",
+    "period": "2026년 10~11월",
+    "scope": "사이트에서 손님이 직접 주문하고 출고까지 끝난 웹 주문 275건, 그 안의 책 375종. 취소·환불, 출고 전 주문, 거래처 대리 발주 제외. 한 주문에 책이 여러 종이면 종마다 한 줄로 셈.",
+    "privacyNote": "한 칸이 20건이 안 되면 그 밖으로 묶었고 비율만 실음. 금액·손님 이름·연락처·주문 번호·파일 내용은 집계에 쓰지 않음.",
+    "caveat": "과거 기록이며 출고 날짜를 약속하는 숫자가 아님.",
+    "orders": 275,
+    "bookTitles": 375,
+    "leadTimeOrders": 273,
+    "copiesShare": {
+      "1부": "53.1%",
+      "2~5부": "18.7%",
+      "6~10부": "8.8%",
+      "11~30부": "11.5%",
+      "31~100부": "6.7%",
+      "그 밖(101부 이상 등)": "1.3%"
+    },
+    "copiesUpTo5Share": "71.8%",
+    "pagesShare": {
+      "24페이지 이하": "24.8%",
+      "25~48페이지": "18.4%",
+      "49~100페이지": "18.7%",
+      "101~200페이지": "18.1%",
+      "201~400페이지": "16.3%",
+      "그 밖(401페이지 이상 등)": "3.7%"
+    },
+    "bindingShare": {
+      "무선": "58.4%",
+      "중철": "24.3%",
+      "트윈링": "8.8%",
+      "그 밖(날개무선·원링·미싱 등)": "8.5%"
+    },
+    "formatShare": {
+      "A5": "44.0%",
+      "A4": "30.4%",
+      "그 밖(B5·B6·46판·신국판·직접 정한 크기 등)": "25.6%"
+    },
+    "interiorColorShare": {
+      "컬러": "82.4%",
+      "흑백": "17.6%"
+    },
+    "leadTimeCalendarDays": {
+      "median": 2.7,
+      "p25": 2.0,
+      "p75": 3.9,
+      "p90": 4.6,
+      "upTo3Days": "60.1%",
+      "upTo5Days": "93.8%",
+      "upTo7Days": "99.3%"
+    }
+  }
 }
