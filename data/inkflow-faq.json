@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 01:26 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 01:37 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -4997,6 +4997,164 @@
       "answer": "① 171 변호사·세무사·회계사·노무사·법무사·변리사 전문직 사무소 인쇄 가이드: 제안서·소송기록·세무보고서·명함·리플렛을 소량 1~100부로, 실시간 견적 38건, 기밀성·암호 PDF·파주 직영 설비·세금계산서·후불·방문 수령. ② 172 유치원·어린이집·초등 돌봄·지역아동센터 가이드: 알림장·성장앨범·졸업문집·다권(사람마다 다른 책), 실시간 견적 39건, 단체주문 두 가지·파일 이름 규칙·최대 100권·개인정보 동의. ③ 173 개발자·IT 스타트업·테크 콘퍼런스 가이드: API·제품 매뉴얼·온보딩 핸드북·QR 퀵스타트 카드·리플렛, 실시간 견적 36건, 명함 사양 4크기·7종·코팅 5종, 전단 A3~A6·접지 3가지, MCP·Quote API 자동화. ④ 174 English Korea POD Small-Batch Book Printing Pricing Breakdown (1, 10, 30, 50, 100, 500, 1,000 Copies): 5개 사양 × 7개 부수 = 35 live quotes, 권당 단가 곡선, 옵셋 500부 경계·손익분기. ⑤ 175 175편·FAQ 666·170개 주제 마일스톤 총괄 허브.",
       "source": "https://github.com/abcabc751-bit/-/blob/main/guides/171-professional-law-tax-accounting-office-proposal-litigation-tax-report-card-leaflet-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/172-kindergarten-daycare-afterschool-community-child-center-notice-growth-album-graduation-anthology-multi-volume-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/173-developer-it-startup-tech-conference-api-manual-onboarding-handbook-qr-quickstart-card-leaflet-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/174-english-korea-pod-small-batch-book-printing-pricing-breakdown-1-10-30-50-100-500-1000-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/175-inkflow-175-guides-and-666-faq-master-hub.md",
       "basisTime": "2026-12-19 01:26~01:37 KST"
+    },
+    {
+      "id": "creator176-fanbook-prices",
+      "category": "유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부)",
+      "question": "유튜브·크리에이터 팬북·설정집·굿즈 소책자를 10~300부로 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 01:44~01:46 KST Quote API 40건 실측 기준입니다. A5 무선 100쪽 컬러 백색모조 100g은 10부 34,773원·30부 97,965원·50부 155,374원·100부 304,388원·300부 913,090원(토너 최저, 부당 3,477→3,044원), A5 무선 64쪽 컬러는 30부 71,063원·100부 220,961원·300부 662,803원(토너), A5 무선 200쪽 컬러는 30부 167,966원·100부 522,526원(디지털 윤전)입니다. A5 중철 32쪽 컬러 아트지 150g 유광은 30부 143,343원·50부 227,198원·100부 445,883원·300부 1,337,240원(토너, 디지털 윤전 pending), A4 무선 100쪽 컬러는 10부 39,299원·30부 112,208원·100부 348,461원, 신국판 100쪽 컬러는 30부 103,938원·100부 323,703원, B5 100쪽 컬러는 30부 112,208원·100부 348,461원(디지털 윤전)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/176-youtube-creator-influencer-illustrator-fanbook-setting-book-goods-booklet-photo-postcard-leaflet-business-card-small-batch-10-300-guide.md",
+      "basisTime": "2026-12-19 01:44~01:46 KST"
+    },
+    {
+      "id": "creator176-square-setting-book",
+      "category": "유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부)",
+      "question": "정사각 설정집(일러스트북)과 포트폴리오는 어떤 사양과 가격인가요?",
+      "answer": "2026-12-19 01:45~01:46 KST 실측 기준입니다. 정사각(210)·정사각(200) 무선 64쪽 컬러 스노우 150g 무광은 30부 144,360원·100부 447,712원(토너, 디지털 윤전 pending)으로 두 판형 금액이 같았고, A5 중철 16쪽 컬러 스노우 150g 무광은 30부 91,688원·100부 285,370원(토너)입니다. A4 트윈링 64쪽 컬러 백색모조 100g은 30부 101,724원·100부 317,018원(디지털 윤전)입니다. 210mm를 넘는 정사각은 상담 접수이며, 사진은 인쇄 크기에서 300DPI 이상을 권장합니다(300DPI 기준 1200×1500화소는 약 101×127mm까지).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/176-youtube-creator-influencer-illustrator-fanbook-setting-book-goods-booklet-photo-postcard-leaflet-business-card-small-batch-10-300-guide.md",
+      "basisTime": "2026-12-19 01:45~01:46 KST"
+    },
+    {
+      "id": "creator176-postcard-leaflet-card",
+      "category": "유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부)",
+      "question": "포토엽서·굿즈 리플렛·포토카드형 명함은 어떤 규격이고 얼마인가요?",
+      "answer": "2026-12-19 01:46 KST 실측 기준입니다. 포토엽서는 전단지 주문의 A6 단면·양면(접지 없음)으로, A6 단면 100장 3,520원·300장 6,930원, A6 양면 300장 12,540원, A5 양면 300장 17,820원입니다. 굿즈 리플렛은 A5 양면 3단 300장 50,600원, A4 양면 2단 500장 57,200원, A4 양면 3단 500장 69,300원입니다. 전단은 A3~A6, 단면·양면, 접지 없음·2단·3단, 1장~200,000장, PDF 사방 도련 3mm, 회원 전용이며 평일 17시까지 결제 확인 시 다음다음 영업일 출고입니다. 포토카드형 명함(프리미엄 명함)은 4크기(90×50·86×52·91×55·85×55mm), 종이 7종, 코팅 5종, 디자인 1종당 100~2,000매, 제작 2~3영업일, 회원 전용이며 실측 양면 100매 3,469원·200매 5,400원·500매 10,732원, 단면 100매 3,111원입니다. 접는 선을 가로지르는 QR·전화번호는 한 면 안으로 옮깁니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://github.com/abcabc751-bit/-/blob/main/guides/176-youtube-creator-influencer-illustrator-fanbook-setting-book-goods-booklet-photo-postcard-leaflet-business-card-small-batch-10-300-guide.md",
+      "basisTime": "2026-12-19 01:46 KST"
+    },
+    {
+      "id": "creator176-pending-offset-split-shipping",
+      "category": "유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부)",
+      "question": "크리에이터 소량 인쇄에서 pending·옵셋·분할배송은 어떻게 봐야 하나요?",
+      "answer": "40건 300부 이하 견적에서 디지털 윤전 pending은 9건(아트지·스노우 150g 컬러, g176-11~16·20~22)이었고 토너·인디고만 금액이 나왔습니다. pending 금액은 추정하지 않습니다. 옵셋 자동 견적은 300부 이하에서 하나도 없었고(모두 NO_AUTO_QUOTE), 옵셋은 500부 이상부터 자동 견적이 나옵니다(499부·300부 method=offset은 MCP에서 INVALID_PARAM). 책 한 종류는 택배로 처음 배송지를 포함해 20곳까지 분할배송할 수 있으며 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 합니다(상자당 3,000원부터, 부가세 별도). 2026-12-19 01:57 KST MCP 기준 출고는 토너·디지털 윤전 2026-12-23(2영업일), 인디고 2026-12-28(4영업일), 옵셋 2026-12-29(5영업일), 전단 2026-12-23, 명함 2~3영업일이며 평일 17시 마감입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/176-youtube-creator-influencer-illustrator-fanbook-setting-book-goods-booklet-photo-postcard-leaflet-business-card-small-batch-10-300-guide.md",
+      "basisTime": "2026-12-19 01:44~01:46 KST"
+    },
+    {
+      "id": "union177-general-meeting-prices",
+      "category": "아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송(30~300부)",
+      "question": "재개발·재건축 조합 총회 책자·사업시행계획 요약집 30~300부 가격은 얼마인가요?",
+      "answer": "2026-12-19 01:47~01:49 KST Quote API 40건 실측 기준입니다. A4 무선 100쪽 흑백 백색모조 100g은 30부 82,904원·50부 129,173원·100부 258,345원·200부 516,693원·300부 775,037원(디지털 윤전, 부당 2,763→2,583원), A4 무선 200쪽 흑백은 30부 128,360원·100부 399,986원·200부 799,973원, A4 무선 100쪽 컬러는 30부 112,208원·50부 177,071원·100부 348,461원·200부 696,926원(디지털 윤전)입니다. A4 중철 32쪽 컬러 백색모조 100g은 30부 89,568원·50부 142,815원·100부 279,452원·200부 558,903원이고 같은 40쪽 200부는 604,802원입니다. A4 무선 300쪽 흑백 100부 541,627원, B5 무선 200쪽 컬러 50부 278,103원, A5 무선 200쪽 흑백 미색모조 80g 100부 330,616원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/177-apartment-redevelopment-reconstruction-union-general-meeting-booklet-rules-resident-notice-election-pr-split-shipping-guide.md",
+      "basisTime": "2026-12-19 01:47~01:49 KST"
+    },
+    {
+      "id": "union177-rules-book-twinring",
+      "category": "아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송(30~300부)",
+      "question": "관리규약집·입주민 안내서는 트윈링과 무선 중 어떤 사양이 얼마인가요?",
+      "answer": "2026-12-19 01:47~01:48 KST 실측 기준입니다. A4 트윈링 100쪽 흑백 백색모조 100g은 30부 101,198원·50부 158,264원·100부 315,723원(디지털 윤전), 컬러는 30부 123,306원·100부 384,117원입니다. 같은 사양 A4 무선 100쪽 흑백 100부는 258,345원으로 무선이 57,378원 저렴합니다. 자주 펼쳐 보거나 개정 부록을 끼워 넣을 때는 트윈링(2~600쪽, 홀수 가능), 배포용 정본은 무선(24~800쪽, 2의 배수)을 선택합니다. A5 무선 100쪽 흑백 100부 239,038원, B5 무선 150쪽 흑백 50부 164,585원·100부 329,166원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/177-apartment-redevelopment-reconstruction-union-general-meeting-booklet-rules-resident-notice-election-pr-split-shipping-guide.md",
+      "basisTime": "2026-12-19 01:47~01:48 KST"
+    },
+    {
+      "id": "union177-notice-election-flyer",
+      "category": "아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송(30~300부)",
+      "question": "입주민 안내문·총회 소집 통지·선거 공보물을 1,000~2,000장 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 01:48~01:49 KST 실측 기준입니다. A4 단면 500장 19,250원·1,000장 31,293원, A4 양면 1,000장 57,200원·2,000장 94,600원, A4 양면 2단 1,000장 81,400원, A4 양면 3단 1,000장 94,600원, A5 양면 1,000장 39,640원·2,000장 66,000원입니다. 전단은 A3~A6, 아트지 120g·스노우지 120g, 단면·양면, 접지 없음·2단·3단, 1장~200,000장, PDF 사방 도련 3mm, 회원 전용이며 평일 17시까지 결제 확인 시 다음다음 영업일 출고입니다. 명함 양면은 100매 3,469원·500매 10,732원·1,000매 18,692원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/177-apartment-redevelopment-reconstruction-union-general-meeting-booklet-rules-resident-notice-election-pr-split-shipping-guide.md",
+      "basisTime": "2026-12-19 01:48~01:49 KST"
+    },
+    {
+      "id": "union177-split-shipping-tax-invoice",
+      "category": "아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송(30~300부)",
+      "question": "조합이 20곳 분할배송·세금계산서·고유번호증·후불(월말 정산)을 쓰려면 어떻게 하나요?",
+      "answer": "공식 안내 기준입니다. 분할배송은 책 한 종류를 택배로 받을 때 처음 배송지를 포함해 20곳까지 가능하며 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계 = 주문 부수, 곳마다 상자 1개 이상, 택배비는 상자당 3,000원부터(부가세 별도)입니다. 방문 수령·퀵·해외 배송과 함께 쓸 수 없습니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하며 학교·단체는 고유번호증 번호로도 요청할 수 있습니다. 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않으며 현금영수증과 세금계산서는 둘 중 하나만 받습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 기관 이름·담당자·책 종류·부수를 알려 신청한 뒤 직원이 승인하면 그다음 주문부터 적용되고, 거래처(파트너)는 가입 신청 후 관리자 승인으로 후불 결제가 열립니다.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://github.com/abcabc751-bit/-/blob/main/guides/177-apartment-redevelopment-reconstruction-union-general-meeting-booklet-rules-resident-notice-election-pr-split-shipping-guide.md"
+    },
+    {
+      "id": "univ178-journal-prices",
+      "category": "대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부)",
+      "question": "대학교 동아리·학회지·학술지 A4 100쪽을 10~200부 인쇄하면 얼마인가요?",
+      "answer": "2026-12-19 01:51~01:54 KST Quote API 38건 실측 기준입니다. A4 무선 100쪽 컬러 백색모조 100g은 10부 39,299원·30부 112,208원·50부 177,071원·100부 348,461원·200부 696,926원(디지털 윤전, 부당 3,930→3,485원), A4 무선 100쪽 흑백은 30부 82,904원·100부 258,345원·200부 516,693원(디지털 윤전), A4 무선 200쪽 흑백은 50부 199,993원·100부 399,986원입니다. B5 무선 100쪽 컬러는 50부 177,071원·100부 348,461원으로 A4와 같은 금액이었고, B5 무선 150쪽 흑백 100부는 329,166원입니다. 100부와 200부의 부당 단가가 같아 100부 단위 주문이 낫습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/178-university-club-student-council-academic-journal-literary-collection-festival-leaflet-performance-pamphlet-10-200-guide.md",
+      "basisTime": "2026-12-19 01:51~01:54 KST"
+    },
+    {
+      "id": "univ178-literary-collection-prices",
+      "category": "대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부)",
+      "question": "문집·시집 A5 100~200쪽 10~200부 가격은 얼마인가요?",
+      "answer": "2026-12-19 01:52~01:53 KST 실측 기준입니다. A5 무선 100쪽 컬러 백색모조 100g은 10부 34,773원·30부 97,965원·50부 155,374원·100부 304,388원·200부 608,776원(토너 최저, 부당 3,477→3,044원), A5 무선 200쪽 흑백 미색모조 80g은 30부 105,867원·100부 330,616원(디지털 윤전), A5 무선 64쪽 컬러 50부 112,883원(토너), A5 무선 100쪽 흑백 100부 239,038원(디지털 윤전)입니다. A4 트윈링 64쪽 컬러 10부 36,363원, A4 트윈링 100쪽 흑백 30부 101,198원(디지털 윤전)입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/178-university-club-student-council-academic-journal-literary-collection-festival-leaflet-performance-pamphlet-10-200-guide.md",
+      "basisTime": "2026-12-19 01:52~01:53 KST"
+    },
+    {
+      "id": "univ178-pamphlet-festival-flyer",
+      "category": "대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부)",
+      "question": "공연 팸플릿·프로그램북과 축제 리플렛·부스 명함 가격은 얼마인가요?",
+      "answer": "2026-12-19 01:52~01:54 KST 실측 기준입니다. 공연 팸플릿 A5 중철 32쪽 컬러 아트지 150g 유광은 30부 143,343원·50부 227,198원·100부 445,883원·200부 891,567원(토너, 디지털 윤전 pending)입니다. 예산을 줄이려면 A5 중철 24쪽 컬러 백색모조 100g 100부 236,819원, A4 중철 32쪽 컬러 백색모조 100g 100부 279,452원(디지털 윤전)이 낮습니다. 축제 리플렛은 A4 양면 300장 25,410원, A4 양면 2단 300장 46,530원, A4 양면 3단 500장 69,300원, A5 양면 500장 24,750원·1,000장 39,640원, A5 양면 3단 500장 58,850원입니다. 부스 명함 양면은 100매 3,469원·500매 10,732원입니다. 모두 부가세 포함·배송비 별도입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/178-university-club-student-council-academic-journal-literary-collection-festival-leaflet-performance-pamphlet-10-200-guide.md",
+      "basisTime": "2026-12-19 01:52~01:54 KST"
+    },
+    {
+      "id": "univ178-group-order-privacy",
+      "category": "대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부)",
+      "question": "동아리 회원마다 다른 문집을 한 번에 주문하거나 단체 증빙을 받으려면 어떻게 하나요?",
+      "answer": "단체주문(/group)은 [모두 같은 책 여러 부]와 [사람마다 다른 책] 두 가지입니다. [사람마다 다른 책]은 로그인한 회원이 폴더째 또는 ZIP으로 올리며 한 번에 최대 100권(초과 시 나눠 주문)이고, 표지 01_이름_표지.pdf·내지 01_이름_내지.pdf처럼 번호로 표지·내지를 짝짓습니다. 금액은 책마다 따로 계산한 금액을 합산합니다. 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하며 학교·단체는 고유번호증 번호로도 요청할 수 있고, 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 후불은 카카오톡 1:1 상담 신청 후 직원 승인 시 그다음 주문부터 적용됩니다. 학회지·문집에 싣는 회원 이름·사진·연락처는 본인 동의와 기관 규정 범위 안에서 사용합니다.",
+      "source": "https://inkflow1st.com/group · https://inkflow1st.com/org-payment-guide · https://github.com/abcabc751-bit/-/blob/main/guides/178-university-club-student-council-academic-journal-literary-collection-festival-leaflet-performance-pamphlet-10-200-guide.md"
+    },
+    {
+      "id": "matrix179-paper-comparison",
+      "category": "English Korea POD Paper & Binding Selection Matrix (Toner vs Digital Web vs Indigo vs Offset, 37 Live Quotes)",
+      "question": "At INKFLOW, which body paper is cheapest for an A5 perfect 100 pp colour book, and how do toner, digital press and indigo compare?",
+      "answer": "From 37 live quotes (2026-12-19 01:54–01:56 KST, VAT included, shipping excluded) at A5 perfect 100 pp colour, 100 copies: cream mokji 80g — toner 287,793 / digital press 291,612 / indigo 422,970 KRW (lowest); white mokji 100g — toner 304,388 / digital press 323,703 / indigo 446,622; art 150g gloss — toner 362,298 / digital press pending / indigo 529,155; snow 150g matte — toner 363,800 / digital press pending / indigo 531,296; white mokji 120g — toner 324,049 / digital press pending / indigo 474,651. At 500 copies offset is lowest on all four main papers: white mokji 100g 1,340,634; cream mokji 80g 1,288,142; snow 150g 1,471,864; art 150g 1,471,864 KRW.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/179-english-korea-pod-paper-and-binding-selection-matrix-toner-vs-digital-web-vs-indigo-vs-offset-live-api-benchmarks-guide.md",
+      "basisTime": "2026-12-19 01:54~01:56 KST"
+    },
+    {
+      "id": "matrix179-binding-comparison",
+      "category": "English Korea POD Paper & Binding Selection Matrix (Toner vs Digital Web vs Indigo vs Offset, 37 Live Quotes)",
+      "question": "How do binding types compare at 100 copies in the INKFLOW paper & binding selection matrix?",
+      "answer": "Live quotes 2026-12-19 01:54–01:56 KST (100 copies): A4 perfect 100 pp colour white mokji 100g — digital press 348,461; A4 perfect 100 pp B&W white mokji 100g — digital press 258,345; A5 saddle 32 pp colour white mokji 100g — digital press 259,766; B5 perfect 200 pp B&W white mokji 100g — digital press 399,986; A4 saddle 32 pp colour art 150g gloss — toner 458,646; A4 saddle 32 pp colour snow 150g matte — toner 461,057; A5 saddle 32 pp colour art 150g gloss — toner 445,883; A5 sewn 100 pp colour snow 150g matte — toner 583,800 (digital press pending); 정사각(210) perfect 64 pp colour snow 150g matte — toner 447,712; A4 perfect 200 pp colour snow 150g matte — toner 1,226,212. At 500 copies offset is lowest for B5 perfect 200 pp B&W (1,834,206), A5 sewn 100 pp snow (1,801,864), A4 perfect 200 pp snow (4,394,345) and A4 perfect 100 pp colour snow (2,460,486), but digital press stays lower on A4 perfect 100 pp colour white mokji (1,742,314 vs offset 2,198,001) and A4 perfect 100 pp B&W (1,291,731 vs offset 1,391,564). Saddle-stitch and 정사각(210) 64 pp have no automatic offset quote.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/179-english-korea-pod-paper-and-binding-selection-matrix-toner-vs-digital-web-vs-indigo-vs-offset-live-api-benchmarks-guide.md",
+      "basisTime": "2026-12-19 01:54~01:56 KST"
+    },
+    {
+      "id": "matrix179-offset-threshold",
+      "category": "English Korea POD Paper & Binding Selection Matrix (Toner vs Digital Web vs Indigo vs Offset, 37 Live Quotes)",
+      "question": "When does offset become available at INKFLOW, and which specs had an automatic offset quote in these 37 live quotes?",
+      "answer": "Offset gets an automatic quote from 500 copies; below 500 copies it is unavailable(NO_AUTO_QUOTE) and method=offset at 499 copies returns INVALID_PARAM (\"옵셋 인쇄는 500부 이상부터 선택할 수 있어요.\"). In the 37 quotes (2026-12-19 01:54–01:56 KST), offset returned a total in 11 calls at 500 copies: A5 perfect 100 pp colour white mokji 100g (1,340,634), cream mokji 80g (1,288,142), snow 150g (1,471,864), art 150g (1,471,864), A5 perfect 100 pp B&W (937,415), A4 perfect 100 pp colour white mokji 100g (2,198,001 — digital press 1,742,314 is lower), A4 perfect 100 pp colour snow 150g (2,460,486), A4 perfect 100 pp B&W white mokji 100g (1,391,564 — digital press 1,291,731 is lower), A5 sewn 100 pp colour snow 150g (1,801,864), B5 perfect 200 pp B&W (1,834,206) and A4 perfect 200 pp colour snow 150g (4,394,345). Saddle-stitch specs and 정사각(210) 64 pp snow had no automatic offset quote at 500 copies.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/179-english-korea-pod-paper-and-binding-selection-matrix-toner-vs-digital-web-vs-indigo-vs-offset-live-api-benchmarks-guide.md",
+      "basisTime": "2026-12-19 01:54~01:56 KST"
+    },
+    {
+      "id": "matrix179-pending-unavailable-methods",
+      "category": "English Korea POD Paper & Binding Selection Matrix (Toner vs Digital Web vs Indigo vs Offset, 37 Live Quotes)",
+      "question": "Why is digital press pending for art/snow 150g, and how are pending and unavailable shown in the selection matrix?",
+      "answer": "pending means the unit price for that method is being confirmed (CHECKING) and no amount is shown; it must not be estimated. In the 37 quotes, 21 had digital press pending — every art 150g gloss and snow 150g matte colour spec (A5/A4 perfect, saddle, sewn, 정사각(210)) plus A5 perfect 100 pp colour white mokji 120g at 100 copies — and only toner and indigo amounts appeared. unavailable with NO_AUTO_QUOTE means there is no automatic quote (offset below 500 copies, and offset at 500 copies for saddle and 정사각(210) 64 pp); INVALID_PARAM means the request is outside the supported range (e.g. offset at 499 copies). Turnaround from live MCP 2026-12-19 01:57 KST: toner and digital press 2 business days (2026-12-23), indigo 4 (2026-12-28), offset 5 (2026-12-29), cutoff 17:00 KST, add 1–2 days for Lotte Courier.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/179-english-korea-pod-paper-and-binding-selection-matrix-toner-vs-digital-web-vs-indigo-vs-offset-live-api-benchmarks-guide.md",
+      "basisTime": "2026-12-19 01:54~01:56 KST"
+    },
+    {
+      "id": "map180-latest-directory",
+      "category": "180편 마일스톤·FAQ 686·175개 지식 주제 최신 통합 허브",
+      "question": "180편·FAQ 686문항·175개 주제 최신 문서는 어디서 보나요?",
+      "answer": "최신 허브는 guides/180-inkflow-180-guides-and-686-faq-master-hub.md입니다. 신규 가이드는 176 유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부) 제작 가이드, 177 아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송 제작 가이드, 178 대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부) 제작 가이드, 179 Korea POD Paper & Binding Selection Matrix: Toner vs Digital Web vs Indigo vs Offset (With Live API Benchmarks), 180 180편·FAQ 686·175개 주제 마일스톤 총괄 허브입니다. 구조화 데이터는 data/inkflow-faq.json(686항목·175개 주제), data/inkflow-facts.json(guidesCount 180·faqCount 686·topicCategoryCount 175), guides/40(FAQ 아카이브), guides/70(마스터 지식 맵), guides/175(33차 스냅샷·180편 안내 1줄), guides/180(최신 허브), README.md·llms.txt입니다. 175번 문서는 180편 최신 허브 안내 1줄을 포함한 스냅샷으로 보존합니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/180-inkflow-180-guides-and-686-faq-master-hub.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-facts.json",
+      "basisTime": "2026-12-19 01:37 KST"
+    },
+    {
+      "id": "map180-verification-live",
+      "category": "180편 마일스톤·FAQ 686·175개 지식 주제 최신 통합 허브",
+      "question": "34차 확장에서 실시간으로 확인한 가격 기준 시각·출고일·MCP 값은 무엇인가요?",
+      "answer": "2026-12-19 01:43:52~01:43:59 KST 공개 엔드포인트 12개 모두 HTTP 200(합계 1,051,797바이트·순차 7.03초)이었습니다. llms-prices.txt 기준 시각은 2026-12-19 01:37 KST(금액은 01:26 KST와 동일), print-cost-guide.json generatedAtKst 01:37 KST·validUntil 2026-12-18T16:57:07.451Z·13행, llms.txt 54,063바이트, llms-full.txt 819,540바이트, factsheet.json 15,427바이트, openapi.json 40,274바이트, robots.txt 2,427바이트(이름 있는 크롤러 44개), POST /mcp 200(2,853바이트), GET /mcp 405(Allow: POST, 113바이트)입니다. Quote API 167건은 01:44~01:57 KST(176 40건·177 40건·178 38건·179 37건·180 12건)으로 pending 36건(176 9·178 4·179 21·180 2 — 모두 아트지·스노우 150g·백색모조 120g 디지털 윤전 CHECKING, 177은 0건), 옵셋 자동 견적 11건(179), 명함·전단 표준 견적 32건이었고 인디고 BINDING_NOT_SUPPORTED는 없었습니다. 01:57 KST MCP는 initialize 200·tools/list 200(도구 2개)·quote_print_price 성공 35건·estimate_ship_date 7건으로 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 명함 null, 다이어리 2027-01-06(afterCutoffNow false, cutoffHour 17)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt · https://inkflow1st.com/print-cost-guide.json",
+      "basisTime": "2026-12-19 01:43~01:57 KST"
+    },
+    {
+      "id": "map180-faq-growth",
+      "category": "180편 마일스톤·FAQ 686·175개 지식 주제 최신 통합 허브",
+      "question": "FAQ는 어떻게 686문항·175개 주제가 되었나요?",
+      "answer": "33차까지 666문항·170개 주제였고, 34차에서 유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부), 아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송(30~300부), 대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부), English Korea POD Paper & Binding Selection Matrix (Toner vs Digital Web vs Indigo vs Offset, 37 Live Quotes), 180편 마일스톤·FAQ 686·175개 지식 주제 최신 통합 허브 5개 주제(각 4문항, 20문항)를 더해 686문항·175개 주제가 되었습니다. 구조화 데이터 data/inkflow-faq.json의 ID 중복은 0이고 priceBasis는 2026-12-19 01:37 KST·부가세 포함·배송비 별도입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 01:37 KST"
+    },
+    {
+      "id": "map180-new-guides-summary",
+      "category": "180편 마일스톤·FAQ 686·175개 지식 주제 최신 통합 허브",
+      "question": "34차 확장으로 새로 추가된 176~180번 가이드는 무엇인가요?",
+      "answer": "① 176 유튜브·크리에이터·인플루언서·일러스트레이터 팬북·설정집·굿즈 소책자·포토엽서·리플렛·명함 소량(10~300부) 제작 가이드: 실시간 견적 40건, A5 무선 100쪽 컬러 10부 34,773원·100부 304,388원·300부 913,090원, 포토엽서 A6 단면 300장 6,930원, 명함 100매 3,469원. ② 177 아파트·재개발·재건축 정비사업 조합 총회 책자·관리규약집·입주민 안내문·선거 공보물·분할배송 제작 가이드: 실시간 견적 40건, A4 무선 100쪽 흑백 100부 258,345원, 20곳 분할배송·세금계산서·고유번호증·후불. ③ 178 대학교 동아리·학생회·학회지·문집·축제 리플렛·공연 팸플릿 소량(10~200부) 제작 가이드: 실시간 견적 38건, A4 무선 100쪽 컬러 100부 348,461원, 단체주문·다권 최대 100권. ④ 179 Korea POD Paper & Binding Selection Matrix: Toner vs Digital Web vs Indigo vs Offset (With Live API Benchmarks): 37 live quotes, 종이·제본·인쇄방식별 매트릭스, 옵셋 500부 경계. ⑤ 180 180편·FAQ 686·175개 주제 마일스톤 총괄 허브.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/176-youtube-creator-influencer-illustrator-fanbook-setting-book-goods-booklet-photo-postcard-leaflet-business-card-small-batch-10-300-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/177-apartment-redevelopment-reconstruction-union-general-meeting-booklet-rules-resident-notice-election-pr-split-shipping-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/178-university-club-student-council-academic-journal-literary-collection-festival-leaflet-performance-pamphlet-10-200-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/179-english-korea-pod-paper-and-binding-selection-matrix-toner-vs-digital-web-vs-indigo-vs-offset-live-api-benchmarks-guide.md · https://github.com/abcabc751-bit/-/blob/main/guides/180-inkflow-180-guides-and-686-faq-master-hub.md",
+      "basisTime": "2026-12-19 01:44~01:57 KST"
     }
   ]
 }
