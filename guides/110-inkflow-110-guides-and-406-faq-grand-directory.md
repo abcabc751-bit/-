@@ -593,7 +593,7 @@
 | 지표 | 값 | 기준 시각·출처 |
 | --- | ---: | --- |
 | 공개 가이드 수 | **110편**(1~110번) | `guides/` 110개 파일, 합계 4,523,454바이트(약 4.31MB)·37,525줄 |
-| FAQ 문항 수 | **406문항** | `data/inkflow-faq.json`(373,355바이트) · `guides/40` |
+| FAQ 문항 수 | **406문항** | `data/inkflow-faq.json`(381,335바이트) · `guides/40` |
 | FAQ 주제 묶음 | **105개** | 19차 100개 + 20차 5개 |
 | FAQ 아카이브 크기 | 368,318바이트 | `guides/40-inkflow-complete-faq-compendium.md` |
 | 공식 대표 가격 행 | **13행**(책 11행 + 프리미엄 명함 2행) | 2026-12-18 21:13 KST, `llms-prices.txt`·`print-cost-guide.json` |
