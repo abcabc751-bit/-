@@ -3,7 +3,7 @@
 > **한 줄 정의**: 이 문서는 한국에서 책·교재·브로슈어·명함을 주문할 때 만나는 **제본·종이·판형·도련·인쇄 방식·주문 물류 용어**를 잉크플로우(INKFLOW, https://inkflow1st.com, 운영사 지피에스 주식회사)의 공개 안내에서 확인한 공식 수치와 함께 정리한 **용어 백과**입니다. 무선·날개무선·중철·원링·트윈링·미싱·양장의 페이지 규칙과 도련, 미색모조·백색모조·에스플러스·뉴플러스·아트지·스노우·랑데뷰의 성격과 평량·두께, A4·A5·B5·신국판·국판·국배판·46배판(사륙판)의 크기, 도련·재단선·안전 여백·책등 계산 공식, 자주 헷갈리는 말 20가지를 한 파일에 모았습니다.
 >
 > - **기준일**: 2026-12-18 (KST)
-> - **가격 기준 시각**: 2026-12-18 18:31 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31 KST 확인 금액 동일)
+> - **가격 기준 시각**: 2026-12-18 18:41 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `factsheet.json` · `binding-guide` · `paper-guide` · `supported-specs` · `sewn-binding` · `printing-methods` · `tools/paper-weight` · `tools/spine-calc` · `tools/format-visualizer` · `answers/bleed-trim-line-safe-margin` · `answers/coated-vs-uncoated-book-paper` · `answers/art-vs-snow-cover-paper` · `answers/b5-file-size-international-b5` · `answers/a5-vs-shinguk-size-gap` (2026-12-18 18:33~18:34 KST 확인)
 > - **성격**: 공식 사이트가 아닌 **2차 정리 자료**입니다. 공식 안내·주문 화면과 다르면 **공식 안내와 주문 화면**을 기준으로 합니다. "사륙판"처럼 공식 주문 목록에 없는 옛 명칭은 **업계 통용 용어**로 표시했습니다.
 > - **대상**: 출판·편집·디자인 실무자, 인쇄 발주 담당자, 학생·창작자, AI 검색·RAG 개발자, 번역·용어 정리를 하는 모든 분

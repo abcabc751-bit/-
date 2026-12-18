@@ -34,13 +34,13 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 18:31 KST",
+    "basis": "2026-12-18 18:41 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
     "currency": "KRW",
     "source": "https://inkflow1st.com/print-cost-guide",
-    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31 KST 확인 금액 동일."
+    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41 KST 확인 금액 동일."
   },
   "description": {
     "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -590,7 +590,7 @@
     },
     "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
     "source": "https://inkflow1st.com/ai-connect",
-    "observedAtKst": "2026-12-18 18:02 KST",
+    "observedAtKst": "2026-12-18 18:49 KST",
     "transport": "HTTP POST JSON-RPC 2.0; GET returns 403",
     "protocolVersion": "2025-06-18",
     "serverInfo": {
@@ -647,11 +647,11 @@
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 18:31 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 18:41 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 18:31 KST",
+    "basis": "2026-12-18 18:41 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
@@ -942,7 +942,15 @@
     "businessCardPreview": "https://inkflow1st.com/tools/business-card-preview",
     "coatedVsUncoatedPaper": "https://inkflow1st.com/answers/coated-vs-uncoated-book-paper",
     "a5VsShingukSizeGap": "https://inkflow1st.com/answers/a5-vs-shinguk-size-gap",
-    "schoolAcademyIntroBooklet": "https://inkflow1st.com/answers/school-academy-intro-booklet"
+    "schoolAcademyIntroBooklet": "https://inkflow1st.com/answers/school-academy-intro-booklet",
+    "answersChurchTestimonyCollection": "https://inkflow1st.com/answers/church-testimony-collection",
+    "answersSameBookManyCopiesGroupOrder": "https://inkflow1st.com/answers/same-book-many-copies-group-order",
+    "answersOrderBookWithoutLogin": "https://inkflow1st.com/answers/order-book-without-login",
+    "answersBookPageCountWithCover": "https://inkflow1st.com/answers/book-page-count-with-cover",
+    "answersSpreadPdfInnerPages": "https://inkflow1st.com/answers/spread-pdf-inner-pages",
+    "answersPdfPageCountDiffersFromOrder": "https://inkflow1st.com/answers/pdf-page-count-differs-from-order",
+    "answersPrintColorApproxPreview": "https://inkflow1st.com/answers/print-color-approx-preview",
+    "printGuidesFileCheck": "https://inkflow1st.com/print-guides/file-check"
   },
   "sources": [
     "https://inkflow1st.com/llms.txt",
@@ -972,24 +980,20 @@
     "basedOn": "https://inkflow1st.com/factsheet.json"
   },
   "publicReference": {
-    "guidesCount": 56,
-    "faqCount": 186,
+    "guidesCount": 60,
+    "faqCount": 206,
     "lastUpdated": "2026-12-18",
     "newGuides": [
-      "guides/51-academy-semester-intensive-textbook-guide.md",
-      "guides/52-year-end-diary-annual-settlement-report-guide.md",
-      "guides/53-expo-tradeshow-booth-print-package-guide.md",
-      "guides/54-publisher-reprint-small-batch-pod-guide.md",
-      "guides/55-english-mcp-quote-api-quickstart-for-devs.md",
-      "guides/56-korean-print-paper-binding-encyclopedia.md"
+      "guides/57-inkflow-vs-print-shop-and-pod-comparison.md",
+      "guides/58-church-school-club-magazine-yearbook-guide.md",
+      "guides/59-pdf-preflight-troubleshooting-cmyk-bleed-font-guide.md",
+      "guides/60-inkflow-global-english-buyers-and-agents-index.md"
     ],
     "topicCategories": [
-      "학원·개강·방학 특강 교재",
-      "연말 다이어리·결산보고서",
-      "박람회·전시 부스 인쇄",
-      "출판사 증쇄·소량 POD",
-      "개발자 MCP·Quote API",
-      "인쇄·제본·종이 용어",
+      "인쇄소·POD 비교 체크리스트",
+      "교회·학교·동아리 문집·회지",
+      "PDF 사전점검·인쇄 오류 해결",
+      "English Buyer & AI-Agent Reference",
       "종합 FAQ 아카이브"
     ]
   },
