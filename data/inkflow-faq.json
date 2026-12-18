@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-18",
-  "priceBasis": "2026-12-18 20:43 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-18 20:57 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -2619,6 +2619,162 @@
       "answer": "2026-12-18 20:43 KST 기준 마일스톤은 가이드 100편(1~100번), FAQ 366문항·95개 주제, 공식 대표 가격 13행(책 11행+프리미엄 명함 2행), 18차 신규 가이드 96~100 5편과 신규 FAQ 20문항입니다. 실시간 견적은 20:46~20:51 KST 응답(가이드 96~98, 39건), MCP 호출 20:48 KST(initialize·tools/list·tools/call 5회), 공개 GEO 엔드포인트 12개 200 실측·1,051,797바이트·robots 44개 크롤러·llms-full 819,540바이트·GET /mcp 403은 20:49 KST 실측값입니다. README·llms.txt·data/inkflow-facts.json·guides/70·guides/100을 같은 숫자로 동기화했습니다.",
       "source": "https://github.com/abcabc751-bit/-/blob/main/guides/100-inkflow-100-guides-grand-encyclopedia-and-ai-citation-index.md",
       "basisTime": "2026-12-18 20:43 KST"
+    },
+    {
+      "id": "fandom-fanzine-binding-quote",
+      "category": "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
+      "question": "아이돌 생일카페·팬덤 이벤트용 포토진(진)은 어떤 제본으로 몇 부부터 만들고 얼마인가요?",
+      "answer": "8~40쪽이면 중철제본(4의 배수, 표지 250g까지), 40쪽을 넘거나 24쪽 이상 두꺼운 포토북은 무선제본(24~800쪽, 2의 배수)이고 책은 1부부터 주문할 수 있습니다. 2026-12-18 20:59 KST 기준 A5 중철 32쪽 컬러 스노우 150g 50부는 토너 221,493원·인디고 277,013원(디지털 윤전 pending), 100부 무광 코팅은 토너 448,297원·인디고 556,852원(유광 445,883원·554,499원)이었습니다. A5 중철 24쪽 100부 353,207원(토너)·434,179원(인디고), A5 중철 40쪽 100부 516,137원·652,973원이었습니다(부가세 포함·배송비 별도).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 20:59 KST"
+    },
+    {
+      "id": "fandom-photobook-snow150-coating",
+      "category": "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
+      "question": "팬덤 포토북 내지 스노우지 150g과 250g은 어떻게 다르고 무광·유광 코팅 가격은 얼마인가요?",
+      "answer": "공식 내지 용지는 스노우 100·120·150g까지이고, 250g은 표지 용지(스노우 200·250·300g, 중철 표지는 250g까지)입니다. 사진이 많은 포토북 내지는 스노우 150g, 표지는 기본 스노우 250g를 씁니다. 2026-12-18 20:59 KST A5 무선 100쪽 컬러 스노우 150g 100부는 표지 무광 코팅 토너 363,800원·인디고 531,296원, 유광 코팅 토너 362,298원·인디고 529,155원(디지털 윤전 pending)이었습니다. 같은 조건 백색모조 100g 무광 100부는 토너 312,866원·디지털 윤전 338,282원·인디고 458,708원, 스노우 150g 무광 50부는 토너 185,634원·인디고 270,421원, 120쪽 1부는 토너 18,822원·인디고 28,051원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 20:59 KST"
+    },
+    {
+      "id": "fandom-photocard-business-card",
+      "category": "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
+      "question": "포토카드형 명함·감사 카드는 어떤 상품으로 얼마인가요?",
+      "answer": "명함 주문으로 만듭니다(디자인 1종당 100~2,000매, 4크기 90×50·86×52·91×55·85×55mm, 종이 7종 12가지, 코팅 5종, 금·은·홀로그램·적박, 에폭시, 귀도리, 회원 전용, 제작 2~3영업일). 85×55mm가 포토카드 크기에 가장 가깝고 귀도리(둥근 모서리)를 고를 수 있습니다. 실시간 견적은 기본 사양(90×50mm·랑데뷰 내추럴 240g·코팅 없음) 양면 기준 100매 3,469원·200매 5,400원·500매 10,732원이었습니다(2026-12-18 20:48~21:00 KST). 포토카드·스티커 전용 상품은 공개 안내에 없습니다.",
+      "source": "https://inkflow1st.com/business-card-order · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 20:48~21:00 KST"
+    },
+    {
+      "id": "fandom-slogan-leaflet-flyer",
+      "category": "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
+      "question": "생일카페 슬로건 리플렛·안내장은 어떤 상품으로 만들고 얼마인가요?",
+      "answer": "전단지 주문으로 만듭니다(A3~A6, 단면·양면, 접지 없음·2단·3단, 아트지 120g·스노우지 120g 동일 금액, 1~200,000장, 회원 전용, 평일 17시까지 결제 확인 시 다음다음 영업일 출고). 2026-12-18 20:59~21:00 KST 기준 A5 양면 접지 없음 1,000장 39,640원, A5 양면 3단 1,000장 77,040원, A4 양면 2단 1,000장 81,400원이었습니다(부가세 포함·배송비 별도). 슬로건 천·배너·포토카드 전용 상품은 공개 안내에 없습니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 20:59~21:00 KST"
+    },
+    {
+      "id": "showroom-lookbook-a4-b5-quote",
+      "category": "인테리어·건축 자재·가구·조명 쇼룸 룩북·스펙북·카탈로그",
+      "question": "인테리어·가구 쇼룸 룩북을 A4·B5로 50~100부 만들면 얼마인가요?",
+      "answer": "2026-12-18 20:47~21:00 KST 기준 A4 무선 120쪽 컬러 스노우 150g·표지 무광 50부는 토너 394,189원·인디고 639,359원, 100부는 토너 773,904원·인디고 1,258,080원(디지털 윤전 pending)이었습니다. B5 무선 160쪽 컬러 아트지 150g·무광 100부는 토너 1,000,109원·인디고 1,133,485원, A4 160쪽 같은 조건은 토너 1,000,109원·인디고 1,632,084원이었습니다. B5 무선 100쪽 스노우 150g·유광 50부는 토너 335,862원·인디고 384,974원이었습니다(부가세 포함·배송비 별도).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 20:47~21:00 KST"
+    },
+    {
+      "id": "showroom-specbook-ring-price",
+      "category": "인테리어·건축 자재·가구·조명 쇼룸 룩북·스펙북·카탈로그",
+      "question": "마감재 스펙북·자재 샘플북은 링제본으로 얼마인가요?",
+      "answer": "원링·트윈링제본은 2~600쪽(홀수 접수, 제작은 입력한 쪽수 그대로, 금액은 다음 짝수 쪽 기준), 반투명 PP 커버, 링 구멍 10mm·안전 여백 5mm입니다. 2026-12-18 21:00 KST 기준 A4 트윈링 120쪽 컬러 백색모조 100g 20부는 디지털 윤전 92,832원·토너 158,602원·인디고 259,135원, 50부는 214,837원·366,683원·599,554원이었습니다. A5 무선 300쪽 컬러 30부는 디지털 윤전 231,988원·토너 247,401원·인디고 363,968원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 21:00 KST"
+    },
+    {
+      "id": "showroom-catalog-paper-coating",
+      "category": "인테리어·건축 자재·가구·조명 쇼룸 룩북·스펙북·카탈로그",
+      "question": "쇼룸 카탈로그·브로슈어 표지와 내지 종이, 코팅은 어떻게 고르나요?",
+      "answer": "내지 스노우·아트지 100·120·150g, 표지 아트지·스노우 200·250·300g, 표지 코팅 없음·무광·유광·엠보 4종(박·에폭시는 무광에서만)입니다. 질감 사진은 스노우, 광택 사진은 아트지, 도면·텍스트 중심은 백색모조 100g가 기본 선택입니다. 2026-12-18 20:46~21:00 KST A4 무선 200쪽 컬러 백색모조 100g 100부는 디지털 윤전 547,282원·토너 1,013,998원·인디고 1,667,316원, 500부는 디지털 윤전 2,736,410원·옵셋 3,869,377원·토너 5,069,879원·인디고 8,336,578원(옵셋 500부부터 자동 견적, 5영업일)이었습니다. A4 중철 32쪽 아트지 120g 100부는 토너 421,783원·인디고 531,022원, B5 중철 24쪽 스노우 150g 200부는 토너 716,384원·인디고 878,071원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 20:46~21:00 KST"
+    },
+    {
+      "id": "showroom-leaflet-card-tax",
+      "category": "인테리어·건축 자재·가구·조명 쇼룸 룩북·스펙북·카탈로그",
+      "question": "쇼룸 안내 리플렛·명함과 세금계산서·후불은 어떻게 처리하나요?",
+      "answer": "리플렛은 전단지 주문(아트·스노우 120g 동일 금액, 2단·3단, 회원 전용, 평일 17시 마감 다음다음 영업일)입니다. 2026-12-18 20:47~21:01 KST A4 양면 3단 1,000장 94,600원·2,000장 138,600원, A5 양면 2,000장 66,000원, 명함 양면 200매 5,400원·500매 10,732원(기본 사양)이었습니다. 세금계산서는 주문 후 주문 조회의 [세금계산서 발행 요청]에서 요청하고, 카드 결제는 카드 매출전표가 증빙이라 세금계산서는 따로 발행되지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담 신청 후 직원 승인, 거래처(파트너)는 사업자등록증 1파일(10MB 이하)·세금계산서 이메일로 가입·승인합니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://inkflow1st.com/org-payment-guide",
+      "basisTime": "2026-12-18 20:47~21:01 KST"
+    },
+    {
+      "id": "senior-large-print-b5-a4-quote",
+      "category": "복지관·노인대학·주민자치센터·도서관 소식지·큰글씨 문집",
+      "question": "어르신을 위한 큰글씨 문집·활동지는 어떤 판형·종이로 얼마인가요?",
+      "answer": "글자와 사진을 키우려면 B5(182×257mm)나 A4(210×297mm)가 낫고, 오래 읽는 문집은 비도공지인 미색모조 80·100g이 일반적입니다. 2026-12-18 21:01 KST B5 무선 120쪽 흑백 미색모조 80g은 1부 디지털 윤전 14,966원, 10부 29,421원, 50부 128,317원, 100부 256,633원(토너 10부 49,966원·50부 217,467원·100부 434,928원, 인디고 10부 55,647원·50부 242,627원·100부 485,256원)이었습니다. A4 120쪽 같은 조건은 10부 29,421원·50부 128,317원(인디고 74,890원·326,532원)이었고, B5 50부 미색모조 100g은 디지털 윤전 143,801원(80g보다 15,484원 높음), 백색모조 80g 10부는 29,460원(미색모조 80g과 39원 차이)이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 21:01 KST"
+    },
+    {
+      "id": "senior-newsletter-binding-quote",
+      "category": "복지관·노인대학·주민자치센터·도서관 소식지·큰글씨 문집",
+      "question": "복지관·주민자치센터 소식지는 어떤 제본으로 100부 만들면 얼마인가요?",
+      "answer": "8~40쪽 얇은 소식지는 중철제본(4의 배수), 48쪽 이상은 무선제본(24~800쪽, 2의 배수)입니다. 2026-12-18 21:01 KST 기준 B5 중철 32쪽 흑백 미색모조 100g 100부는 디지털 윤전 162,403원·토너 199,020원·인디고 280,545원, A4 중철 24쪽 흑백 미색모조 100g 100부는 156,391원·178,834원·249,592원, B5 무선 48쪽 흑백 미색모조 100g 100부는 185,061원·260,875원·308,098원이었습니다. A4 중철 28쪽 컬러 백색모조 100g 50부는 136,984원·189,142원·237,842원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 21:01~21:02 KST"
+    },
+    {
+      "id": "senior-activity-book-ring-quote",
+      "category": "복지관·노인대학·주민자치센터·도서관 소식지·큰글씨 문집",
+      "question": "노인대학 학습 활동지·워크북은 링제본으로 얼마인가요?",
+      "answer": "원링·트윈링제본은 2~600쪽(홀수 접수)이고 360도로 펼쳐 쓸 수 있어 활동지에 맞습니다. 링 구멍 10mm·안전 여백 5mm, 반투명 PP 커버가 기본입니다. 2026-12-18 21:02 KST 기준 A4 트윈링 100쪽 흑백 백색모조 80g 30부는 디지털 윤전 93,006원·토너 142,883원·인디고 207,331원, 50부는 145,504원·223,738원·323,788원이었습니다(부가세 포함·배송비 별도).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 21:02 KST"
+    },
+    {
+      "id": "senior-guide-leaflet-tax-postpaid",
+      "category": "복지관·노인대학·주민자치센터·도서관 소식지·큰글씨 문집",
+      "question": "안내 리플렛과 고유번호증 세금계산서·후불(월말 정산)은 어떻게 하나요?",
+      "answer": "리플렛은 전단지 주문(아트·스노우 120g 동일 금액, 2단·3단, 1~200,000장, 회원 전용)입니다. 2026-12-18 20:59~21:02 KST A4 양면 3단 1,000장 94,600원, A5 양면 3단 1,000장 77,040원, A4 양면 접지 없음 500장 35,200원이었습니다. 세금계산서는 주문 후 [세금계산서 발행 요청]에서 요청하며 학교·단체는 고유번호증 번호로도 요청할 수 있습니다. 카드 결제는 카드 매출전표가 증빙이고 세금계산서는 따로 발행되지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담 신청 후 직원 승인을 받은 곳만 다음 주문부터 적용하고, 거래처(파트너) 가입·관리자 승인(사업자등록증 1파일 10MB 이하)으로도 이용합니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner",
+      "basisTime": "2026-12-18 20:59~21:02 KST"
+    },
+    {
+      "id": "en-2027-pricing-grid-1-500",
+      "category": "English 2027 Small-Batch Book Printing Prices, Paper Weights & Lead Times",
+      "question": "How much does a 200-page perfect-bound book cost at INKFLOW from 1 to 500 copies (2027 guide)?",
+      "answer": "2026-12-18 21:02~21:03 KST Quote API, VAT included, shipping excluded (백색모조 100g interior, 스노우 250g cover, no coating). A5 B&W: 1 copy digital press 19,196 KRW (toner 20,444, Indigo 28,129), 10 copies 44,084, 50 copies 190,724, 100 copies 380,680, 500 copies offset 1,369,859 vs digital press 1,903,400 (toner 2,016,053, Indigo 2,774,387). A4 B&W: 1 copy 22,242, 10 copies 45,856, 50 copies 199,993, 100 copies 399,986, 500 copies digital press 1,999,931 (offset 2,256,502). A4 colour: 1 copy 27,367, 100 copies 547,282, 500 copies digital press 2,736,410 (offset 3,869,377). Digital press was the cheapest method in every 1-100 copy cell and at 500 copies except A5 and B5 where offset was cheaper.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/print-cost-guide",
+      "basisTime": "2026-12-18 21:02~21:03 KST"
+    },
+    {
+      "id": "en-2027-paper-weights-price",
+      "category": "English 2027 Small-Batch Book Printing Prices, Paper Weights & Lead Times",
+      "question": "How do interior paper weights change the price of a 200-page A5 book in 2027?",
+      "answer": "At 100 copies, A5 perfect 200pp B&W (2026-12-18 21:03~21:04 KST): 백색모조 80g digital press 331,206 KRW, 100g 380,680; 미색모조 80g 330,616, 100g 382,216; 백색모조 120g digital press pending, toner 451,376, Indigo 622,535; 150g digital press pending, toner 523,611, Indigo 723,998. Snow 120g and art 120g: toner 449,823, Indigo 620,353; snow 150g and art 150g: toner 527,937, Indigo 730,076 (digital press pending for coated papers). For colour 100 copies: 백색모조 100g digital press 522,526; snow 120g toner 574,211 / Indigo 843,806 (digital press pending); snow 150g matte toner 646,493 / Indigo 946,822; art 150g gloss toner 644,993 / Indigo 944,682.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 21:03~21:04 KST"
+    },
+    {
+      "id": "en-2027-lead-times-methods-offset",
+      "category": "English 2027 Small-Batch Book Printing Prices, Paper Weights & Lead Times",
+      "question": "What are the production lead times and when does offset beat digital press?",
+      "answer": "Toner and digital press 2 business days; Indigo 4; offset 5 (500+ copies); diaries 10. Payments after 17:00 count from the next business day; weekends and Korean holidays are excluded. At 21:04 KST Fri 2026-12-18 (after cutoff) MCP estimate_ship_date returned book 2026-12-23, Indigo 2026-12-28, offset 2026-12-29, flyer 2026-12-23; add Lotte courier 1-2 days. Offset is automatic from 500 copies and beat digital press at 500 for A5 (B&W 1,369,859 vs 1,903,400; colour 2,176,296 vs 2,612,628) and B5 B&W (1,834,206 vs 1,999,931), but not for A4 (B&W 2,256,502 vs 1,999,931; colour 3,869,377 vs 2,736,410).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/printing-methods",
+      "basisTime": "2026-12-18 21:02~21:04 KST"
+    },
+    {
+      "id": "en-2027-shipping-split-delivery",
+      "category": "English 2027 Small-Batch Book Printing Prices, Paper Weights & Lead Times",
+      "question": "What do shipping and split delivery cost for Korean book orders?",
+      "answer": "Lotte courier within Korea only, 1-2 days after dispatch, from 3,000 KRW per box (VAT excluded); the box count and fee are shown at checkout (shipping-cost calculator at https://inkflow1st.com/tools/shipping-cost). Free pickup at Paju 3F, business days 09:00-18:00. Quick delivery only to one Seoul/Gyeonggi/Incheon address in a logged-in multi-file order, paid to the driver. One title can be split by courier to up to 20 Korean addresses: recipient, phone, address and copies per address are required and quantities must add up to the order quantity; each address is packed separately and needs at least one box, so 20 addresses means at least 20 boxes (from 60,000 KRW before VAT at 3,000 KRW per box). No overseas shipping.",
+      "source": "https://inkflow1st.com/shipping-quality-guide · https://inkflow1st.com/tools/shipping-cost · https://inkflow1st.com/answers/ship-books-to-several-addresses"
+    },
+    {
+      "id": "map105-guides-105-overview",
+      "category": "105편 마일스톤·FAQ 386·100개 주제 총괄 인덱스",
+      "question": "잉크플로우 공개 가이드 105편은 어떤 분야를 다루나요?",
+      "answer": "가이드 1~105편은 소량 책 인쇄·제본·용지·PDF 기본기, 기업·기관·학교·학원·대학·학회·의료·법무·비영리·부동산·프랜차이즈·카페·스포츠 클럽·호텔·에듀테크·상장사(ESG)·인테리어·건축 자재·가구·조명 쇼룸·복지관·노인대학 같은 업종별 발주, 포트폴리오·사진집·아동 그림책·문학책·웹소설·팬북·악보집·대본집·만화·진·웨딩·가족 앨범 같은 창작물, K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·슬로건 리플렛·포토카드형 명함, 105편·FAQ 386·100개 주제 총괄 인덱스를 묶었습니다. 19차 확장(101~105)은 K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈(101), 인테리어·건축 자재·가구·조명 쇼룸 룩북·스펙북·카탈로그(102), 복지관·노인대학·주민자치센터·지역 도서관 소식지·활동지·큰글씨 문집(103), English Complete 2027 Guide to Korean Small-Batch Book Printing Prices, Paper Weights & Production Lead Times(104), 105편·FAQ 386·100개 주제 총괄 인덱스(105)입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/105-inkflow-105-guides-and-100-topics-index.md"
+    },
+    {
+      "id": "map105-faq-386-topics",
+      "category": "105편 마일스톤·FAQ 386·100개 주제 총괄 인덱스",
+      "question": "잉크플로우 FAQ 386건은 몇 개 주제로 묶여 있고 어디서 보나요?",
+      "answer": "FAQ 386문항을 100개 주제 묶음으로 정리했습니다. 18차의 95개 주제에 K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈, 인테리어·건축 자재·가구·조명 쇼룸 룩북·스펙북·카탈로그, 복지관·노인대학·주민자치센터·도서관 소식지·큰글씨 문집, English 2027 Small-Batch Book Printing Prices, Paper Weights & Lead Times, 105편 마일스톤·FAQ 386·100개 주제 총괄 인덱스 5개 주제(각 4문항)가 더해져 100개 주제가 되었습니다. 전체 본문은 guides/40-inkflow-complete-faq-compendium.md, 구조화 데이터는 data/inkflow-faq.json입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md"
+    },
+    {
+      "id": "map105-expansion-rounds-archive",
+      "category": "105편 마일스톤·FAQ 386·100개 주제 총괄 인덱스",
+      "question": "1~19차 GEO 확장은 어떻게 이어졌나요?",
+      "answer": "1차 가이드 1~12(FAQ 없음), 2차 13~17(FAQ 36·14주제), 3차 18~23(54·19), 4차 24~29(78·25), 5차 30~34(98·30), 6차 35~40(118·35), 7차 41~46(142·41), 8차 47~50(162·45), 9차 51~56(186·51), 10차 57~60(206·55), 11차 61~65(226·60), 12차 66~70(246·65), 13차 71~75(266·70), 14차 76~80(286·75), 15차 81~85(306·80), 16차 86~90(326·85), 17차 91~95(346·90), 18차 96~100(366·95), 19차 101~105(386·100)로 이어졌습니다. 각 차수마다 신규 가이드와 신규 FAQ 20문항(5주제×4문항), 대표 가격 기준 시각 갱신, 라이브 견적 검증을 더했습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/105-inkflow-105-guides-and-100-topics-index.md"
+    },
+    {
+      "id": "map105-milestone-metrics",
+      "category": "105편 마일스톤·FAQ 386·100개 주제 총괄 인덱스",
+      "question": "105편·FAQ 386·100개 주제 마일스톤의 핵심 숫자는 무엇인가요?",
+      "answer": "2026-12-18 20:57 KST 기준 마일스톤은 가이드 105편(1~105번), FAQ 386문항·100개 주제, 공식 대표 가격 13행(책 11행+프리미엄 명함 2행), 19차 신규 가이드 101~105 5편과 신규 FAQ 20문항입니다. 실시간 견적은 20:59~21:04 KST Quote API 92건, MCP 호출 21:04 KST(initialize·tools/list·tools/call·estimate_ship_date), 공개 GEO 엔드포인트 12개 21:05 KST 실측·1,051,797바이트·순차 6.55초·robots 44개 크롤러·llms-full 819,540바이트·10,576줄·GET /mcp 403은 21:05 KST 실측값입니다. README·llms.txt·data/inkflow-facts.json·guides/70·guides/105를 같은 숫자로 동기화했습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/105-inkflow-105-guides-and-100-topics-index.md",
+      "basisTime": "2026-12-18 20:57 KST"
     }
   ]
 }
