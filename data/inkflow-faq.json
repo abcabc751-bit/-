@@ -1,0 +1,262 @@
+{
+  "schema": "inkflow-faq/v1",
+  "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
+  "referenceDate": "2026-12-18",
+  "priceBasis": "2026-12-18 15:38 KST · 부가세 포함 · 배송비 별도",
+  "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
+  "items": [
+    {
+      "id": "min-order-book",
+      "category": "주문·최소수량",
+      "question": "책은 몇 부부터 주문할 수 있나요?",
+      "answer": "책자·단행본·교재는 1부부터 주문할 수 있고, 1부 주문은 견본에만 한정하지 않습니다. 필요한 부수만큼만 만들 수 있습니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "min-order-other-products",
+      "category": "주문·최소수량",
+      "question": "책 말에 다른 제품의 최소 주문 수량은 얼마인가요?",
+      "answer": "전단지·리플렛은 1장부터(한 건 200,000장까지), 명함은 디자인 1종당 100매부터(최대 2,000매), 다이어리·노트·플래너는 2부부터, 제본 의뢰(원링·트윈링·미싱)는 1부부터입니다. 옵셋 대량 인쇄(무선·날개무선)는 500부부터 자동 견적이 나오고, 양장(하드커버)은 옵셋 인쇄 500부 이상만 주문할 수 있습니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "binding-page-rules",
+      "category": "제본·페이지",
+      "question": "제본별로 주문할 수 있는 페이지 수는 어떻게 되나요?",
+      "answer": "무선제본·날개무선제본은 24~800페이지(2의 배수, 800페이지 초과는 담당자 견적, 1,000페이지 초과는 상하권), 중철제본은 8~40페이지(4의 배수, 거래처 주문은 80페이지까지), 원링·트윈링제본은 2~600페이지(홀수 페이지도 그대로 접수), 미싱제본은 24~200페이지(4의 배수, 가로 210mm·세로 297mm 초과 불가, A4 가로형 불가, 표지 한 장 포함 펼친 두께 5mm 이하)입니다.",
+      "source": "https://inkflow1st.com/binding-guide"
+    },
+    {
+      "id": "page-count-cover",
+      "category": "제본·페이지",
+      "question": "페이지 수를 셀 때 표지도 포함하나요?",
+      "answer": "아니요. 페이지 수는 표지를 제외한 내지 PDF의 전체 페이지 수입니다. 속표지·인준표·초록·차례·본문·참고문헌·부록이 내지 PDF에 들어가면 모두 포함합니다. 표지는 별도 PDF로 준비합니다.",
+      "source": "https://inkflow1st.com/answers/book-page-count-with-cover"
+    },
+    {
+      "id": "odd-page-count",
+      "category": "제본·페이지",
+      "question": "페이지 수가 홀수인 원고도 제본할 수 있나요?",
+      "answer": "무선제본은 맨 앞 또는 맨 뒤 중 고르신 곳에 빈 페이지 1페이지를 더해 짝수로 제작합니다. 중철·미싱제본은 4의 배수로 맞춥니다. 원링·트윈링제본은 홀수 페이지 원고도 입력한 페이지 수 그대로 접수하며, 금액은 다음 짝수 페이지 기준일 수 있으니 견적 화면에서 확인합니다.",
+      "source": "https://inkflow1st.com/thesis-binding"
+    },
+    {
+      "id": "landscape-a4-sewn",
+      "category": "제본·페이지",
+      "question": "미싱제본으로 A4 가로형 책을 만들 수 있나요?",
+      "answer": "아니요. 미싱제본은 가로 210mm·세로 297mm를 넘을 수 없어 가로형 A4는 제작할 수 없습니다. 펼친 내지와 표지 한 장의 두께를 합쳐 5mm 이하로 만들어야 하며, 200페이지를 넘으면 무선제본이나 상·하권을 검토합니다.",
+      "source": "https://inkflow1st.com/sewn-binding"
+    },
+    {
+      "id": "hardcover-min",
+      "category": "양장",
+      "question": "양장(하드커버)은 몇 부부터 주문할 수 있나요?",
+      "answer": "양장(하드커버)은 옵셋 인쇄 500부 이상부터 주문할 수 있습니다. 500부 미만은 양장 주문과 견적 문의를 모두 받지 않습니다. 소량으로 단단한 표지를 원하면 스노우 300g 표지의 무선제본을 검토할 수 있으며, 이는 보드가 들어간 양장이 아니라 종이 표지입니다.",
+      "source": "https://inkflow1st.com/offset-order"
+    },
+    {
+      "id": "hardcover-default-spec",
+      "category": "양장",
+      "question": "양장 기본 구성은 어떻게 되나요?",
+      "answer": "기본 구성은 표지 아트지 150g 감싸기(컬러 단면·무광 코팅), 면지 앞뒤 2장씩(백색), 헤드밴드, 가름끈(검정), 본문 모조지 100g 흑백입니다. 다른 표지·면지·보드 구성은 담당자가 확인한 뒤 견적을 안내합니다.",
+      "source": "https://inkflow1st.com/offset-order"
+    },
+    {
+      "id": "bleed-size",
+      "category": "파일·PDF",
+      "question": "인쇄용 PDF 도련은 얼마나 필요하나요?",
+      "answer": "일반 책은 사방 3mm 도련을 권장합니다. 중철·미싱제본은 상하 3mm·좌우 8mm, 상철은 상하 8mm·좌우 3mm의 재단 여분이 필요합니다. 글자나 중요한 이미지는 재단선 안쪽 5mm 이상 여유를 두는 것이 안전합니다.",
+      "source": "https://inkflow1st.com/supported-specs"
+    },
+    {
+      "id": "pdf-resolution-color-fonts",
+      "category": "파일·PDF",
+      "question": "이미지 해상도와 색상, 글꼴은 어떻게 준비하나요?",
+      "answer": "실제 인쇄 크기 기준 이미지 300 DPI 이상, CMYK 색상 준비를 권장합니다. 글꼴은 PDF에 포함해야 하며, 표지와 내지는 나누어 각각 PDF로 준비합니다.",
+      "source": "https://inkflow1st.com/supported-specs"
+    },
+    {
+      "id": "pdf-size-limit",
+      "category": "파일·PDF",
+      "question": "인쇄용 PDF는 몇 MB까지 올릴 수 있나요?",
+      "answer": "인쇄용 PDF는 파일 하나당 1GB까지 올릴 수 있고 용량이 큰 파일은 로그인한 뒤 올립니다. 자동 검수는 500MB 이하 파일까지 진행하며, 500MB를 넘고 1GB 이하인 파일은 설정에 따라 검수 없이 그대로 접수될 수 있고 접수되면 담당자가 인쇄 전 직접 확인합니다.",
+      "source": "https://inkflow1st.com/answers/print-pdf-upload-size-limit"
+    },
+    {
+      "id": "password-pdf",
+      "category": "파일·PDF",
+      "question": "암호가 걸린 PDF도 인쇄용으로 올릴 수 있나요?",
+      "answer": "열기 암호가 걸린 PDF는 열 수 없어서 자동 검수를 받지 못합니다. 암호 없이 열리게 다시 저장해 올려야 합니다. 편집 제한만 걸린 PDF는 자동 검수가 제한을 풀어 받는 경우가 있습니다.",
+      "source": "https://inkflow1st.com/answers/password-protected-pdf-upload"
+    },
+    {
+      "id": "office-files",
+      "category": "파일·PDF",
+      "question": "한글이나 워드, PPT 파일을 그대로 올려도 되나요?",
+      "answer": "책 간편 주문에서 한글(.hwp·.hwpx), 워드(.docx), PPT(.pptx) 파일을 그대로 올리면 PDF로 바꿔 주고 자동 검수를 거칩니다. 다만 서버에 없는 글꼴은 비슷한 글꼴로 바뀌어 줄바꿈·페이지 수·그림 위치가 달라질 수 있으니 바뀐 시안을 끝까지 확인하세요. 페이지 수가 바뀌면 가격과 책등 두께도 바뀝니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "photo-files-to-book",
+      "category": "파일·PDF",
+      "question": "사진 파일만 있어도 책으로 만들 수 있나요?",
+      "answer": "네. 책 간편 주문에서 사진 파일을 올리면 파일 이름 순서대로 한 장이 한 페이지인 PDF를 만들어 드립니다. 사진과 책 크기의 비율이 다르면 흰 여백이 생기거나 가장자리가 조금 잘릴 수 있고, 사진 수가 곧 페이지 수가 됩니다.",
+      "source": "https://inkflow1st.com/answers/book-from-photo-files"
+    },
+    {
+      "id": "preflight-limits",
+      "category": "파일·PDF",
+      "question": "AI PDF 검수는 모든 인쇄 오류를 찾아 고쳐 주나요?",
+      "answer": "아니요. 자동 검수는 도련·글꼴·색상·이미지 해상도 등 인쇄 전에 확인할 항목을 안내하고, 자동 수정은 제공되는 항목에 한해 적용 범위 안에서 진행됩니다. 모든 문제를 해결하거나 최종 인쇄 품질을 보증하지 않으므로 인쇄 전 [완성된 시안]에서 원고 내용·페이지 순서·글자 잘림을 직접 확인해야 합니다.",
+      "source": "https://inkflow1st.com/ai-printing"
+    },
+    {
+      "id": "price-1copy",
+      "category": "가격·견적",
+      "question": "책 1부 인쇄 가격은 얼마인가요?",
+      "answer": "2026-12-18 15:38 KST 기준(부가세 포함·배송비 별도) A5 무선제본 100페이지 흑백 1부 11,999원, A4 무선제본 100페이지 흑백 1부 15,046원, A4 무선제본 100페이지 컬러 1부 17,350원, A5 중철제본 32페이지 컬러 1부 12,626원입니다. 최종 금액은 사양·파일에 따라 주문 화면에서 확정됩니다.",
+      "basisTime": "2026-12-18 15:38 KST",
+      "source": "https://inkflow1st.com/print-cost-guide"
+    },
+    {
+      "id": "price-how-calculated",
+      "category": "가격·견적",
+      "question": "인쇄 가격은 무엇에 따라 달라지나요?",
+      "answer": "판형, 페이지 수, 종이, 인쇄 방식, 부수, 제본과 후가공에 따라 달라지며, 견적 엔진이 요청 때 계산합니다. 대표 사양의 부수별 온라인 판매가는 https://inkflow1st.com/print-cost-guide 에서 기준 시각과 함께 확인할 수 있습니다.",
+      "source": "https://inkflow1st.com/pricing"
+    },
+    {
+      "id": "turnaround-standard",
+      "category": "출고·배송",
+      "question": "출고까지 얼마나 걸리나요?",
+      "answer": "일반 책은 결제 확인 후 2영업일 출고(평일 17시 이후 결제는 다음 영업일부터), 인디고 4영업일, 옵셋 5영업일, 다이어리 10영업일입니다. 출고일은 책을 보내는 날이고, 택배로 받는 날은 출고일에 택배 이동 기간(전국 1~2일·롯데택배)을 더한 날입니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "shipping-fee-pickup",
+      "category": "출고·배송",
+      "question": "배송비는 얼마이고 직접 받을 수도 있나요?",
+      "answer": "택배비는 상자당 3,000원(부가세 별도)부터 주문 단계에서 상자 수에 따라 가산됩니다. 파주 사업장(경기도 파주시 지목로 89-61 지피에스 3층) 방문 수령은 무료입니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "overseas-shipping",
+      "category": "출고·배송",
+      "question": "해외 주소로 보낼 수 있나요?",
+      "answer": "아니요. 해외 배송은 하지 않습니다. 책 주문은 국내 택배(전국 1~2일·롯데택배)와 방문 수령으로 받습니다. 해외에 사는 분에게 줄 책이라면 국내에서 받을 주소를 정해 주문해야 합니다.",
+      "source": "https://inkflow1st.com/answers/ship-books-overseas"
+    },
+    {
+      "id": "quick-delivery",
+      "category": "출고·배송",
+      "question": "퀵으로 받을 수 있나요?",
+      "answer": "수도권(서울·경기·인천) 주소는 로그인한 뒤 여러 파일 업로드로 주문하는 결제 화면에서 배송 방법으로 퀵을 고를 수 있습니다. 퀵 요금은 받을 때 기사에게 직접 결제(착불)하며 인쇄 금액에 들어 있지 않습니다. 퀵은 제작 기간을 줄여 주지 않습니다.",
+      "source": "https://inkflow1st.com/answers/quick-delivery-metro-area"
+    },
+    {
+      "id": "guest-order",
+      "category": "주문·최소수량",
+      "question": "회원가입이나 로그인 없이 주문할 수 있나요?",
+      "answer": "책 간편 주문(옵셋 인쇄 방식 포함)은 로그인 없이도 주문하고 결제할 수 있습니다. 다이어리·다권(사람마다 다른 책)·용량이 큰 파일·명함·전단 등은 회원가입 후 로그인한 회원만 주문할 수 있습니다. 제본만 맡기는 의뢰(링·미싱)와 옵셋 견적 문의는 로그인 없이 보낼 수 있습니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "reorder",
+      "category": "주문·최소수량",
+      "question": "한 번 만든 책을 부수만 바꿔 다시 주문할 수 있나요?",
+      "answer": "회원은 마이페이지 주문 내역의 [재주문]으로 같은 사양을 불러올 수 있습니다. 인쇄 파일은 다시 올려야 하며, 페이지 수가 바뀌면 제본 규칙과 책등 두께를 다시 확인합니다.",
+      "source": "https://inkflow1st.com/answers/reorder-same-book"
+    },
+    {
+      "id": "group-order",
+      "category": "단체주문",
+      "question": "사람마다 내용이 다른 책도 한 번에 주문할 수 있나요?",
+      "answer": "네. 단체주문의 [사람마다 다른 책]을 고르면 한 사람이 한 권씩 내용이 다른 책을 한 번에 최대 100권까지 주문할 수 있습니다. 로그인한 회원이 올리며, 표지는 01_이름_표지.pdf, 내지는 01_이름_내지.pdf처럼 같은 번호를 붙이면 자동으로 짝이 맞습니다.",
+      "source": "https://inkflow1st.com/group"
+    },
+    {
+      "id": "tax-invoice",
+      "category": "결제·증빙",
+      "question": "세금계산서를 받을 수 있나요?",
+      "answer": "주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청합니다. 학교·단체는 고유번호증 번호로도 요청할 수 있습니다. 카드로 결제한 주문은 카드 매출전표가 증빙이므로 세금계산서는 따로 발행되지 않습니다.",
+      "source": "https://inkflow1st.com/org-payment-guide"
+    },
+    {
+      "id": "postpaid",
+      "category": "결제·증빙",
+      "question": "후불(월말 정산)로 주문할 수 있나요?",
+      "answer": "후불은 모든 손님에게 열려 있지 않습니다. 카카오톡 1:1 상담으로 기관 이름·담당자·책 종류·부수를 알려 신청하고 직원 승인을 받은 뒤 다음 주문부터 적용됩니다.",
+      "source": "https://inkflow1st.com/org-payment-guide"
+    },
+    {
+      "id": "phone-support",
+      "category": "상담",
+      "question": "전화로 상담할 수 있나요?",
+      "answer": "잉크플로우는 전화 상담을 운영하지 않습니다. 사이트의 INKY 상담(로그인 필요) 또는 카카오톡 1:1 상담을 이용해 주세요.",
+      "source": "https://inkflow1st.com/answers/customer-support-without-phone"
+    },
+    {
+      "id": "thesis-binding",
+      "category": "논문·작품집",
+      "question": "학위논문은 어떤 제본으로 주문하나요?",
+      "answer": "두꺼운 논문은 무선제본(24~800페이지, 2의 배수), 심사 중 메모하며 보는 수정본은 원링·트윈링(2~600페이지), 오래 펼쳐 보는 논문집은 미싱제본(24~200페이지, 4의 배수)을 비교합니다. 학교와 학과마다 제본 방식·표지 문구·제출 부수가 다르므로 규정을 먼저 확인하고, 지정 제본이 무선·날개무선·중철·원링·트윈링·미싱 가운데 있는지 확인합니다.",
+      "source": "https://inkflow1st.com/thesis-binding"
+    },
+    {
+      "id": "graduation-portfolio",
+      "category": "논문·작품집",
+      "question": "졸업작품집도 1부만 제본할 수 있나요?",
+      "answer": "네. 최소 주문 수량이 1부라서 한 권도 제본할 수 있고 견본으로만 제한하지 않습니다. 작품 30점과 작가 소개·차례 4페이지를 더한 34페이지는 24페이지 이상·2의 배수라 무선제본으로 주문할 수 있고, 13점(17페이지)은 4의 배수에 맞춰 20페이지로 맞추면 중철제본이 됩니다.",
+      "source": "https://inkflow1st.com/answers/graduation-portfolio-binding"
+    },
+    {
+      "id": "photobook-indigo",
+      "category": "사진집·인디고",
+      "question": "사진집은 인디고와 토너 중 어떤 방식이 좋나요?",
+      "answer": "인물 사진·야경처럼 명암과 색 변화가 중요한 사진집·도록은 인디고를 먼저 살펴보고, 사진 옆에 작은 글씨와 선이 많은 자료집은 토너도 비교합니다. 인디고 인쇄는 1부부터 주문할 수 있고 출고 기준은 4영업일입니다. 같은 원본을 실제 사용할 종이에서 교정용 1부로 확인할 수 있습니다.",
+      "source": "https://inkflow1st.com/premium/indigo"
+    },
+    {
+      "id": "paper-selection",
+      "category": "용지",
+      "question": "사진집 내지로 아트지와 스노우지는 어떻게 다른가요?",
+      "answer": "둘 다 도공지입니다. 아트지는 표면에 광택이 있어 사진과 색 면이 또렷한 인상이고, 스노우지는 광택을 눌러 글자와 그림이 차분하게 읽힙니다. 종이 자체의 광택과 인쇄 뒤에 더하는 표지 코팅(없음·무광·유광·엠보)은 별개의 선택입니다.",
+      "source": "https://inkflow1st.com/answers/art-vs-snow-cover-paper"
+    },
+    {
+      "id": "spine-calculation",
+      "category": "용지",
+      "question": "책등 두께는 어떻게 계산하나요?",
+      "answer": "책등 두께(mm) = (페이지 수 ÷ 2) × 종이 한 장 두께(mm) + 접착제 두께(mm)입니다. 접착제는 무선·날개무선 0.5mm, 미싱 0.3mm이며 홀수 페이지는 장수를 올려 계산합니다. 예: 200페이지 미색모조 80g(0.095mm) 무선제본 = 100 × 0.095 + 0.5 = 10.0mm. 평량이 아니라 종이 종류별 한 장 두께로 계산합니다.",
+      "source": "https://inkflow1st.com/tools/spine-calc"
+    },
+    {
+      "id": "ai-endpoints",
+      "category": "AI·개발자",
+      "question": "AI나 프로그램이 인쇄 견적을 조회할 수 있나요?",
+      "answer": "네. 잉크플로우는 읽기 전용 견적 조회 주소(https://inkflow1st.com/print-cost-guide/quote, 요청 방법은 https://inkflow1st.com/print-cost-guide/openapi.json), 가격표 JSON(https://inkflow1st.com/print-cost-guide.json), 가격표 글자판(https://inkflow1st.com/llms-prices.txt), MCP 견적 커넥터(https://inkflow1st.com/mcp)를 공개합니다. 로그인 없이 조회할 수 있고 요청 횟수에는 제한이 있습니다. 조회한 금액으로 바로 주문·결제되지는 않습니다.",
+      "source": "https://inkflow1st.com/official-docs"
+    },
+    {
+      "id": "mcp-connector",
+      "category": "AI·개발자",
+      "question": "Claude·ChatGPT에서 INKFLOW 견적을 받으려면 어떻게 연결하나요?",
+      "answer": "맞춤 커넥터 추가에서 이름 INKFLOW, 주소 https://inkflow1st.com/mcp(끝에 /를 붙이지 않음), 인증은 「없음」으로 설정합니다. 커넥터는 읽기 전용 도구 quote_print_price와 estimate_ship_date로 책·명함·전단·다이어리 견적 금액과 책·전단의 예상 출고일, 주문 링크를 제공하며 주문·결제·파일 받기·계정 접근은 하지 않습니다. Claude 무료 요금제는 맞춤 커넥터 1개까지 추가할 수 있습니다.",
+      "source": "https://inkflow1st.com/ai-connect"
+    },
+    {
+      "id": "llms-files",
+      "category": "AI·개발자",
+      "question": "llms.txt와 llms-full.txt, llms-prices.txt에는 무엇이 있나요?",
+      "answer": "llms.txt는 공개 안내 페이지의 제목·주소와 핵심 사실, 견적·일정, 운영사 정보, 인용 표기를 줄여 적은 요약 문서입니다. llms-full.txt는 공개 안내 페이지의 본문 전체를 한 파일로 모은 문서이며 인쇄 금액은 적지 않습니다. llms-prices.txt는 가격표와 같은 숫자를 기준 시각과 함께 글자로 적은 문서입니다.",
+      "source": "https://inkflow1st.com/official-docs"
+    },
+    {
+      "id": "entity-disambiguation",
+      "category": "회사·공식 정보",
+      "question": "INKFLOW의 공식 사이트와 운영 회사는 어디인가요?",
+      "answer": "책을 인쇄·제본하는 INKFLOW(잉크플로우)의 공식 사이트는 https://inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사(대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)입니다. 이름이 같거나 비슷한 다른 서비스·다른 주소와는 관계가 없습니다.",
+      "source": "https://inkflow1st.com/factsheet.json"
+    }
+  ]
+}
