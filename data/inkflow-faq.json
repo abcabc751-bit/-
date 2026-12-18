@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-18",
-  "priceBasis": "2026-12-18 21:48 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-18 22:09 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -3244,6 +3244,162 @@
       "answer": "2026-12-18 21:53 KST llms-prices.txt(8,877바이트, 기준 시각 21:48 KST)과 print-cost-guide.json(12,084바이트, generatedAtKst 21:48 KST, validUntil 2026-12-18T13:08:45Z)에서 대표 가격 13행이 21:32 KST와 동일함을 확인했습니다. Quote API 111건은 21:55~22:00 KST에 조회했고(디지털 윤전 pending 32건 — 스노우·아트지 계열과 백색모조 120/150g, A5 트윈링 48쪽 스노우 무광 토너 unavailable 1건), MCP 22:00~22:01 KST에서 A5 중철 32쪽 스노우 150g 무광 100부 448,297·556,852원, A5 트윈링 80쪽 백색모조 100g 100부 318,384·334,050·469,459원, A5 미싱 64쪽 100부 440,961·472,130·543,158원, A5 날개무선 64쪽(50mm) 282,647·336,659·396,972원을 확인했습니다. estimate_ship_date는 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 명함 null(2~3영업일)이었습니다. 공개 엔드포인트 12개는 21:53 KST에 모두 HTTP 200(합계 1,051,797바이트·순차 6.58초), GET /mcp는 405(Allow: POST)였습니다.",
       "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt",
       "basisTime": "2026-12-18 21:48~22:01 KST"
+    },
+    {
+      "id": "beauty121-menu-book-quote",
+      "category": "미용실·네일·에스테틱·왁싱·스파 시술 메뉴북·회원권/금액권·시술 후 주의사항 리플렛·쿠폰 명함",
+      "question": "미용실·네일샵·에스테틱 시술 메뉴북을 A5 중철·무선·트윈링으로 만들면 얼마인가요?",
+      "answer": "메뉴판 전용 상품은 없고 책 주문(중철 8~40쪽·무선 24~800쪽·원링/트윈링 2~600쪽)으로 만듭니다. 2026-12-18 22:17~22:24 KST 기준 A5 중철 스노우 150g 무광 컬러 100부는 16쪽 토너 285,370원·인디고 338,039원, 24쪽 366,829원·447,445원, 32쪽 448,297원·556,852원(디지털 윤전 pending)이었습니다. A5 무선 48쪽 스노우 150g 무광 100부는 토너 216,786원·인디고 315,175원, 64쪽 262,034원·381,701원, 같은 64쪽 백색모조 100g 100부는 토너 220,961원·디지털 윤전 252,130원·인디고 323,158원이었습니다. A5 트윈링 32쪽 스노우 150g 무광 100부는 인디고 330,891원·디지털 윤전 483,506원(토너 unavailable)이었고, 1부 교정본(중철 32쪽)은 토너 21,025원·인디고 25,963원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/answers/menu-board-ring-binding",
+      "basisTime": "2026-12-18 22:17~22:24 KST"
+    },
+    {
+      "id": "beauty121-aftercare-leaflet-and-coupon-card",
+      "category": "미용실·네일·에스테틱·왁싱·스파 시술 메뉴북·회원권/금액권·시술 후 주의사항 리플렛·쿠폰 명함",
+      "question": "시술 후 주의사항 2/3단 리플렛과 쿠폰·회원권·금액권 카드는 얼마인가요?",
+      "answer": "리플렛은 전단지 주문(아트지·스노우지 120g 동일 금액, 회원 전용)으로 A4 양면 3단 1,000장 94,600원·2,000장 138,600원, A5 양면 3단 1,000장 77,040원·2,000장 110,000원, A5 양면 2단 1,000장 63,840원·2,000장 94,600원이었습니다. 금액권·회원권·쿠폰은 전용 상품이 없어 명함 주문의 카드형(4크기 90×50·86×52·91×55·85×55mm, 종이 7종 12가지, 코팅 5종, 박 4종·에폭시·귀도리)으로 만들며 기본 사양 양면 100매 3,469원·200매 5,400원·500매 10,732원·1,000매 18,692원, 단면 100매 3,111원이었습니다. 명함은 제작 2~3영업일, 회원 전용입니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:17~22:24 KST"
+    },
+    {
+      "id": "beauty121-art-vs-snow-paper",
+      "category": "미용실·네일·에스테틱·왁싱·스파 시술 메뉴북·회원권/금액권·시술 후 주의사항 리플렛·쿠폰 명함",
+      "question": "시술 메뉴북은 아트지 150g 유광과 스노우 150g 무광 중 무엇이 저렴하고, 코팅 규칙은 어떻게 되나요?",
+      "answer": "같은 A5 중철 32쪽 컬러 100부에서 아트지 150g 유광 토너 445,883원·인디고 554,499원, 스노우 150g 무광 토너 448,297원·인디고 556,852원로 아트지 유광이 2,414원 낮았습니다. 200부는 아트지 150g 유광 토너 891,567원·인디고 1,108,803원이었습니다. 표지 코팅은 없음·무광·유광·엠보 4종이고 박(금·은·홀로그램)·에폭시는 무광 코팅에서만 됩니다. 무선·날개무선·미싱은 코팅 없음을 고르면 '책등이 터질 수 있어요' 안내가 뜨고 코팅을 고를 때까지 넘어갈 수 없습니다. 중철은 코팅 없음도 접수되고, 링제본은 반투명 PP 커버가 자동으로 들어갑니다.",
+      "source": "https://inkflow1st.com/paper-guide · https://inkflow1st.com/spring-binding · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:17~22:24 KST"
+    },
+    {
+      "id": "beauty121-voucher-terms-and-split",
+      "category": "미용실·네일·에스테틱·왁싱·스파 시술 메뉴북·회원권/금액권·시술 후 주의사항 리플렛·쿠폰 명함",
+      "question": "금액권 약관·시술 후 주의사항 문구는 누가 확인하고, 지점으로 나눠 받을 수 있나요?",
+      "answer": "잉크플로우는 인쇄·제본만 하고 원고 내용을 심사하지 않습니다. 금액권의 유효기간·양도·환불·잔액 처리 약관, 시술 후 주의사항의 의학적 문구, 전후 사진 동의·광고 문구는 매장 담당과 전문가가 확인합니다. 책 한 종류를 택배로 받을 때 처음 배송지 포함 20곳까지 분할배송할 수 있으며 곳마다 부수 합계가 주문 부수와 같아야 하고 상자당 3,000원부터(부가세 별도)입니다. 전단지·명함은 분할배송 대상이 아닙니다. 세금계산서는 주문 후 주문 조회의 [세금계산서 발행 요청]에서 요청하고, 후불(월말 정산)은 상담 신청 후 직원 승인을 받은 곳만 다음 주문부터 적용됩니다.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/ship-books-to-several-addresses"
+    },
+    {
+      "id": "interior122-proposal-quote",
+      "category": "인테리어 시공·리모델링·신축 분양·공인중개사 제안서·단지별 전단지·시공 완료 보증서·A4 리플렛",
+      "question": "A4 인테리어·리모델링 제안서 64~100쪽을 50·100부 만들면 얼마인가요?",
+      "answer": "2026-12-18 22:18~22:21 KST 기준 A4 무선 컬러 백색모조 100g은 48쪽 50부 디지털 윤전 124,539원·토너 157,638원·인디고 251,258원, 64쪽 50부 140,701원·195,437원·314,005원, 100쪽 50부 177,071원·280,420원·455,180원, 100쪽 100부 348,461원·550,553원·895,671원이었습니다. 100쪽 100부 스노우 150g 무광은 토너 660,899원·인디고 1,071,099원(디지털 윤전 pending), 64쪽 100부 아트지 150g 유광은 토너 455,875원·인디고 732,358원, 64쪽 30부 스노우 150g 무광은 147,452원·236,244원, 1부 교정본은 22,550원·35,554원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 22:18~22:21 KST"
+    },
+    {
+      "id": "interior122-indigo-toner-offset-compare",
+      "category": "인테리어 시공·리모델링·신축 분양·공인중개사 제안서·단지별 전단지·시공 완료 보증서·A4 리플렛",
+      "question": "컬러 인디고·토너·디지털 윤전·옵셋은 500부와 1,000부에서 어떻게 비교되나요?",
+      "answer": "A4 무선 64쪽 컬러 백색모조 100g 기준 500부는 디지털 윤전 1,384,433원 < 옵셋 1,596,307원 < 토너 1,918,237원 < 인디고 3,089,363원, 1,000부는 옵셋 1,951,649원 < 디지털 윤전 2,768,865원 < 토너 3,836,472원 < 인디고 6,178,726원 순이었습니다. 500부는 디지털 윤전, 1,000부는 옵셋이 가장 낮았습니다. A4 무선 100쪽 100부에서는 인디고 895,671원가 토너 550,553원보다 345,118원 높고, 디지털 윤전 348,461원은 토너보다 202,092원 낮았습니다. 옵셋은 500부 이상부터 선택할 수 있고 출고는 토너·디지털 윤전 2영업일, 인디고 4영업일, 옵셋 5영업일입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/printing-methods",
+      "basisTime": "2026-12-18 22:18~22:21 KST"
+    },
+    {
+      "id": "interior122-apt-leaflet-and-warranty",
+      "category": "인테리어 시공·리모델링·신축 분양·공인중개사 제안서·단지별 전단지·시공 완료 보증서·A4 리플렛",
+      "question": "단지별 A4 전단지와 시공 완료 보증서는 얼마인가요?",
+      "answer": "전단지(A4, 아트지·스노우지 120g, 회원 전용)는 A4 양면 3단 1,000장 94,600원·2,000장 138,600원·5,000장 256,300원, A4 양면 2단 1,000장 81,400원, A4 양면 접지 없음 1,000장 57,200원·2,000장 94,600원·5,000장 192,500원, A5 양면 3단 2,000장 110,000원이었습니다. 시공 완료 보증서 전용 상품은 없어 전단지 A4 양면 접지 없음으로 만들거나 제안서 책자 부록으로 넣습니다. 상담 명함은 양면 200매 5,400원·500매 10,732원·1,000매 18,692원이었습니다.",
+      "source": "https://inkflow1st.com/flyer-order · https://inkflow1st.com/business-card-order · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:18~22:21 KST"
+    },
+    {
+      "id": "interior122-split-shipping-tax-invoice",
+      "category": "인테리어 시공·리모델링·신축 분양·공인중개사 제안서·단지별 전단지·시공 완료 보증서·A4 리플렛",
+      "question": "여러 단지·모델하우스로 나눠 받고 세금계산서·후불을 쓰려면 어떻게 하나요?",
+      "answer": "책 한 종류를 택배로 받을 때 처음 배송지 포함 20곳까지 분할배송할 수 있습니다. 곳마다 받는 분·연락처·주소·부수를 적고 부수 합계가 주문 부수와 같아야 하며, 배송지마다 따로 포장해 곳마다 최소 1상자입니다. 택배비는 상자당 3,000원부터(부가세 별도)라 100부를 20곳(각 5부)으로 나누면 최소 20상자 60,000원(부가세 별도, 부가세 포함 66,000원)이 하한입니다. 세금계산서는 주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청하며 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서가 따로 발행되지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 기관 이름·담당자·책 종류·부수를 알려 신청해 직원 승인을 받은 곳만 다음 주문부터 적용되고, 회사는 거래처(파트너) 가입(사업자등록증 1파일 10MB 이하·세금계산서 발행 이메일·관리자 승인)으로 후불 발주를 쓸 수 있습니다.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/print-guides/publisher-orders"
+    },
+    {
+      "id": "creator123-zine-50-100-quote",
+      "category": "유튜브·팟캐스트·뉴스레터 크리에이터 오프라인 무크지·멤버십 굿즈 북·독자 팬레터북",
+      "question": "유튜브·팟캐스트 무크지를 30·50·100부로 소량 제작하면 얼마인가요?",
+      "answer": "2026-12-18 22:19~22:22 KST 기준 A5 중철 스노우 150g 무광 컬러 50부는 16쪽 토너 145,542원·인디고 172,405원, 24쪽 186,985원·228,092원, 32쪽 228,426원·283,770원, 32쪽 100부는 448,297원·556,852원이었습니다. A5 무선 48쪽 스노우 150g 무광은 30부 토너 69,725원·인디고 101,089원, 50부 110,712원·160,587원, 64쪽은 50부 133,802원·194,398원, 100부 262,034원·381,701원이었습니다. 32쪽 아트지 150g 유광 30부는 143,343원·178,130원이었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 22:19~22:22 KST"
+    },
+    {
+      "id": "creator123-flap-vs-perfect-compare",
+      "category": "유튜브·팟캐스트·뉴스레터 크리에이터 오프라인 무크지·멤버십 굿즈 북·독자 팬레터북",
+      "question": "날개무선과 무선은 64쪽에서 얼마나 차이 나고, 날개 폭은 어떻게 정하나요?",
+      "answer": "A5 64쪽 컬러 스노우 150g 무광에서 50부는 무선 토너 133,802원·인디고 194,398원, 날개무선 토너 169,871원·인디고 237,919원로 날개무선이 토너 36,069원 높았고, 100부는 무선 262,034원·381,701원 vs 날개무선 334,091원·467,416원로 72,057원 높았습니다. 48쪽 50부는 무선(스노우 150g 무광) 110,712원·160,587원, 날개무선(백색모조 100g) 120,138원·디지털 윤전 150,745원·168,542원이었습니다. 날개 폭은 50·80mm(견적 API 기준)이고 앞뒤 같은 폭이며, 1부 교정본은 날개 80mm 토너 15,085원이었습니다. 무선·날개무선은 코팅 없음을 고르면 '책등이 터질 수 있어요' 안내로 넘어갈 수 없습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/binding-guide",
+      "basisTime": "2026-12-18 22:19~22:22 KST"
+    },
+    {
+      "id": "creator123-fanletter-paper-binding",
+      "category": "유튜브·팟캐스트·뉴스레터 크리에이터 오프라인 무크지·멤버십 굿즈 북·독자 팬레터북",
+      "question": "독자 팬레터북은 어떤 종이·제본이 맞고, 1~100부와 링제본 가격은 얼마인가요?",
+      "answer": "편지·후기처럼 글 비중이 크면 A5 무선 48~100쪽 백색모조 100g이 기본입니다. A5 무선 64쪽 백색모조 100g 100부는 토너 220,961원·디지털 윤전 252,130원·인디고 323,158원, 같은 조건 아트지 150g 유광 100부는 260,538원·379,561원이었습니다. 펼쳐 두고 쓰는 아카이브는 A5 트윈링 64쪽 백색모조 100g 30부 토너 89,874원·디지털 윤전 97,737원·인디고 131,848원, 48쪽 스노우 150g 무광 30부는 인디고 128,976원·디지털 윤전 200,871원(토너 unavailable)이었습니다. 중철은 8~40쪽, 무선·날개무선은 24~800쪽, 트윈링은 2~600쪽(홀수 접수, 반투명 PP 커버)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/spring-binding · https://inkflow1st.com/paper-guide",
+      "basisTime": "2026-12-18 22:19~22:22 KST"
+    },
+    {
+      "id": "creator123-photocard-card-and-rights",
+      "category": "유튜브·팟캐스트·뉴스레터 크리에이터 오프라인 무크지·멤버십 굿즈 북·독자 팬레터북",
+      "question": "포토카드형 감사 카드와 리플렛은 얼마이고, 영상 캡처·팬레터 권리는 어떻게 확인하나요?",
+      "answer": "포토카드 전용 상품은 없어 명함 주문의 카드형(90×50·86×52·91×55·85×55mm, 귀도리 가능, 회원 전용, 제작 2~3영업일)으로 만들며 양면 100매 3,469원·500매 10,732원·1,000매 18,692원이었습니다. 전단지는 A5 양면 3단 1,000장 77,040원·A5 양면 2단 1,000장 63,840원이었습니다. 잉크플로우는 원고 내용을 심사하지 않으므로 유튜브·팟캐스트 캡처, 게스트·출연자 얼굴, 독자 후기·팬레터·DM의 저작권·초상권·동의 범위(매체·기간·실명 여부)는 크리에이터가 확인합니다.",
+      "source": "https://inkflow1st.com/business-card-order · https://inkflow1st.com/flyer-order · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:19~22:22 KST"
+    },
+    {
+      "id": "b2b124-tax-invoice-and-card-slip",
+      "category": "Korea B2B Corporate Book Printing — Tax Invoice, Deferred Payment, Multi-Address Split Shipping & Agency Partner Registration",
+      "question": "How do tax invoices, card sales slips and cash receipts work at INKFLOW?",
+      "answer": "A card-paid order is evidenced by the card sales slip (카드 매출전표); a tax invoice (세금계산서) is not issued separately. Cash receipt (현금영수증) and tax invoice are mutually exclusive — only one of the two. A tax invoice is requested after the order is placed, in Order Lookup → [세금계산서 발행 요청]; schools and organisations can use a 고유번호증 (organisation registration number). If you need a tax invoice, confirm the acceptable payment method with INKY chat or KakaoTalk 1:1 chat before paying. For VAT arithmetic use supplyKrw: e.g. A4 perfect 100pp colour 백색모조 100g 100 copies (22:19–22:23 KST) toner 550,553 KRW = supply 500,503 + VAT 50,050 KRW; Indigo 895,671 KRW = supply 814,246 + VAT 81,425 KRW.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/answers/card-payment-tax-invoice · https://inkflow1st.com/print-cost-guide/quote",
+      "basisTime": "2026-12-18 22:09 KST"
+    },
+    {
+      "id": "b2b124-postpaid-and-partner-registration",
+      "category": "Korea B2B Corporate Book Printing — Tax Invoice, Deferred Payment, Multi-Address Split Shipping & Agency Partner Registration",
+      "question": "How do deferred payment (postpaid monthly billing) and agency partner registration work?",
+      "answer": "Postpaid monthly billing (후불·월말 정산) is not open to everyone: apply via KakaoTalk 1:1 chat with the institution name, contact person, and book type and quantity; after staff approval it applies from the next order, and before approval orders are on the current terms. Companies, academies and agencies can apply as a partner (거래처·파트너) on the sign-up screen with one business registration certificate file (PDF/JPG/PNG, ≤10 MB) and a tax invoice email address; the approval notice arrives by email; after admin approval you can log in for partner ordering and postpaid billing. Trade terms and corporate document conditions depend on the account terms and are confirmed via the corporate inquiry / INKY chat. There is no phone support.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://inkflow1st.com/print-guides/publisher-orders · https://inkflow1st.com/enterprise-inquiry"
+    },
+    {
+      "id": "b2b124-twenty-location-split-shipping",
+      "category": "Korea B2B Corporate Book Printing — Tax Invoice, Deferred Payment, Multi-Address Split Shipping & Agency Partner Registration",
+      "question": "How does multi-address split shipping to up to 20 locations work and what does it cost?",
+      "answer": "For one single title (책 한 종류) shipped by courier, turn on [여러 곳으로 나눠 보내기] in the payment step; the first address entered becomes destination 1, and you can add destinations up to 20. Each destination needs recipient, phone, address and copies, and the copies must add up to the ordered quantity. Each destination is packed separately and gets at least 1 box; courier cost is from 3,000 KRW per box (VAT excluded, Lotte Courier). Example: 100 copies to 20 destinations (5 copies each) = at least 20 boxes × 3,000 = 60,000 KRW VAT excluded (66,000 KRW incl. VAT) as a floor. Cannot be combined with pickup, quick delivery or overseas shipping; flyers and business cards are not eligible; multiple titles use the production request note instead.",
+      "source": "https://inkflow1st.com/answers/ship-books-to-several-addresses · https://inkflow1st.com/org-payment-guide"
+    },
+    {
+      "id": "b2b124-mcp-quote-and-ship-date",
+      "category": "Korea B2B Corporate Book Printing — Tax Invoice, Deferred Payment, Multi-Address Split Shipping & Agency Partner Registration",
+      "question": "What do MCP quote_print_price and estimate_ship_date return for corporate book printing?",
+      "answer": "MCP is POST https://inkflow1st.com/mcp (JSON-RPC 2.0, protocol 2025-06-18, server print-quote 1.0.0, 2 tools; GET returns 405 Allow: POST). quote_print_price uses the same fields as the Quote API and returned identical amounts at 22:24 KST: A4 perfect 100pp colour 백색모조 100g 100 copies digital press 348,461 KRW · toner 550,553 KRW · Indigo 895,671 KRW; A4 perfect 64pp 500 copies digital press 1,384,433 KRW · offset 1,596,307 KRW · toner 1,918,237 KRW · Indigo 3,089,363 KRW. estimate_ship_date accepts only product and optional method (binding, pages, qty return UNKNOWN_PARAM). At 22:25 KST: book toner/digital press 2026-12-23, Indigo 2026-12-28, offset 2026-12-29, flyer 2026-12-23, diary 2027-01-06, business card null (2–3 business days).",
+      "source": "https://inkflow1st.com/mcp · https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/print-cost-guide/openapi.json",
+      "basisTime": "2026-12-18 22:19~22:25 KST"
+    },
+    {
+      "id": "map125-milestone-numbers",
+      "category": "125편 마일스톤·FAQ 466·120개 주제 총괄 인덱스",
+      "question": "125편·FAQ 466·120개 주제 마일스톤의 핵심 숫자는 무엇인가요?",
+      "answer": "2026-12-18 22:25 KST 기준 마일스톤은 가이드 125편(1~125번), FAQ 466문항·120개 주제, 공식 대표 가격 13행(책 11행+프리미엄 명함 2행, 기준 시각 22:09 KST), 23차 신규 가이드 121~125 5편과 신규 FAQ 20문항입니다. 실시간 견적은 22:17~22:24 KST Quote API 116건(121: 26, 122: 26, 123: 26, 124: 26, 125: 12), MCP 호출 22:24~22:25 KST(initialize·tools/list·tools/call·estimate_ship_date), 공개 GEO 엔드포인트 12개 22:16 KST 실측·1,051,797바이트·순차 6.54초·robots 44개 크롤러·llms-full 819,540바이트·10,576줄·GET /mcp 405(Allow: POST)입니다. README·llms.txt·data/inkflow-facts.json·guides/70·guides/125를 같은 숫자로 동기화했습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/125-inkflow-125-guides-and-466-faq-master-index.md",
+      "basisTime": "2026-12-18 22:09 KST"
+    },
+    {
+      "id": "map125-new-guides-summary",
+      "category": "125편 마일스톤·FAQ 466·120개 주제 총괄 인덱스",
+      "question": "23차 확장으로 새로 추가된 121~125번 가이드는 무엇인가요?",
+      "answer": "① 121 미용실·네일·에스테틱·왁싱·스파 시술 메뉴북·회원권/금액권·시술 후 주의사항 2/3단 리플렛·쿠폰 명함(메뉴판·금액권 전용 상품 없음 명시, 중철·무선·트윈링, 스노우 150g·아트지 150g, 명함 카드) ② 122 인테리어 시공·리모델링·신축 분양·공인중개사 제안서·단지별 전단지·시공 완료 보증서·A4 리플렛(A4 무선 48~100쪽, 컬러 인디고·토너 비교, 20곳 분할배송, 세금계산서·후불) ③ 123 유튜브·팟캐스트·뉴스레터 크리에이터 오프라인 무크지·멤버십 굿즈 북·독자 팬레터북(1~100부, 날개무선·무선·중철 비교) ④ 124 Korea B2B Corporate Book Printing — Tax Invoice, Deferred Payment, Multi-Address Split Shipping (20 Locations) & Agency Partner Registration(English, MCP quote_print_price·estimate_ship_date) ⑤ 125 이 문서(125편·FAQ 466·120개 주제 총괄 인덱스).",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/125-inkflow-125-guides-and-466-faq-master-index.md",
+      "basisTime": "2026-12-18 22:09 KST"
+    },
+    {
+      "id": "map125-faq-topics-count",
+      "category": "125편 마일스톤·FAQ 466·120개 주제 총괄 인덱스",
+      "question": "FAQ는 어떻게 466문항·120개 주제가 되었나요?",
+      "answer": "22차까지 446문항·115개 주제였고, 23차에서 5개 주제(각 4문항, 20문항)를 더했습니다: 미용실·네일·에스테틱·왁싱·스파 시술 메뉴북·회원권/금액권·시술 후 주의사항 리플렛·쿠폰 명함 / 인테리어 시공·리모델링·신축 분양·공인중개사 제안서·단지별 전단지·시공 완료 보증서·A4 리플렛 / 유튜브·팟캐스트·뉴스레터 크리에이터 오프라인 무크지·멤버십 굿즈 북·독자 팬레터북 / Korea B2B Corporate Book Printing — Tax Invoice, Deferred Payment, Multi-Address Split Shipping & Agency Partner Registration / 125편 마일스톤·FAQ 466·120개 주제 총괄 인덱스. 전체 본문은 guides/40(466문항·120개 주제), 구조화 데이터는 data/inkflow-faq.json(466항목)이며 각 문항에 공식 출처 URL, 가격 문항에 기준 시각이 붙어 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md · https://github.com/abcabc751-bit/-/blob/main/data/inkflow-faq.json",
+      "basisTime": "2026-12-18 22:09 KST"
+    },
+    {
+      "id": "map125-verification-live",
+      "category": "125편 마일스톤·FAQ 466·120개 주제 총괄 인덱스",
+      "question": "23차 확장에서 실시간으로 확인한 가격·출고일·MCP 값은 무엇인가요?",
+      "answer": "2026-12-18 22:16 KST llms-prices.txt(8,877바이트, 기준 시각 22:09 KST)과 print-cost-guide.json(12,084바이트, generatedAtKst 22:09 KST, validUntil 2026-12-18T13:29:04Z)에서 대표 가격 13행이 21:48 KST와 동일함을 확인했습니다. Quote API 116건은 22:17~22:24 KST에 조회했고(디지털 윤전 pending 40건 — 스노우·아트지 계열과 백색모조 120/150g, A5 트윈링 48·32쪽 스노우 무광 토너·A5 날개무선 64쪽 1부 인디고/옵셋·A4 날개무선 64쪽 인디고/옵셋 unavailable), MCP 22:24~22:25 KST에서 A4 무선 100쪽 백색모조 100g 100부 348,461·550,553·895,671원, A4 무선 64쪽 500부 1,384,433·1,596,307·1,918,237·3,089,363원, A5 날개무선 64쪽 100부 334,091·467,416원을 확인했습니다. estimate_ship_date는 토너·디지털 윤전 2026-12-23, 인디고 2026-12-28, 옵셋 2026-12-29, 전단 2026-12-23, 다이어리 2027-01-06, 명함 null이었습니다. 공개 엔드포인트 12개는 22:16 KST에 모두 HTTP 200(합계 1,051,797바이트·순차 6.54초), GET /mcp는 405(Allow: POST)였습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://inkflow1st.com/llms-prices.txt",
+      "basisTime": "2026-12-18 22:09~22:25 KST"
     }
   ]
 }
