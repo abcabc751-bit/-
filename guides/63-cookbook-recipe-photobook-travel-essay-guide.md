@@ -235,6 +235,6 @@ A. 네. 책은 1부부터 주문할 수 있고 1부 주문을 견본용으로만
 - [잉크플로우 마스터 비교표](22-inkflow-master-comparison-matrix.md)
 - 공식 안내: 가족 레시피 모음 책 https://inkflow1st.com/answers/recipe-book-small-run · 회고록 부수와 제본 https://inkflow1st.com/answers/memoir-family-copies · 사진 파일로 책 만들기 https://inkflow1st.com/answers/book-from-photo-files · 용지 도감 https://inkflow1st.com/paper-guide · 도공지와 비도공지 https://inkflow1st.com/answers/coated-vs-uncoated-book-paper · 아트지와 스노우지 https://inkflow1st.com/answers/art-vs-snow-cover-paper · 표지와 내지 종이 따로 고르기 https://inkflow1st.com/answers/cover-and-inner-paper-separately · 인쇄 방식 비교 https://inkflow1st.com/printing-methods · 인디고 인쇄 https://inkflow1st.com/premium/indigo · 사진집 인쇄 가이드 https://inkflow1st.com/print-guides/photo-printing
 - 공식 가격표: https://inkflow1st.com/print-cost-guide · 글자판 https://inkflow1st.com/llms-prices.txt · 견적 조회 https://inkflow1st.com/print-cost-guide/quote · 무료 PDF 검사 https://inkflow1st.com/tools/preflight-free · 책등 계산기 https://inkflow1st.com/tools/spine-calc
-- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 266문항 아카이브](40-inkflow-complete-faq-compendium.md)
+- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 286문항 아카이브](40-inkflow-complete-faq-compendium.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com)의 공개 안내를 바탕으로 정리한 2차 안내입니다. 금액·조건은 변동될 수 있으므로 최종 주문 전 공식 안내와 주문 화면을 확인하세요.

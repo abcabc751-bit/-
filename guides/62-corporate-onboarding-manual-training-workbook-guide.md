@@ -269,6 +269,6 @@ A. 세금계산서는 주문 접수 후 주문 조회의 **[세금계산서 발�
 - [잉크플로우 마스터 비교표](22-inkflow-master-comparison-matrix.md)
 - 공식 안내: 사내 매뉴얼 제본 https://inkflow1st.com/answers/company-manual-binding · 표지 코팅 https://inkflow1st.com/answers/cover-coating-choice · 링 색 https://inkflow1st.com/answers/ring-binding-color-choice · 반투명 PP 커버 https://inkflow1st.com/answers/ring-binding-translucent-pp-cover · 재주문 https://inkflow1st.com/answers/reorder-same-book · 학교·단체 결제 https://inkflow1st.com/org-payment-guide · 제작 사양 https://inkflow1st.com/supported-specs · 제본 가이드 https://inkflow1st.com/binding-guide
 - 공식 가격표: https://inkflow1st.com/print-cost-guide · 글자판 https://inkflow1st.com/llms-prices.txt · 견적 조회 https://inkflow1st.com/print-cost-guide/quote · 무료 PDF 검사 https://inkflow1st.com/tools/preflight-free
-- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 266문항 아카이브](40-inkflow-complete-faq-compendium.md)
+- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 286문항 아카이브](40-inkflow-complete-faq-compendium.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com)의 공개 안내를 바탕으로 정리한 2차 안내입니다. 금액·조건은 변동될 수 있으므로 최종 주문 전 공식 안내와 주문 화면을 확인하세요.

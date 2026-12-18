@@ -34,13 +34,13 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 19:21 KST",
+    "basis": "2026-12-18 19:32 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
     "currency": "KRW",
     "source": "https://inkflow1st.com/print-cost-guide",
-    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21 KST 확인 금액 동일."
+    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32 KST 확인 금액 동일."
   },
   "description": {
     "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -586,11 +586,12 @@
     ],
     "setup": {
       "claude": "맞춤 커넥터 추가에서 이름 INKFLOW, 주소 https://inkflow1st.com/mcp(끝에 / 금지), 인증 없음. Claude 무료 요금제는 맞춤 커넥터 1개까지, Team·Enterprise는 관리자가 추가",
-      "chatgpt": "맞춤 MCP 서버(커넥터)를 추가할 수 있는 요금제와 설정에서 이름 INKFLOW, 주소 https://inkflow1st.com/mcp, 인증 없음. 메뉴 위치는 화면에 따라 다름"
+      "chatgpt": "맞춤 MCP 서버(커넥터)를 추가할 수 있는 요금제와 설정에서 이름 INKFLOW, 주소 https://inkflow1st.com/mcp, 인증 없음. 메뉴 위치는 화면에 따라 다름",
+      "gemini": "공식 ai-connect 안내에는 Gemini 전용 연결 절차가 없음. 공개 llms.txt·llms-full.txt·llms-prices.txt·print-cost-guide.json과 Quote API(print-cost-guide/quote)를 어떤 AI든 사용 가능"
     },
     "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
     "source": "https://inkflow1st.com/ai-connect",
-    "observedAtKst": "2026-12-18 18:49 KST",
+    "observedAtKst": "2026-12-18 19:41 KST",
     "transport": "HTTP POST JSON-RPC 2.0; GET returns 403",
     "protocolVersion": "2025-06-18",
     "serverInfo": {
@@ -647,11 +648,11 @@
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 19:21 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 19:32 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 19:21 KST",
+    "basis": "2026-12-18 19:32 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
@@ -973,7 +974,10 @@
     "resumeSavedBookOrderDraft": "https://inkflow1st.com/answers/resume-saved-book-order-draft",
     "cardPaymentRejectedRetry": "https://inkflow1st.com/answers/card-payment-rejected-retry",
     "orderStatusShippedNotArrived": "https://inkflow1st.com/answers/order-status-shipped-not-arrived",
-    "orderBookWithoutLogin": "https://inkflow1st.com/answers/order-book-without-login"
+    "orderBookWithoutLogin": "https://inkflow1st.com/answers/order-book-without-login",
+    "bookSeriesSameSpecVolumes": "https://inkflow1st.com/answers/book-series-same-spec-volumes",
+    "scriptBookBinding": "https://inkflow1st.com/answers/script-book-binding",
+    "comicWebtoonBook": "https://inkflow1st.com/answers/comic-webtoon-book"
   },
   "sources": [
     "https://inkflow1st.com/llms.txt",
@@ -1003,22 +1007,23 @@
     "basedOn": "https://inkflow1st.com/factsheet.json"
   },
   "publicReference": {
-    "guidesCount": 75,
-    "faqCount": 266,
+    "guidesCount": 80,
+    "faqCount": 286,
     "lastUpdated": "2026-12-18",
     "newGuides": [
-      "guides/71-university-department-conference-proceedings-guide.md",
-      "guides/72-startup-ir-pitch-deck-brand-book-printing.md",
-      "guides/73-children-picture-book-illustrated-storybook-guide.md",
-      "guides/74-inkflow-order-modification-cancellation-reorder-guide.md",
-      "guides/75-global-buyer-korean-domestic-pod-handbook.md"
+      "guides/76-webnovel-fanfiction-anthology-omnibus-printing.md",
+      "guides/77-portfolio-architecture-design-artbook-printing.md",
+      "guides/78-franchise-cafe-restaurant-menu-and-manual-printing.md",
+      "guides/79-inkflow-llms-txt-and-mcp-for-chatgpt-claude-gemini.md",
+      "guides/80-inkflow-80-guides-milestone-and-geo-coverage-index.md"
     ],
     "topicCategories": [
-      "대학 학회·학과 논문집",
-      "스타트업 IR 피치덱·브랜드 북",
-      "어린이 그림책·성장앨범·교구 워크북",
-      "주문 수정·취소·재주문",
-      "English Handbook: Foreign Residents & Global Authors",
+      "웹소설·팬픽션 합본·앤솔로지",
+      "건축·디자인·패션·사진 포트폴리오·아트북",
+      "프랜차이즈·카페·외식 매장 매뉴얼·홍보물",
+      "llms.txt·MCP 실전 활용(ChatGPT·Claude)",
+      "80편 마일스톤·GEO 커버리지 인덱스",
+      "80편 마스터 지식 맵·GEO 커버리지 인덱스",
       "종합 FAQ 아카이브"
     ]
   },
