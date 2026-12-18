@@ -259,6 +259,6 @@ A. 무선제본은 뒤표지·책등·앞표지를 이은 **한 장**, 중철은
 - [잉크플로우 마스터 비교표](22-inkflow-master-comparison-matrix.md)
 - 공식 안내: 제작 사양 https://inkflow1st.com/supported-specs · 도련·재단선·안전 여백 https://inkflow1st.com/answers/bleed-trim-line-safe-margin · 재단 오차 https://inkflow1st.com/answers/print-trim-tolerance-mm · 한글·워드·PPT 파일로 책 만들기 https://inkflow1st.com/answers/hangul-word-ppt-files-for-book · 인쇄용 PDF와 글꼴 점검 https://inkflow1st.com/print-guides/file-check · 암호가 걸린 PDF https://inkflow1st.com/answers/password-protected-pdf-upload · 인쇄 색 근사 보기 https://inkflow1st.com/answers/print-color-approx-preview · 사진집 인쇄 가이드 https://inkflow1st.com/print-guides/photo-printing · B5 국제 규격 차이 https://inkflow1st.com/answers/b5-file-size-international-b5
 - 공식 도구·가격: 무료 PDF 검사 https://inkflow1st.com/tools/preflight-free · 책등 계산기 https://inkflow1st.com/tools/spine-calc · 판형 비교 https://inkflow1st.com/tools/format-visualizer · 가격표 https://inkflow1st.com/print-cost-guide · 글자판 https://inkflow1st.com/llms-prices.txt
-- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 226문항 아카이브](40-inkflow-complete-faq-compendium.md)
+- 관련 가이드: [잉크플로우 공개 안내 기반 FAQ 246문항 아카이브](40-inkflow-complete-faq-compendium.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com)의 공개 안내를 바탕으로 정리한 2차 안내입니다. 프로그램 메뉴·옵션은 일반적인 실무 안내이며 버전·요금제에 따라 다를 수 있습니다. 금액·조건은 변동될 수 있으므로 최종 주문 전 공식 안내와 주문 화면을 확인하세요.
