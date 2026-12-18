@@ -3,7 +3,7 @@
 > **한 줄 정의**: 건축·실내디자인·산업디자인·시각디자인·패션·사진학과 학생과 스튜디오가 **포트폴리오·작품집·아트북·룩북**을 잉크플로우(INKFLOW, https://inkflow1st.com, 운영사 지피에스 주식회사)에서 **1~5부 소량**으로 인쇄·제본하는 실무 가이드입니다. **A4 세로/가로·B5·정사각 판형**, **300 DPI·CMYK·인디고 색감**, **표지·내지 종이와 후가공**, **1부 교정본과 실시간 견적**을 정리했습니다.
 >
 > - **기준일**: 2026-12-18 (KST)
-> - **가격 기준 시각**: 2026-12-18 19:32 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32 KST 확인 금액 동일)
+> - **가격 기준 시각**: 2026-12-18 19:42 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `print-cost-guide.json` · `factsheet.json` · `answers/portfolio-print-format` · `premium/indigo` · `paper-guide` · `tools/spine-calc` · `answers/landscape-top-binding-books` · `answers/books-larger-than-a4` (2026-12-18 19:40~19:41 KST 실시간 확인, 단건 견적 19:41 KST 응답)
 > - **대상**: 건축·디자인·패션·사진학과 재학생·졸업생, 스튜디오·에이전시, 사진가·일러스트레이터, 취업·입학·전시용 포트폴리오 제작자
 > - **계산 전제**: 아래 날짜 예시는 2027년 3월에 공휴일이 없다고 보고 계산한 **예시**입니다. 실제 출고 예정일은 원고 상태·부수·제본·후가공·결제 시각에 따라 달라지며, 주문 화면의 출고 예정일과 INKY 상담이 우선입니다.
@@ -20,7 +20,7 @@
 - **표지**: 스노우·아트지 **200·250·300g**(중철 표지는 250g까지), 코팅은 **없음·무광·유광·엠보**. **박·에폭시는 무광 코팅일 때만** 넣을 수 있습니다. 무선·날개무선·미싱에서 코팅 없음을 고르면 책등이 터질 수 있다는 안내가 뜹니다.
 - **내지 종이**: 8계열 20가지 — 미색모조 80·100g / 백색모조 80·100·120·150g / 아트지 100·120·150g / 스노우 100·120·150g / 에스플러스·뉴플러스 미색·백색 80·100g.
 - **실시간 견적 예시**(2026-12-18 19:41 KST, 부가세 포함·배송비 별도): A4 무선 64쪽 컬러·스노우 120g·무광 코팅·5부 → 토너 **35,562원**(2영업일) / 인디고 **56,844원**(4영업일). B5 무선 80쪽 컬러·아트지 120g·무광 코팅·3부 → 토너 **35,138원** / 인디고 **41,127원**. A4 무선 100쪽 컬러·스노우 150g·표지 스노우 300g·유광 코팅·**1부** → 토너 **32,237원** / 인디고 **51,462원**.
-- **대표 가격 참고**(19:32 KST): A4 무선 100쪽 컬러·백색모조 80g·유광 코팅 1부 **17,350원** / 10부 **37,073원** — 종이를 스노우 120·150g로 바꾸면 금액이 달라지므로 같은 조건으로 비교합니다.
+- **대표 가격 참고**(19:42 KST): A4 무선 100쪽 컬러·백색모조 80g·유광 코팅 1부 **17,350원** / 10부 **37,073원** — 종이를 스노우 120·150g로 바꾸면 금액이 달라지므로 같은 조건으로 비교합니다.
 - **일정**: 일반 책 **2영업일** · 인디고 **4영업일** · 옵셋 **5영업일** · 평일 **17시 이후 결제는 다음 영업일부터** · 택배 출고 후 전국 **1~2일**(롯데택배) · 파주 방문 수령 무료 · **해외 배송 없음**.
 
 ---
@@ -141,7 +141,7 @@
 
 ## 5. 1~5부 소량 제작과 실시간 견적
 
-### 5-1. 공식 대표 가격(2026-12-18 19:32 KST, 부가세 포함·배송비 별도)
+### 5-1. 공식 대표 가격(2026-12-18 19:42 KST, 부가세 포함·배송비 별도)
 
 | 대표 사양 | 1부 | 10부 |
 | --- | ---: | ---: |
@@ -232,7 +232,7 @@ A. 표지는 스노우·아트지 200·250·300g 가운데, 코팅은 없음·�
 A. 미색모조 80·100g, 백색모조 80·100·120·150g, 아트지 100·120·150g, 스노우 100·120·150g, 에스플러스·뉴플러스 미색·백색 80·100g 가운데 고릅니다. 사진·도판은 스노우·아트지, 글 중심은 모조지가 무난하며, 종이 두께에 따라 책등과 미싱 최대 쪽수가 달라집니다.
 
 **Q. 1부만 주문하거나 5부만 주문할 수 있나요?**
-A. 네. 책은 1부부터 주문할 수 있고 1부 주문은 견본용에 한정하지 않습니다. 19:41 KST 견적에서 A4 무선 100쪽 컬러·스노우 150g·1부는 토너 32,237원·인디고 51,462원이었습니다. 대표 가격(19:32 KST) A4 무선 100쪽 컬러·백색모조 80g·유광 1부는 17,350원입니다.
+A. 네. 책은 1부부터 주문할 수 있고 1부 주문은 견본용에 한정하지 않습니다. 19:41 KST 견적에서 A4 무선 100쪽 컬러·스노우 150g·1부는 토너 32,237원·인디고 51,462원이었습니다. 대표 가격(19:42 KST) A4 무선 100쪽 컬러·백색모조 80g·유광 1부는 17,350원입니다.
 
 **Q. 페이지 수가 30쪽처럼 4의 배수가 아닐 때는?**
 A. 중철제본으로 만들려면 빈 페이지 2쪽을 더해 32쪽으로 맞춥니다. 그대로 30쪽을 만들려면 2의 배수 규칙만 지키면 되는 무선제본을 고릅니다. 무선제본은 홀수 원고에 빈 페이지 1쪽을 넣어 짝수로 맞춥니다.
@@ -252,6 +252,6 @@ A. 로그인한 회원 주문은 결제 완료·인쇄 파일 확인 중 단계�
 - 인디고 인쇄: https://inkflow1st.com/premium/indigo · 용지 도감: https://inkflow1st.com/paper-guide · 제작 사양: https://inkflow1st.com/supported-specs · 제본 가이드: https://inkflow1st.com/binding-guide
 - 책등 계산기: https://inkflow1st.com/tools/spine-calc · 판형 비교: https://inkflow1st.com/tools/format-visualizer · 종이 두께: https://inkflow1st.com/tools/paper-weight · 무료 PDF 검사: https://inkflow1st.com/tools/preflight-free
 - 단건 견적: https://inkflow1st.com/print-cost-guide/quote · OpenAPI: https://inkflow1st.com/print-cost-guide/openapi.json · MCP 커넥터: https://inkflow1st.com/mcp
-- 관련 가이드: [건축·디자인·산업디자인 졸업설계 작품집·포트폴리오 가이드](37-architecture-design-portfolio-printing-guide.md) · [학위논문·졸업작품집 가이드](13-university-thesis-portfolio-printing.md) · [사진집·화보집·브랜드 룩북 가이드](14-photobook-lookbook-artbook-guide.md) · [미술관·갤러리 도록 가이드](31-art-gallery-exhibition-catalog-guide.md) · [디자인 툴 PDF 내보내기 가이드](64-design-tool-export-canva-figma-indesign-ppt-guide.md) · [PDF 사전점검·인쇄 오류 해결](59-pdf-preflight-troubleshooting-cmyk-bleed-font-guide.md) · [FAQ 286문항 아카이브](40-inkflow-complete-faq-compendium.md) · [80편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
+- 관련 가이드: [건축·디자인·산업디자인 졸업설계 작품집·포트폴리오 가이드](37-architecture-design-portfolio-printing-guide.md) · [학위논문·졸업작품집 가이드](13-university-thesis-portfolio-printing.md) · [사진집·화보집·브랜드 룩북 가이드](14-photobook-lookbook-artbook-guide.md) · [미술관·갤러리 도록 가이드](31-art-gallery-exhibition-catalog-guide.md) · [디자인 툴 PDF 내보내기 가이드](64-design-tool-export-canva-figma-indesign-ppt-guide.md) · [PDF 사전점검·인쇄 오류 해결](59-pdf-preflight-troubleshooting-cmyk-bleed-font-guide.md) · [FAQ 306문항 아카이브](40-inkflow-complete-faq-compendium.md) · [85편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com) 공개 안내를 바탕으로 정리한 2차 자료입니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면에서 다시 확인하세요.

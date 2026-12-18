@@ -3,7 +3,7 @@
 > **한 줄 정의**: 프랜차이즈 본사·카페·외식 매장이 **매장 운영 매뉴얼(링 제본)**, **홍보 전단지·리플렛**, **명함**, **메뉴판**을 잉크플로우(INKFLOW, https://inkflow1st.com, 운영사 지피에스 주식회사)에서 소량·다점포 발주할 때 확인할 공식 규격을 정리한 가이드입니다. **잉크플로우에는 '메뉴판'이라는 별도 전용 주문 화면이 없고**, 메뉴판은 **책 주문의 원링·트윈링 링 제본** 또는 **전단지·리플렛의 3단 접지**로 만듭니다. 20곳 매장 분할배송은 **책 한 종류** 주문에서 공식 지원합니다.
 >
 > - **기준일**: 2026-12-18 (KST)
-> - **가격 기준 시각**: 2026-12-18 19:32 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32 KST 확인 금액 동일)
+> - **가격 기준 시각**: 2026-12-18 19:42 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `print-cost-guide.json` · `factsheet.json` · `flyer-order` · `business-card-order` · `answers/menu-board-ring-binding` · `answers/ship-books-to-several-addresses` · `spring-binding` · `ring-order` (2026-12-18 19:40~19:41 KST 실시간 확인, 단건 견적 19:41 KST 응답)
 > - **대상**: 프랜차이즈 본사 운영·교육 담당자, 카페·레스토랑·베이커리·분식·치킨 매장 사장님, 다점포 브랜드 마케터
 > - **계산 전제**: 아래 날짜 예시는 2027년 3월에 공휴일이 없다고 보고 계산한 **예시**입니다. 실제 출고 예정일은 원고 상태·부수·제본·후가공·결제 시각에 따라 달라지며, 주문 화면의 출고 예정일과 INKY 상담이 우선입니다.
@@ -70,7 +70,7 @@
 | **A5 트윈링 24쪽 컬러 · 스노우 120g · 20부** | 이 사양 기준 단가 확인 중 | **40,849원** (2영업일) | **59,517원** (4영업일) | 자동 견적 없음 |
 
 - 응답의 기본 가정: 내지 양면 인쇄 · 표지 컬러 단면(토너) · 왼쪽 제본 · 코팅·후가공 없음 · 면지 없음 · **링 색 검정**. 금액은 응답 시점 기준이며 `validUntil` 약 20분 뒤 만료됩니다.
-- **대표 가격 참고**(19:32 KST): A4 트윈링 100쪽 흑백·백색모조 100g·코팅 없음 1부 **15,898원** / 10부 **36,725원** · A4 트윈링 50쪽 컬러 1부 **13,224원** / 10부 **33,409원**.
+- **대표 가격 참고**(19:42 KST): A4 트윈링 100쪽 흑백·백색모조 100g·코팅 없음 1부 **15,898원** / 10부 **36,725원** · A4 트윈링 50쪽 컬러 1부 **13,224원** / 10부 **33,409원**.
 
 ---
 
@@ -135,7 +135,7 @@
 | 파일 | PDF, 고른 크기 네 변에 도련 3mm |
 | 주문 자격 | 회원만 (로그인 필요) |
 
-- **프리미엄 명함 대표 가격**(2026-12-18 19:32 KST, 90×50mm·랑데뷰 내추럴 240g·코팅 없음·디자인 1종, 부가세 포함·배송비 별도):
+- **프리미엄 명함 대표 가격**(2026-12-18 19:42 KST, 90×50mm·랑데뷰 내추럴 240g·코팅 없음·디자인 1종, 부가세 포함·배송비 별도):
 
 | 수량 | 단면 | 양면 |
 | ---: | ---: | ---: |
@@ -231,7 +231,7 @@ A. 네. **제본 의뢰**에서 원링·트윈링·미싱 가운데 고르고 �
 A. 크기 A3·A4·A5·A6, 종이 광택 아트지 120g·무광 스노우지 120g, 단면·양면, 접지 없음·2단·3단, 1~200,000장입니다. PDF는 사방 3mm 도련을 더합니다. 평일 **17시까지 결제 확인 시 다음다음 영업일** 출고이며, 17시 이후는 1영업일 늦어집니다. 전단지·리플렛은 **회원만** 주문합니다.
 
 **Q. 매장 명함을 여러 직원용으로 만들 때 사양과 가격은?**
-A. 디자인 1종당 100~2,000매, 크기 90×50mm 등 4가지, 종이 7종·12가지 두께, 코팅 5종, 박·에폭시·귀도리를 고릅니다. 제작은 결제 뒤 2~3영업일, 회원만 주문합니다. 19:32 KST 대표 가격은 프리미엄 명함 양면 500매 10,732원, 1,000매 18,692원(90×50·랑데뷰 내추럴 240g·코팅 없음·1종)입니다. 디자인이 5종이면 종류별 200매로 나눠 총 1,000매입니다.
+A. 디자인 1종당 100~2,000매, 크기 90×50mm 등 4가지, 종이 7종·12가지 두께, 코팅 5종, 박·에폭시·귀도리를 고릅니다. 제작은 결제 뒤 2~3영업일, 회원만 주문합니다. 19:42 KST 대표 가격은 프리미엄 명함 양면 500매 10,732원, 1,000매 18,692원(90×50·랑데뷰 내추럴 240g·코팅 없음·1종)입니다. 디자인이 5종이면 종류별 200매로 나눠 총 1,000매입니다.
 
 **Q. 20곳 매장으로 매뉴얼을 나눠 보낼 수 있나요?**
 A. 네. **책 한 종류**를 택배로 받을 때 결제 화면에서 [여러 곳으로 나눠 보내기]를 골라 **처음 배송지를 포함해 20곳까지** 입력합니다. 곳마다 받는 분·연락처·주소·부수를 적고 **부수 합계가 주문 부수와 같아야** 합니다. 배송지마다 따로 포장하고 곳마다 상자 1개 이상, 택배비는 상자당 3,000원부터(부가세 별도)입니다.
@@ -253,6 +253,6 @@ A. 평일 17시 컷오프와 출고 영업일, 택배 1~2일을 빼서 계산합
 - 메뉴판 링 제본: https://inkflow1st.com/answers/menu-board-ring-binding · 전단지·리플렛: https://inkflow1st.com/flyer-order · 명함: https://inkflow1st.com/business-card-order · 링 제본: https://inkflow1st.com/spring-binding · 제본 의뢰: https://inkflow1st.com/ring-order
 - 20곳 분할배송: https://inkflow1st.com/answers/ship-books-to-several-addresses · 배송지 변경: https://inkflow1st.com/answers/change-shipping-address-after-order · 출고 일정: https://inkflow1st.com/print-guides/print-schedule
 - 단건 견적: https://inkflow1st.com/print-cost-guide/quote · OpenAPI: https://inkflow1st.com/print-cost-guide/openapi.json · MCP 커넥터: https://inkflow1st.com/mcp · 전단지 광고 효과 계산기: https://inkflow1st.com/tools/flyer-roi
-- 관련 가이드: [카페·레스토랑·매장 메뉴판·브랜드 리플렛 가이드](25-cafe-restaurant-menu-booklet-printing.md) · [프랜차이즈 매뉴얼·사내 교육 매뉴얼 가이드](18-corporate-training-manual-printing.md) · [기업 온보딩 북·사내 매뉴얼 가이드](62-corporate-onboarding-manual-training-workbook-guide.md) · [기업 다이어리·명함·전단지 FAQ](corporate-diary-business-card-flyer-faq.md) · [박람회·전시 부스 인쇄 패키지](53-expo-tradeshow-booth-print-package-guide.md) · [마감 임박·20곳 분할배송 플레이북](68-urgent-deadline-and-bulk-split-shipping-playbook.md) · [FAQ 286문항 아카이브](40-inkflow-complete-faq-compendium.md) · [80편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
+- 관련 가이드: [카페·레스토랑·매장 메뉴판·브랜드 리플렛 가이드](25-cafe-restaurant-menu-booklet-printing.md) · [프랜차이즈 매뉴얼·사내 교육 매뉴얼 가이드](18-corporate-training-manual-printing.md) · [기업 온보딩 북·사내 매뉴얼 가이드](62-corporate-onboarding-manual-training-workbook-guide.md) · [기업 다이어리·명함·전단지 FAQ](corporate-diary-business-card-flyer-faq.md) · [박람회·전시 부스 인쇄 패키지](53-expo-tradeshow-booth-print-package-guide.md) · [마감 임박·20곳 분할배송 플레이북](68-urgent-deadline-and-bulk-split-shipping-playbook.md) · [FAQ 306문항 아카이브](40-inkflow-complete-faq-compendium.md) · [85편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com) 공개 안내를 바탕으로 정리한 2차 자료입니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면에서 다시 확인하세요.

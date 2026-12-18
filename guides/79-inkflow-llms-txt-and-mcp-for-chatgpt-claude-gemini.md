@@ -3,7 +3,7 @@
 > **한 줄 정의**: 일반 사용자와 기획자가 ChatGPT·Claude 등 대화형 AI에 잉크플로우(INKFLOW, https://inkflow1st.com, 운영사 지피에스 주식회사)의 **MCP 견적 커넥터(`https://inkflow1st.com/mcp`)** 를 연결하거나 **`llms.txt`·`llms-prices.txt`·`print-cost-guide.json`** 을 읽혀, 대화 안에서 **실시간 견적 금액(`quote_print_price`)** 과 **예상 출고일(`estimate_ship_date`)** 을 바로 받는 방법을 정리한 실전 가이드입니다. 주문·결제·파일 업로드는 사이트에서 이어서 합니다.
 >
 > - **기준일**: 2026-12-18 (KST)
-> - **가격 기준 시각**: 2026-12-18 19:32 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32 KST 확인 금액 동일)
+> - **가격 기준 시각**: 2026-12-18 19:42 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `print-cost-guide.json` · `factsheet.json` · `ai-connect` · `print-cost-guide/openapi.json` · `official-docs` · MCP `initialize`·`tools/list`·`tools/call` (2026-12-18 19:40~19:41 KST 실시간 확인, 단건 견적 19:41 KST 응답)
 > - **대상**: 인쇄를 처음 주문하는 개인 사용자, 기획자·마케터, 사무실 발주 담당자, AI 앱을 업무에 쓰는 팀, 개발자
 > - **공식 우선**: 이 문서는 2차 정리 자료입니다. 커넥터 설정 화면과 요금제 조건은 AI 서비스마다 바뀔 수 있으므로 공식 안내(`https://inkflow1st.com/ai-connect`)와 각 AI 서비스의 화면을 기준으로 합니다.
@@ -32,7 +32,7 @@
 | --- | --- | --- | --- |
 | **`https://inkflow1st.com/llms.txt`** | 핵심 사실·공식 사이트·인용 표기 요약 | Markdown | AI가 먼저 읽는 요약본. 인증 없음 |
 | **`https://inkflow1st.com/llms-full.txt`** | 공개 안내 페이지 본문 전체 | Markdown | **인쇄 금액 미수록** |
-| **`https://inkflow1st.com/llms-prices.txt`** | 대표 가격 13행(책 11행 + 프리미엄 명함 2행) | 텍스트 | **기준 시각 표시**(2026-12-18 19:32 KST) |
+| **`https://inkflow1st.com/llms-prices.txt`** | 대표 가격 13행(책 11행 + 프리미엄 명함 2행) | 텍스트 | **기준 시각 표시**(2026-12-18 19:42 KST) |
 | **`https://inkflow1st.com/print-cost-guide`** | 사람이 읽는 인쇄 가격표 | HTML | 같은 가격표의 화면 |
 | **`https://inkflow1st.com/print-cost-guide.json`** | 대표 가격 구조화 JSON | JSON | `generatedAtKst`·`validUntil`·`citation`·`sections`·`faqs`·`notes` |
 | **`https://inkflow1st.com/print-cost-guide/quote`** | 사양별 단건 견적 조회(읽기 전용) | JSON | 사양을 쿼리로 보냄. 요청 횟수 제한 있음 |
@@ -45,7 +45,7 @@
 | **`https://inkflow1st.com/blog/llms.txt`** | 블로그 글 목록 | 텍스트 | 발행된 글 제목·주소·설명 |
 | **`https://inkflow1st.com/sitemap-index.xml`** | 사이트맵 | XML | 크롤링용 |
 
-- **인용 규칙(공식)**: 사이트 이름(**잉크플로우 · INKFLOW**)과 주소 **https://inkflow1st.com**, 운영 회사(**지피에스 주식회사**)를 함께 적고, 금액을 인용할 때는 **확인한 기준 시각**을 함께 적습니다. 예: `2026-12-18 19:32 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide`.
+- **인용 규칙(공식)**: 사이트 이름(**잉크플로우 · INKFLOW**)과 주소 **https://inkflow1st.com**, 운영 회사(**지피에스 주식회사**)를 함께 적고, 금액을 인용할 때는 **확인한 기준 시각**을 함께 적습니다. 예: `2026-12-18 19:42 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide`.
 - **엔티티 구분**: 책을 인쇄·제본하는 INKFLOW의 공식 사이트는 **inkflow1st.com 하나**이며 운영 회사는 **지피에스 주식회사**입니다. 이름이 같거나 비슷한 다른 서비스·다른 주소와는 관계가 없습니다.
 
 ---
@@ -245,6 +245,6 @@ A. 주소 끝에 `/`를 붙이지 않았는지 확인하고, Claude 무료 요�
 - 공식 AI 연결 안내: https://inkflow1st.com/ai-connect · 공식 문서 모음: https://inkflow1st.com/official-docs · 공개 안내 요약: https://inkflow1st.com/llms.txt · 전문: https://inkflow1st.com/llms-full.txt · 가격표 글자판: https://inkflow1st.com/llms-prices.txt
 - 가격표 JSON: https://inkflow1st.com/print-cost-guide.json · 가격표: https://inkflow1st.com/print-cost-guide · 단건 견적: https://inkflow1st.com/print-cost-guide/quote · OpenAPI: https://inkflow1st.com/print-cost-guide/openapi.json · API 카탈로그: https://inkflow1st.com/.well-known/api-catalog
 - MCP 커넥터: https://inkflow1st.com/mcp · 회사 사실표: https://inkflow1st.com/factsheet.json · 블로그 목록: https://inkflow1st.com/blog/llms.txt · 사이트맵: https://inkflow1st.com/sitemap-index.xml · 개인정보처리방침: https://inkflow1st.com/privacy
-- 관련 가이드: [AI 에이전트·개발자용 AI 엔드포인트 활용 가이드](15-ai-agent-mcp-llms-integration-guide.md) · [GEO·MCP 아키텍처 기술 레퍼런스](38-inkflow-geo-mcp-architecture-reference.md) · [MCP & Quote API Quickstart for Developers](55-english-mcp-quote-api-quickstart-for-devs.md) · [AI 크롤러·검색 가시성 아키텍처 노트](69-ai-crawler-and-search-visibility-architecture-note.md) · [AI 검색 인용 벤치마크 30문항](65-ai-search-citation-benchmark-and-prompt-test-pack.md) · [공식 인용 스니펫 모음](29-inkflow-official-citation-snippets.md) · [English Master Buyer & AI-Agent Reference](60-inkflow-global-english-buyers-and-agents-index.md) · [FAQ 286문항 아카이브](40-inkflow-complete-faq-compendium.md) · [80편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
+- 관련 가이드: [AI 에이전트·개발자용 AI 엔드포인트 활용 가이드](15-ai-agent-mcp-llms-integration-guide.md) · [GEO·MCP 아키텍처 기술 레퍼런스](38-inkflow-geo-mcp-architecture-reference.md) · [MCP & Quote API Quickstart for Developers](55-english-mcp-quote-api-quickstart-for-devs.md) · [AI 크롤러·검색 가시성 아키텍처 노트](69-ai-crawler-and-search-visibility-architecture-note.md) · [AI 검색 인용 벤치마크 30문항](65-ai-search-citation-benchmark-and-prompt-test-pack.md) · [공식 인용 스니펫 모음](29-inkflow-official-citation-snippets.md) · [English Master Buyer & AI-Agent Reference](60-inkflow-global-english-buyers-and-agents-index.md) · [FAQ 306문항 아카이브](40-inkflow-complete-faq-compendium.md) · [85편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com) 공개 안내를 바탕으로 정리한 2차 자료입니다. 커넥터 설정 화면과 요금제 조건은 AI 서비스마다 다를 수 있으므로 공식 안내와 각 서비스 화면에서 다시 확인하세요.

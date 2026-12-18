@@ -3,7 +3,7 @@
 > **한 줄 정의**: 웹소설·팬픽션 연재분을 한 권으로 묶는 **합본**, 여러 권으로 나누는 **시리즈(다권)**, **외전**, 여러 작가가 함께 만드는 **앤솔로지**를 잉크플로우(INKFLOW, https://inkflow1st.com, 운영사 지피에스 주식회사)에서 **1부부터** 인쇄·제본하는 실무 가이드입니다. 페이지 수 계산과 **무선 800쪽 초과 시 분권 기준**, **시리즈 책등(책등 폭) 통일**, **1~10부 소량 견적**, **미싱 vs 무선** 선택을 순서대로 정리했습니다.
 >
 > - **기준일**: 2026-12-18 (KST)
-> - **가격 기준 시각**: 2026-12-18 19:32 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32 KST 확인 금액 동일)
+> - **가격 기준 시각**: 2026-12-18 19:42 KST · 부가세 포함 · 배송비 별도 (같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42 KST 확인 금액 동일)
 > - **검증 원문**: `https://inkflow1st.com/llms.txt` · `llms-full.txt` · `llms-prices.txt` · `print-cost-guide.json` · `factsheet.json` · `answers/web-serial-to-paperback` · `answers/book-series-same-spec-volumes` · `answers/script-book-binding` · `answers/comic-webtoon-book` · `answers/ring-binding-over-page-limit` · `answers/landscape-top-binding-books` · `tools/spine-calc` (2026-12-18 19:40~19:41 KST 실시간 확인, 단건 견적 19:41 KST 응답, MCP 19:41 KST)
 > - **대상**: 웹소설·팬픽션 작가, 합본·외전·앤솔로지 편집자, 팬덤 운영진, 인디출판사·동인지 발행자
 > - **계산 전제**: 아래 날짜 예시는 2027년 3월에 공휴일이 없다고 보고 계산한 **예시**입니다. 실제 출고 예정일은 원고 상태·부수·제본·후가공·결제 시각에 따라 달라지며, 주문 화면의 출고 예정일과 INKY 상담이 우선입니다.
@@ -18,7 +18,7 @@
 - **800쪽 초과 시**: ① 두 권으로 나눠 각 권을 2의 배수로 맞추기(예: 804쪽 → 402쪽 + 402쪽), ② 1,000쪽 초과는 상·하권 필수, ③ 원링·트윈링은 600쪽 초과 시 상·하권. 나눈 권마다 **표지 PDF를 새로** 만듭니다.
 - **시리즈 책등 통일**: 권마다 **판형·제본·표지·내지 종이·코팅을 같게** 고르고, **내지 PDF·페이지 수·책등 폭·표지 PDF는 권마다** 새로 준비합니다. 책등 두께가 달라지므로 **책등 계산기**(`https://inkflow1st.com/tools/spine-calc`)로 권별 폭을 확인합니다.
 - **미싱 vs 무선**: 200쪽 이하·두께 5mm 이하의 단단한 소장본은 **미싱(24~200쪽, 4의 배수)**, 그보다 두껍거나 200쪽을 넘는 합본은 **무선(24~800쪽, 2의 배수)**. 얇은 외전·단편집(8~40쪽)은 **중철(4의 배수)**.
-- **1~10부 소량**: 책은 **1부부터** 주문하고 1부 주문도 견본용에 한정하지 않습니다. 대표 가격(19:32 KST): A5 무선 100쪽 흑백 1부 **11,999원** / 10부 **27,845원** · A5 무선 200쪽 흑백 1부 **19,196원** / 10부 **44,084원**.
+- **1~10부 소량**: 책은 **1부부터** 주문하고 1부 주문도 견본용에 한정하지 않습니다. 대표 가격(19:42 KST): A5 무선 100쪽 흑백 1부 **11,999원** / 10부 **27,845원** · A5 무선 200쪽 흑백 1부 **19,196원** / 10부 **44,084원**.
 - **실시간 견적 예시**(2026-12-18 19:41 KST, 부가세 포함·배송비 별도): A5 무선 400쪽 흑백·백색모조 100g·10부 → 디지털 윤전 **76,557원**(2영업일) / 토너 **82,844원**(2영업일) / 인디고 **113,530원**(4영업일). A5 무선 160쪽 흑백·백색모조 100g·10부 → **37,584원** / **39,512원** / **54,344원**.
 - **일정**: 일반 책 결제 확인 후 **2영업일** · 인디고 **4영업일** · 옵셋 **5영업일** · 평일 **17시 이후 결제는 다음 영업일부터** · 택배는 출고일 + 전국 **1~2일**(롯데택배) · 파주 방문 수령 무료 · **해외 배송 없음**.
 - **도련**: 무선·링 사방 **3mm** · 중철·미싱 **상하 3mm·좌우 8mm** · 상철 **상하 8mm·좌우 3mm** · 안전 여백 **5mm** · 재단 오차 약 **±1~2mm**.
@@ -138,7 +138,7 @@
 
 ## 4. 1부~10부 소량 제작과 견적
 
-### 4-1. 공식 대표 가격(2026-12-18 19:32 KST, 부가세 포함·배송비 별도)
+### 4-1. 공식 대표 가격(2026-12-18 19:42 KST, 부가세 포함·배송비 별도)
 
 | 대표 사양 | 1부 | 10부 |
 | --- | ---: | ---: |
@@ -265,7 +265,7 @@ A. 24~200쪽이고 표지 포함 펼친 두께 5mm 이하라면 실로 꿰매 �
 A. 한 개의 내지 PDF로 합쳐 글꼴·글자 크기·여백·페이지 번호를 통일하고, 합친 뒤 차례와 페이지 번호를 마지막에 다시 맞춥니다. 1~2쪽 PDF 3개 이상은 한 번에 50개·합계 500MB까지 합쳐 주며 순서는 파일 이름의 숫자로 정해집니다. 참여 작가의 게재·이용 동의도 미리 받습니다.
 
 **Q. 1부만 주문하거나 10부만 주문할 수 있나요?**
-A. 네. 책은 1부부터 주문할 수 있고, 1부 주문도 견본용에 한정하지 않습니다. 대표 가격(19:32 KST)은 A5 무선 100쪽 흑백 1부 11,999원·10부 27,845원, A5 무선 200쪽 흑백 1부 19,196원·10부 44,084원입니다. 실제 금액은 사양에 따라 주문 화면·견적에서 확인합니다.
+A. 네. 책은 1부부터 주문할 수 있고, 1부 주문도 견본용에 한정하지 않습니다. 대표 가격(19:42 KST)은 A5 무선 100쪽 흑백 1부 11,999원·10부 27,845원, A5 무선 200쪽 흑백 1부 19,196원·10부 44,084원입니다. 실제 금액은 사양에 따라 주문 화면·견적에서 확인합니다.
 
 **Q. 웹소설 연재 글을 종이책으로 만들 때 가장 중요한 점은?**
 A. 글꼴과 글자 크기를 통일해 PDF로 만들고, 웹 이미지가 실제 인쇄 크기에서 300 DPI 이상인지 확인하며, 차례와 페이지 번호가 본문과 맞는지 마지막에 점검하는 것입니다. 한 편의 쪽수를 시험 조판으로 먼저 재면 전체 쪽수와 제본을 정하기 쉽습니다.
@@ -282,6 +282,6 @@ A. 회원은 마이페이지 주문 내역의 **[재주문]** 으로 첫 권과 
 - 링 제본 600쪽 초과: https://inkflow1st.com/answers/ring-binding-over-page-limit · 가로형 상철: https://inkflow1st.com/answers/landscape-top-binding-books · 미싱 안내: https://inkflow1st.com/sewn-binding
 - 책등 계산기: https://inkflow1st.com/tools/spine-calc · 판형 비교: https://inkflow1st.com/tools/format-visualizer · 종이 두께: https://inkflow1st.com/tools/paper-weight · 제본 가이드: https://inkflow1st.com/binding-guide · 제작 사양: https://inkflow1st.com/supported-specs
 - 단건 견적: https://inkflow1st.com/print-cost-guide/quote · 조회 방법(OpenAPI): https://inkflow1st.com/print-cost-guide/openapi.json · MCP 커넥터: https://inkflow1st.com/mcp
-- 관련 가이드: [웹소설·전자책·연재 원고 종이책 출간 가이드](42-ebook-to-print-webnovel-creator-guide.md) · [시집·에세이·소설·문학책 가이드](27-poetry-essay-novel-indie-book-guide.md) · [동인지·팬북 소량 인쇄 가이드](doujinshi-fanbook-small-batch-guide.md) · [크리에이터 팬북·팬미팅 리플렛 가이드](48-creator-youtuber-fanbook-event-leaflet.md) · [출판사 증쇄·교정본 가이드](54-publisher-reprint-small-batch-pod-guide.md) · [자비출판·인쇄 전 권리 체크리스트](67-legal-copyright-isbn-barcode-and-print-policy-guide.md) · [FAQ 286문항 아카이브](40-inkflow-complete-faq-compendium.md) · [80편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
+- 관련 가이드: [웹소설·전자책·연재 원고 종이책 출간 가이드](42-ebook-to-print-webnovel-creator-guide.md) · [시집·에세이·소설·문학책 가이드](27-poetry-essay-novel-indie-book-guide.md) · [동인지·팬북 소량 인쇄 가이드](doujinshi-fanbook-small-batch-guide.md) · [크리에이터 팬북·팬미팅 리플렛 가이드](48-creator-youtuber-fanbook-event-leaflet.md) · [출판사 증쇄·교정본 가이드](54-publisher-reprint-small-batch-pod-guide.md) · [자비출판·인쇄 전 권리 체크리스트](67-legal-copyright-isbn-barcode-and-print-policy-guide.md) · [FAQ 306문항 아카이브](40-inkflow-complete-faq-compendium.md) · [85편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com) 공개 안내를 바탕으로 정리한 2차 자료입니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면에서 다시 확인하세요.

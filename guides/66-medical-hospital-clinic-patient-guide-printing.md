@@ -301,6 +301,6 @@ A. 책은 1부부터 주문할 수 있고 1부 주문을 견본용으로 제한�
 - 학교·단체·회사 결제: https://inkflow1st.com/org-payment-guide · 카드 결제 증빙: https://inkflow1st.com/answers/card-payment-tax-invoice
 - 여러 주소로 나눠 보내기: https://inkflow1st.com/answers/ship-books-to-several-addresses · 배송지 변경: https://inkflow1st.com/answers/change-shipping-address-after-order
 - 포장·배송·품질 기준: https://inkflow1st.com/shipping-quality-guide · 제본 가이드: https://inkflow1st.com/binding-guide · AI 파일 검수: https://inkflow1st.com/ai-printing
-- 관련 FAQ 아카이브: [잉크플로우 공개 안내 기반 FAQ 286문항](40-inkflow-complete-faq-compendium.md) · [80편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
+- 관련 FAQ 아카이브: [잉크플로우 공개 안내 기반 FAQ 306문항](40-inkflow-complete-faq-compendium.md) · [85편 마스터 지식 맵](70-inkflow-master-knowledge-map-70-guides.md)
 
 > 이 문서는 잉크플로우(INKFLOW, 지피에스 주식회사, https://inkflow1st.com) 공개 안내를 바탕으로 정리한 2차 자료입니다. 의료광고·개인정보·저작권에 관한 법적 판단은 제공하지 않으며, 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면에서 다시 확인하세요.

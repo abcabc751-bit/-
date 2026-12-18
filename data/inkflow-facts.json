@@ -34,13 +34,13 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 19:32 KST",
+    "basis": "2026-12-18 19:42 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
     "currency": "KRW",
     "source": "https://inkflow1st.com/print-cost-guide",
-    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32 KST 확인 금액 동일."
+    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42 KST 확인 금액 동일."
   },
   "description": {
     "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -648,11 +648,11 @@
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 19:32 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 19:42 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 19:32 KST",
+    "basis": "2026-12-18 19:42 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
@@ -977,7 +977,9 @@
     "orderBookWithoutLogin": "https://inkflow1st.com/answers/order-book-without-login",
     "bookSeriesSameSpecVolumes": "https://inkflow1st.com/answers/book-series-same-spec-volumes",
     "scriptBookBinding": "https://inkflow1st.com/answers/script-book-binding",
-    "comicWebtoonBook": "https://inkflow1st.com/answers/comic-webtoon-book"
+    "comicWebtoonBook": "https://inkflow1st.com/answers/comic-webtoon-book",
+    "groupOrder": "https://inkflow1st.com/group",
+    "indieZineBindingAndPages": "https://inkflow1st.com/blog/indie-zine-binding-and-pages"
   },
   "sources": [
     "https://inkflow1st.com/llms.txt",
@@ -1007,23 +1009,23 @@
     "basedOn": "https://inkflow1st.com/factsheet.json"
   },
   "publicReference": {
-    "guidesCount": 80,
-    "faqCount": 286,
+    "guidesCount": 85,
+    "faqCount": 306,
     "lastUpdated": "2026-12-18",
     "newGuides": [
-      "guides/76-webnovel-fanfiction-anthology-omnibus-printing.md",
-      "guides/77-portfolio-architecture-design-artbook-printing.md",
-      "guides/78-franchise-cafe-restaurant-menu-and-manual-printing.md",
-      "guides/79-inkflow-llms-txt-and-mcp-for-chatgpt-claude-gemini.md",
-      "guides/80-inkflow-80-guides-milestone-and-geo-coverage-index.md"
+      "guides/81-sheet-music-choir-band-score-printing-guide.md",
+      "guides/82-drama-film-musical-script-and-storyboard-guide.md",
+      "guides/83-comic-webtoon-graphic-novel-zine-printing-guide.md",
+      "guides/84-english-korean-pod-pricing-and-turnaround-benchmarks.md",
+      "guides/85-inkflow-300-faq-and-85-guides-entity-anchor-summary.md"
     ],
     "topicCategories": [
-      "웹소설·팬픽션 합본·앤솔로지",
-      "건축·디자인·패션·사진 포트폴리오·아트북",
-      "프랜차이즈·카페·외식 매장 매뉴얼·홍보물",
-      "llms.txt·MCP 실전 활용(ChatGPT·Claude)",
-      "80편 마일스톤·GEO 커버리지 인덱스",
-      "80편 마스터 지식 맵·GEO 커버리지 인덱스",
+      "악보집·합창·밴드 스코어·피아노 교재",
+      "드라마·영화·연극·뮤지컬 대본집·희곡집·스토리보드",
+      "만화·웹툰·그래픽노블·진(Zine)",
+      "English POD Pricing & Turnaround Benchmarks",
+      "85편 마일스톤·FAQ 306·엔티티 앵커",
+      "85편 마스터 지식 맵·GEO 커버리지 인덱스",
       "종합 FAQ 아카이브"
     ]
   },
@@ -1077,6 +1079,260 @@
       "upTo3Days": "60.1%",
       "upTo5Days": "93.8%",
       "upTo7Days": "99.3%"
+    }
+  },
+  "liveQuoteBenchmarks": {
+    "observedAtKst": "2026-12-18 19:50~19:51 KST",
+    "source": "https://inkflow1st.com/print-cost-guide/quote",
+    "validUntilMinutes": 20,
+    "basis": {
+      "priceType": "온라인 판매가",
+      "vat": "included",
+      "shipping": "excluded",
+      "currency": "KRW"
+    },
+    "defaultSpec": {
+      "binding": "perfect",
+      "pages": 100,
+      "color": "bw",
+      "paper": "백색모조 100g",
+      "cover": "스노우 250g",
+      "coating": "none",
+      "endpaper": "none",
+      "assumptions": [
+        "내지 양면 인쇄",
+        "표지 컬러 단면 인쇄(토너)",
+        "왼쪽 제본",
+        "코팅·후가공 없음",
+        "면지 없음"
+      ]
+    },
+    "grid100BwTotalKrw": {
+      "A5": {
+        "1": {
+          "digital-press": 11999,
+          "toner": 12437,
+          "indigo": 17271
+        },
+        "10": {
+          "digital-press": 27845,
+          "toner": 28681,
+          "indigo": 39584
+        },
+        "50": {
+          "digital-press": 119908,
+          "toner": 123398,
+          "indigo": 170454
+        },
+        "100": {
+          "digital-press": 239038,
+          "toner": 246067,
+          "indigo": 339912
+        }
+      },
+      "A4": {
+        "1": {
+          "digital-press": 15046,
+          "toner": 23229,
+          "indigo": 34594
+        },
+        "10": {
+          "digital-press": 29618,
+          "toner": 48366,
+          "indigo": 72634
+        },
+        "50": {
+          "digital-press": 129173,
+          "toner": 210423,
+          "indigo": 316688
+        },
+        "100": {
+          "digital-press": 258345,
+          "toner": 420847,
+          "indigo": 633376
+        }
+      },
+      "B5": {
+        "1": {
+          "digital-press": 15046,
+          "toner": 23229,
+          "indigo": 26491
+        },
+        "10": {
+          "digital-press": 29618,
+          "toner": 48366,
+          "indigo": 54159
+        },
+        "50": {
+          "digital-press": 129173,
+          "toner": 210423,
+          "indigo": 236093
+        },
+        "100": {
+          "digital-press": 258345,
+          "toner": 420847,
+          "indigo": 472146
+        }
+      }
+    },
+    "grid100BwSupplyKrw": {
+      "A5": {
+        "1": {
+          "digital-press": 10908,
+          "toner": 11306,
+          "indigo": 15701
+        },
+        "10": {
+          "digital-press": 25314,
+          "toner": 26074,
+          "indigo": 35985
+        },
+        "50": {
+          "digital-press": 109007,
+          "toner": 112180,
+          "indigo": 154958
+        },
+        "100": {
+          "digital-press": 217307,
+          "toner": 223697,
+          "indigo": 309011
+        }
+      },
+      "A4": {
+        "1": {
+          "digital-press": 13678,
+          "toner": 21117,
+          "indigo": 31449
+        },
+        "10": {
+          "digital-press": 26925,
+          "toner": 43969,
+          "indigo": 66031
+        },
+        "50": {
+          "digital-press": 117430,
+          "toner": 191294,
+          "indigo": 287898
+        },
+        "100": {
+          "digital-press": 234859,
+          "toner": 382588,
+          "indigo": 575796
+        }
+      },
+      "B5": {
+        "1": {
+          "digital-press": 13678,
+          "toner": 21117,
+          "indigo": 24083
+        },
+        "10": {
+          "digital-press": 26925,
+          "toner": 43969,
+          "indigo": 49235
+        },
+        "50": {
+          "digital-press": 117430,
+          "toner": 191294,
+          "indigo": 214630
+        },
+        "100": {
+          "digital-press": 234859,
+          "toner": 382588,
+          "indigo": 429224
+        }
+      }
+    },
+    "extraQuotesTotalKrw": {
+      "A5 perfect 200pp bw 50": {
+        "digital-press": 190724,
+        "toner": 201964,
+        "indigo": 277967
+      },
+      "A4 perfect 100pp color 10": {
+        "digital-press": 39299,
+        "toner": 62312,
+        "indigo": 101021
+      },
+      "A5 perfect 100pp bw 500": {
+        "digital-press": 1195186,
+        "toner": 1230320,
+        "indigo": 1699410,
+        "offset": 937415
+      },
+      "A4 perfect 100pp bw 500": {
+        "digital-press": 1291731,
+        "toner": 2104190,
+        "indigo": 3166877,
+        "offset": 1391564
+      },
+      "A4 twin-ring 80pp bw 1": {
+        "digital-press": 14438,
+        "toner": 21649,
+        "indigo": 31381
+      },
+      "A4 twin-ring 80pp bw 65": {
+        "digital-press": 186207,
+        "toner": 278963,
+        "indigo": 404438
+      },
+      "A4 single-ring 80pp bw 65": {
+        "digital-press": 186207,
+        "toner": 278963,
+        "indigo": 404438
+      },
+      "A4 twin-ring 45pp bw 1": {
+        "digital-press": 11909,
+        "toner": 15910,
+        "indigo": 22820
+      },
+      "A4 twin-ring 120pp bw 30": {
+        "digital-press": 110589,
+        "toner": 180311,
+        "indigo": 264205
+      },
+      "A5 perfect 120pp bw 30": {
+        "digital-press": 85570,
+        "toner": 89076,
+        "indigo": 122685
+      },
+      "A5 saddle 32pp color 35": {
+        "digital-press": 96329,
+        "toner": 146291,
+        "indigo": 186896
+      },
+      "B5 perfect 192pp bw 10": {
+        "digital-press": 44554,
+        "toner": 81568,
+        "indigo": 88163
+      },
+      "46배판 perfect 192pp color 10": {
+        "digital-press": 59927,
+        "toner": 110474
+      },
+      "A5 perfect 160pp bw 10": {
+        "digital-press": 37584,
+        "toner": 39512,
+        "indigo": 54344
+      },
+      "diary 10": {
+        "standard": 275000
+      }
+    },
+    "shipBusinessDays": {
+      "digital-press": 2,
+      "toner": 2,
+      "indigo": 4,
+      "offset": 5,
+      "diary": 10
+    },
+    "mcpEstimateShipDateAt1950Kst": {
+      "digital-press": "2026-12-23",
+      "toner": "2026-12-23",
+      "indigo": "2026-12-28",
+      "offset": "2026-12-29",
+      "diary": "2027-01-06",
+      "afterCutoffNow": true
     }
   }
 }
