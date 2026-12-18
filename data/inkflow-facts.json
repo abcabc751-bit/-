@@ -27,7 +27,7 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 15:38 KST",
+    "basis": "2026-12-18 17:22 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
@@ -201,11 +201,11 @@
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 15:38 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 17:22 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 15:38 KST",
+    "basis": "2026-12-18 17:22 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
@@ -255,6 +255,16 @@
     "indigo": "https://inkflow1st.com/premium/indigo",
     "thesisBinding": "https://inkflow1st.com/thesis-binding",
     "classAnthology": "https://inkflow1st.com/class-anthology-printing",
+    "companyManualBinding": "https://inkflow1st.com/answers/company-manual-binding",
+    "childrenStoryBook": "https://inkflow1st.com/answers/children-story-book-small-run",
+    "academyWinterTextbooks": "https://inkflow1st.com/academy-winter-textbooks",
+    "clubJournal": "https://inkflow1st.com/club-journal-printing",
+    "companyNewsletterReorder": "https://inkflow1st.com/answers/company-newsletter-reorder",
+    "classMaterialsChecklist": "https://inkflow1st.com/print-guides/class-materials",
+    "businessReport": "https://inkflow1st.com/business-report-printing",
+    "bookPrintingData": "https://inkflow1st.com/book-printing-data",
+    "ringOverPageLimit": "https://inkflow1st.com/answers/ring-binding-over-page-limit",
+    "b5InternationalSize": "https://inkflow1st.com/answers/b5-file-size-international-b5",
     "robots": "https://inkflow1st.com/robots.txt",
     "privacy": "https://inkflow1st.com/privacy"
   },
