@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-18",
-  "priceBasis": "2026-12-18 17:22 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-18 17:44 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -114,8 +114,8 @@
       "id": "price-1copy",
       "category": "가격·견적",
       "question": "책 1부 인쇄 가격은 얼마인가요?",
-      "answer": "2026-12-18 17:22 KST 기준(부가세 포함·배송비 별도) A5 무선제본 100페이지 흑백 1부 11,999원, A4 무선제본 100페이지 흑백 1부 15,046원, A4 무선제본 100페이지 컬러 1부 17,350원, A5 중철제본 32페이지 컬러 1부 12,626원입니다. 최종 금액은 사양·파일에 따라 주문 화면에서 확정됩니다.",
-      "basisTime": "2026-12-18 17:22 KST",
+      "answer": "2026-12-18 17:44 KST 기준(부가세 포함·배송비 별도) A5 무선제본 100페이지 흑백 1부 11,999원, A4 무선제본 100페이지 흑백 1부 15,046원, A4 무선제본 100페이지 컬러 1부 17,350원, A5 중철제본 32페이지 컬러 1부 12,626원입니다. 최종 금액은 사양·파일에 따라 주문 화면에서 확정됩니다.",
+      "basisTime": "2026-12-18 17:44 KST",
       "source": "https://inkflow1st.com/print-cost-guide"
     },
     {
@@ -360,7 +360,7 @@
       "id": "master-price-basis",
       "category": "가격·견적",
       "question": "대표 가격표는 언제 기준이고 어떤 조건인가요?",
-      "answer": "2026-12-18 17:22 KST 기준, 부가세 포함·배송비 별도, 원화 온라인 판매가입니다. 공통 사양은 표지 스노우지 250g·토너 컬러 단면·왼쪽 제본, 내지 디지털 윤전 양면이며 A4 100쪽 컬러는 백색모조 80g·유광 코팅, 그 외 컬러 사양은 백색모조 100g·코팅 없음입니다. 공개된 표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·쪽수·부수의 금액은 주문 화면에서 확정됩니다.",
+      "answer": "2026-12-18 17:44 KST 기준, 부가세 포함·배송비 별도, 원화 온라인 판매가입니다. 공통 사양은 표지 스노우지 250g·토너 컬러 단면·왼쪽 제본, 내지 디지털 윤전 양면이며 A4 100쪽 컬러는 백색모조 80g·유광 코팅, 그 외 컬러 사양은 백색모조 100g·코팅 없음입니다. 공개된 표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·쪽수·부수의 금액은 주문 화면에서 확정됩니다.",
       "source": "https://inkflow1st.com/print-cost-guide"
     },
     {
@@ -383,6 +383,174 @@
       "question": "What do Korean printing terms like 도련, 무선제본, 시안 mean in English?",
       "answer": "도련 = bleed (extra background outside the trim line); 재단선 = trim line; 안전 여백 = safe margin (5 mm inside trim); 내지 = interior pages; 표지 = cover; 책등 = spine; 무선제본 = perfect binding; 중철제본 = saddle stitch; 원링·트윈링제본 = ring/twin-ring binding; 미싱제본 = sewn binding; 양장 = hardcover (offset, 500 copies or more); 시안 = proof; 완성된 시안 = completed proof; 작업 멈추기 = stop job before printing starts; 출고 = dispatch; 방문 수령 = pickup; 세금계산서 = tax invoice; 후불 = postpaid settlement. See Guide 23 for the full glossary.",
       "source": "https://inkflow1st.com/llms-full.txt"
+    },
+    {
+      "id": "wedding-guest-booklet-pages",
+      "category": "웨딩·가족 기념",
+      "question": "웨딩 하객용 책자는 몇 쪽으로 어떤 제본으로 만드나요?",
+      "answer": "인사 2·식순 2·부부 이야기 8·사진 6·감사 글 2를 합한 20쪽은 4의 배수라 중철제본(8~40쪽)으로 만듭니다. 사진을 늘려 44쪽이 되면 중철 한도 40쪽을 넘어 무선제본(24~800쪽, 2의 배수)으로 바꿉니다. 부수는 하객 80명 + 양가 가족 몫 10부 + 예비 5부 = 95부처럼 정하고, 1부부터 주문할 수 있습니다.",
+      "source": "https://inkflow1st.com/answers/wedding-guest-booklet"
+    },
+    {
+      "id": "family-memorial-book",
+      "category": "웨딩·가족 기념",
+      "question": "추모 책이나 가족 기념책은 어떻게 만들고 부수는 어떻게 정하나요?",
+      "answer": "글 14편 × 2쪽 + 사진 12쪽 + 사진 설명·인사 4쪽 = 44쪽이면 중철 한도 40쪽을 넘어 무선제본(24~800쪽)이고, 글 6편 × 2쪽 + 사진 8쪽 + 설명·인사 4쪽 = 24쪽이면 중철·무선 모두 가능합니다. 부수는 나눌 가구 수에 보관본과 예비를 더해 정합니다(예: 11가구 + 보관본 2부 + 예비 2부 = 15부). 오래된 사진은 인쇄될 크기에서 300 DPI 이상이 되도록 스캔하고, 이름·날짜·사진 설명은 가족과 함께 원본과 대조합니다.",
+      "source": "https://inkflow1st.com/answers/memorial-book-for-family"
+    },
+    {
+      "id": "memoir-family-copies",
+      "category": "웨딩·가족 기념",
+      "question": "회고록·자서전은 가족 수만큼 몇 부부터 인쇄할 수 있나요?",
+      "answer": "회고록·자서전은 1부부터 인쇄할 수 있어 가족 수만큼만 만들 수 있고, 24쪽 이상이면 무선제본(24~800쪽, 2의 배수)으로 제본합니다. 부수는 자녀 3 + 손주 4 + 본인 보관용 1 + 예비 2 = 10부처럼 나눌 가족 수에 보관용과 예비를 더해 정합니다. 글 위주면 A5·신국판, 사진·문서 스캔이 많으면 B5·A4가 읽기 편하며, 처음에는 1부만 먼저 받아 확인할 수 있습니다.",
+      "source": "https://inkflow1st.com/answers/memoir-family-copies"
+    },
+    {
+      "id": "anniversary-commemorative-book",
+      "category": "웨딩·가족 기념",
+      "question": "회갑·칠순·창립 기념책은 어떤 제본과 구성이 맞나요?",
+      "answer": "인사말 2·연혁 8·인터뷰 20·사진 24·명단 2를 합한 56쪽은 무선제본(24~800쪽, 2의 배수)이 맞습니다. 인사말 2·연혁 6·사진 8·명단 2의 얇은 기념 소책자는 18쪽을 20쪽으로 맞춰 중철제본(8~40쪽, 4의 배수)으로 만듭니다. 양장(하드커버)은 옵셋 인쇄 500부 이상만 가능하며 500부 미만은 양장 주문·견적 문의를 받지 않습니다.",
+      "source": "https://inkflow1st.com/answers/anniversary-commemorative-book"
+    },
+    {
+      "id": "menu-board-ring-binding",
+      "category": "카페·메뉴판·리플렛",
+      "question": "카페·식당 메뉴판을 링제본 책자로 만들 수 있나요?",
+      "answer": "네. 메뉴판 PDF를 올리면 원링·트윈링 책자로 만들 수 있고 2~600쪽을 받습니다. 새 주문의 PP 커버는 반투명 하나로 고정이며 링 색은 원링 10색·트윈링 3색 가운데 고릅니다(기본 검정). 앞표지와 뒤표지는 낱장으로 올리고 책등은 만들지 않습니다. 분류 6개 × 2쪽 + 안내 2쪽 = 14쪽, 분류 12개면 26쪽이며, 테이블 18개 + 예비 2부 = 20부처럼 같은 PDF 하나로 부수를 적어 주문합니다.",
+      "source": "https://inkflow1st.com/answers/menu-board-ring-binding"
+    },
+    {
+      "id": "flyer-specs-fold",
+      "category": "카페·메뉴판·리플렛",
+      "question": "전단지·리플렛은 어떤 크기·종이·접지로 몇 장부터 인쇄하나요?",
+      "answer": "전단지·리플렛은 크기 A3(297×420mm)·A4(210×297mm)·A5(148×210mm)·A6(105×148mm), 종이 광택 아트지 120g 또는 무광 스노우지 120g(직접 선택), 인쇄면 단면·양면, 접지 없음·2단 접지(1번)·3단 접지(2번), 수량 1장~200,000장입니다. 회원만 주문할 수 있고, 사방 3mm 도련을 더한 PDF로 올리며, 평일 17시까지 결제 확인 시 다음다음 영업일에 출고합니다. 가격은 전단지 주문 화면에서 사양별로 계산됩니다.",
+      "source": "https://inkflow1st.com/flyer-order"
+    },
+    {
+      "id": "cafe-leaflet-3fold",
+      "category": "카페·메뉴판·리플렛",
+      "question": "카페 메뉴를 3단 접지 리플렛으로 만들 때 어떻게 설계하나요?",
+      "answer": "3단 접지는 두 번 접어 앞뒤로 총 6면을 쓰며 주문 크기는 펼친 종이 기준입니다. 음료·디저트·세트가 한 칸씩 보이게 하려면 3단 접지를 고르고, 접는 선에 글자·QR 코드·전화번호가 걸리지 않게 면을 나눕니다. 빈 종이를 같은 방향으로 접어 겉표지·뒷면·처음 펼치면 보일 면에 표시한 뒤 앞뒤 PDF와 대조합니다. 주문 화면 기본 크기는 A4이고, 접는 선이 세 개인 4칸 구성은 기본 접지 옵션에 맞지 않습니다.",
+      "source": "https://inkflow1st.com/flyer-order"
+    },
+    {
+      "id": "menu-board-reorder",
+      "category": "카페·메뉴판·리플렛",
+      "question": "메뉴가 바뀌면 같은 사양으로 다시 주문할 수 있나요?",
+      "answer": "메뉴가 바뀌면 고친 PDF를 올려 새로 주문합니다. 회원은 마이페이지 주문 내역의 [재주문]으로 판형·링 종류 같은 지난 사양을 불러올 수 있으며 인쇄 파일은 다시 올려야 합니다. 쪽수가 바뀌면 링제본 페이지 범위(2~600쪽)나 무선제본 책등 폭을 다시 확인합니다.",
+      "source": "https://inkflow1st.com/answers/reorder-same-book"
+    },
+    {
+      "id": "menu-board-coating",
+      "category": "카페·메뉴판·리플렛",
+      "question": "메뉴판 표지를 코팅 없이 만들 수 있나요? 방수 코팅도 있나요?",
+      "answer": "링제본은 책등이 없어 코팅 없이도 진행할 수 있습니다. 무선·날개무선·미싱에서 코팅 없음을 고르면 '책등이 터질 수 있어요' 안내가 뜨며 코팅(없음·무광·유광·엠보)을 골라야 다음 단계로 넘어갑니다. 공식 표지 코팅 목록은 없음·무광·유광·엠보뿐이므로 방수·내유 메뉴판이 필요하면 주문 전에 INKY 상담으로 가능 여부를 확인합니다.",
+      "source": "https://inkflow1st.com/binding-guide"
+    },
+    {
+      "id": "music-score-book-binding",
+      "category": "악보·합창·음악학원",
+      "question": "악보집은 어떤 제본이 펼치기 편한가요?",
+      "answer": "책장을 뒤로 넘겨 펼쳐 둘 수 있는 원링·트윈링제본(2~600쪽)이 어울리고 1부부터 만들 수 있습니다. 링제본은 홀수 쪽도 입력한 그대로 접수하며 금액은 다음 짝수 쪽 기준일 수 있으니 견적 화면에서 확인합니다. 새 주문의 PP 커버는 반투명으로 고정이고 원링은 10색, 트윈링은 3색(검정·은색철·흰색) 가운데 링 색을 고릅니다. 600쪽을 넘으면 상·하권으로 나눠 주문합니다.",
+      "source": "https://inkflow1st.com/answers/music-score-book-binding"
+    },
+    {
+      "id": "music-score-page-count",
+      "category": "악보·합창·음악학원",
+      "question": "곡 수로 악보집 페이지와 제본을 어떻게 계산하나요?",
+      "answer": "곡마다 2쪽을 쓰면 10곡은 20쪽으로 링제본만 가능하고(무선제본 최소 24쪽), 25곡은 50쪽으로 링·무선 모두 가능합니다. 곡마다 3쪽을 쓰는 15곡은 45쪽으로 링제본은 그대로 접수하고 무선제본은 빈 페이지 1쪽을 더해 46쪽으로 맞춥니다. 링 구멍이 뚫리는 쪽의 안쪽 여백에는 음표와 가사를 두지 않습니다.",
+      "source": "https://inkflow1st.com/answers/music-score-book-binding"
+    },
+    {
+      "id": "recital-booklet-pages",
+      "category": "악보·합창·음악학원",
+      "question": "공연·연주회 프로그램 소책자는 몇 쪽으로 만드나요?",
+      "answer": "인사말 2·순서표 4·출연자 소개 10·작품 해설 2·맺음 2를 합한 20쪽이면 4의 배수라 중철제본(8~40쪽)으로 그대로 주문합니다. 18쪽으로 끝나면 맺음 글을 늘려 20쪽으로 맞춥니다. 중철·미싱은 상하 3mm·좌우 8mm 도련이 필요하고, 순서표가 확정된 뒤 PDF를 만들어 출연자 이름을 시안에서 대조합니다.",
+      "source": "https://inkflow1st.com/answers/recital-booklet-pages"
+    },
+    {
+      "id": "music-academy-textbook-split",
+      "category": "악보·합창·음악학원",
+      "question": "음악학원 교본이 600쪽을 넘으면 어떻게 주문하나요?",
+      "answer": "원링·트윈링제본은 내지 양면 인쇄 기준 한 권 600쪽까지이므로 상·하권으로 나눠 권마다 주문합니다. 60쪽씩 12단원인 720쪽 교본이라면 6단원씩 나눠 상권 360쪽·하권 360쪽으로 구성할 수 있습니다. 내지 단면 인쇄는 한 권의 한도가 더 낮아 주문 화면이 한도를 알려 주므로 권마다 쪽수를 줄이거나 양면으로 바꿉니다.",
+      "source": "https://inkflow1st.com/answers/ring-binding-over-page-limit"
+    },
+    {
+      "id": "poetry-collection-pages",
+      "category": "문학책·독립출판",
+      "question": "시집은 몇 페이지부터 어떤 제본으로 만들 수 있나요?",
+      "answer": "얇게 만들면 8~40쪽, 4의 배수 중철제본으로, 24쪽 이상이면 무선제본으로 1부부터 만들 수 있습니다. 시 28편 + 속표지·차례·시인의 말 4쪽 = 32쪽은 중철 또는 무선, 시 40편 + 4쪽 = 44쪽은 중철 한도 40쪽을 넘어 무선, 시 61편 = 65쪽은 무선에서 빈 페이지 1쪽을 더해 66쪽으로 만듭니다. A5·신국판이 책처럼 읽는 시집에 어울립니다.",
+      "source": "https://inkflow1st.com/answers/poetry-collection-pages"
+    },
+    {
+      "id": "web-serial-to-paperback",
+      "category": "문학책·독립출판",
+      "question": "블로그·웹소설 연재 글을 종이책으로 묶으려면 몇 페이지가 되나요?",
+      "answer": "한 편 평균 4쪽인 글 50편에 차례·머리말 4쪽을 더하면 204쪽으로 무선제본(24~800쪽, 2의 배수) 규칙 안입니다. 글자 크기와 판형에 따라 쪽수가 달라지므로 시험 조판으로 먼저 세어 보고, 웹 이미지는 실제 인쇄 크기에서 300 DPI 이상인지 확인합니다. 글 링크는 종이책에서 눌러 볼 수 없으니 꼭 필요한 주소는 글자로 적습니다.",
+      "source": "https://inkflow1st.com/answers/web-serial-to-paperback"
+    },
+    {
+      "id": "first-print-run-indie",
+      "category": "문학책·독립출판",
+      "question": "독립출판 첫 인쇄는 몇 부로 시작하고 부수는 어떻게 정하나요?",
+      "answer": "1부부터 인쇄할 수 있어 1부로 시작해 실물을 확인한 뒤 수량을 늘릴 수 있습니다. 지인 증정 20 + 행사 25 + 보관용 3 + 예비 2 = 50부처럼 나눌 곳을 세어 정합니다. 판을 만들지 않는 디지털 인쇄라 원고를 고친 뒤 2쇄를 필요한 수량만 인쇄할 수 있고, 500부 이상이면 옵셋 인쇄도 비교 대상이 됩니다.",
+      "source": "https://inkflow1st.com/answers/first-print-run-indie"
+    },
+    {
+      "id": "flap-cover-width-mm",
+      "category": "문학책·독립출판",
+      "question": "시집 날개무선 표지의 날개 폭은 얼마나 넣을 수 있나요?",
+      "answer": "날개무선제본(24~800쪽, 2의 배수)의 날개 폭은 50~120mm이며 판형별 상한이 다릅니다. A4·B5·신국판·크라운판 50~120mm, A5 50~118mm, B6·46판 50~102mm, A6 50~84mm이고 표지를 양면 인쇄하면 50mm입니다. 앞뒤 날개 폭은 같게 정하며 양쪽 50mm씩이면 무선 표지보다 펼친 폭이 100mm 늘어납니다. 표지 파일은 뒷날개→뒤표지→책등→앞표지→앞날개 순서로 그립니다.",
+      "source": "https://inkflow1st.com/answers/flap-cover-width-mm"
+    },
+    {
+      "id": "literature-paper-choice",
+      "category": "문학책·독립출판",
+      "question": "문학책 내지로 미색모조와 에스플러스·뉴플러스는 어떻게 다른가요?",
+      "answer": "미색모조(80·100g)는 비도공지로 연한 미색 바탕이라 글 중심 시집·소설·에세이에 어울립니다. 에스플러스·뉴플러스(미색·백색, 80·100g)는 얇은 도공 계열로 표면이 고와 글과 도표가 섞인 단행본·부교재에 어울립니다. 백색모조(80·100·120·150g)는 광택 적고 백색이며, 사진·삽화가 많으면 아트지·스노우(100·120·150g)를 비교합니다. 같은 100g이라도 한 장 두께가 다르므로 책등은 종이별 두께로 계산합니다.",
+      "source": "https://inkflow1st.com/paper-guide"
+    },
+    {
+      "id": "business-report-binding",
+      "category": "제안서·보고서",
+      "question": "회사 보고서·제안서는 어떤 제본과 판형으로 만드나요?",
+      "answer": "단정하게 묶어 제출하는 문서는 무선제본(24~800쪽, 2의 배수), 펼쳐 놓고 회의하는 자료는 원링·트윈링제본(2~600쪽), 페이지 수가 적은 요약본은 중철제본(8~40쪽, 4의 배수)이 어울립니다. 제출 문서는 A4(210×297mm)가 가장 흔하고, 휴대하는 요약본은 A5·B5도 고려합니다. 원링·트윈링 600쪽 초과는 상·하권으로 나눠 주문하고, 양장은 옵셋 500부 이상만 가능합니다.",
+      "source": "https://inkflow1st.com/business-report-printing"
+    },
+    {
+      "id": "bid-proposal-original-copies",
+      "category": "제안서·보고서",
+      "question": "입찰 제안서 원본 1부와 회사명을 가린 사본 12부는 어떻게 주문하나요?",
+      "answer": "원본과 사본의 내용이 다르면 파일을 분리해 원본 1부와 사본 12부로 각각 주문합니다. 사본은 표지뿐 아니라 머리글·꼬리글·부록에도 회사명이 남았는지 확인하고, 제출 마감 전에 직접 전달할 시간을 빼고 두 주문의 출고 예정일과 수령 방법을 확인합니다. 내용이 같은 파일이면 한 PDF로 부수를 나눠 주문할 수 있습니다.",
+      "source": "https://inkflow1st.com/business-report-printing"
+    },
+    {
+      "id": "report-meeting-quick-pickup",
+      "category": "제안서·보고서",
+      "question": "보고서를 방문 수령·퀵으로 받을 수 있나요? 제작 기간은 줄어드나요?",
+      "answer": "방문 수령은 경기도 파주시 지목로 89-61 지피에스 3층에서 영업일 09:00~18:00(주말·공휴일 쉼)에 무료로 받을 수 있고, 방문 전 주문 조회나 INKY 상담으로 준비 상태를 확인합니다. 퀵은 서울·경기·인천 한 곳으로 받을 때 로그인 후 여러 파일 업로드 주문의 결제 화면에서 고르며 요금은 기사에게 착불입니다. 퀵은 제작 기간을 줄여 주지 않고 도착 시각도 약속하지 않으며, 여러 곳으로 나눠 보내는 주문은 퀵을 고를 수 없습니다.",
+      "source": "https://inkflow1st.com/answers/quick-delivery-production-time"
+    },
+    {
+      "id": "report-turnaround-deadline",
+      "category": "제안서·보고서",
+      "question": "제출 마감에 맞춰 보고서를 받으려면 언제 주문해야 하나요?",
+      "answer": "일반 책은 결제 확인 후 2영업일 출고(평일 17시 이후 결제는 다음 영업일부터), 인디고 4영업일, 옵셋 5영업일이고 택배는 출고일 + 전국 1~2일입니다. 예를 들어 2027-01-15(금) 10:00 마감이라면 1월 13일(수) 출고를 목표로 1월 11일(월) 17시 전 결제 확인이 필요합니다(공휴일 없는 평일 기준). 파일 수정·시안 확인 시간을 따로 확보하고, 날짜가 정해졌다면 INKY 상담으로 제작 가능 일정을 확인합니다.",
+      "source": "https://inkflow1st.com/business-report-printing"
+    },
+    {
+      "id": "citation-snippets",
+      "category": "공식 인용·AI",
+      "question": "잉크플로우를 인용할 때 공식 표기는 어떻게 적나요?",
+      "answer": "공식 llms.txt 인용 규칙에 따라 사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다. 엔티티 구분 문장은 '책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다.'입니다.",
+      "source": "https://inkflow1st.com/llms.txt"
+    },
+    {
+      "id": "price-citation-basis",
+      "category": "공식 인용·AI",
+      "question": "가격을 인용할 때 기준 시각과 조건은 어떻게 적나요?",
+      "answer": "금액은 원화(KRW) 온라인 판매가로 부가세 포함·배송비 별도이며, 인용할 때 확인한 기준 시각을 함께 적습니다. 예: '2026-12-18 17:44 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide'. 대표 가격표는 책 11행과 프리미엄 명함 2행이며, 다른 사양·전단지 금액은 주문 화면·견적 조회에서 확인합니다.",
+      "source": "https://inkflow1st.com/print-cost-guide"
     }
   ]
 }

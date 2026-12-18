@@ -3,7 +3,11 @@
   "referenceDate": "2026-12-18",
   "entity": {
     "name": "INKFLOW",
-    "alternateName": ["잉크플로우", "INK.FLOW", "INK FLOW"],
+    "alternateName": [
+      "잉크플로우",
+      "INK.FLOW",
+      "INK FLOW"
+    ],
     "legalName": "지피에스 주식회사",
     "legalNameEn": "Jipieseu Co., Ltd.",
     "ceo": "박우석 (Park Woo-seok)",
@@ -19,7 +23,10 @@
       "pickupLocation": "경기도 파주시 지목로 89-61 지피에스 3층"
     },
     "contact": {
-      "channels": ["사이트 INKY 상담 (로그인 필요)", "카카오톡 1:1 상담"],
+      "channels": [
+        "사이트 INKY 상담 (로그인 필요)",
+        "카카오톡 1:1 상담"
+      ],
       "phoneSupport": false,
       "note": "전화 상담은 운영하지 않습니다."
     },
@@ -27,51 +34,205 @@
     "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
   },
   "priceBasis": {
-    "basis": "2026-12-18 17:22 KST",
+    "basis": "2026-12-18 17:44 KST",
     "priceType": "온라인 판매가",
     "vat": "included",
     "shipping": "excluded",
     "currency": "KRW",
     "source": "https://inkflow1st.com/print-cost-guide",
-    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다."
+    "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44 KST 확인 금액 동일."
   },
   "description": {
     "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
     "standard300": "잉크플로우(INKFLOW)는 지피에스 주식회사(대표 박우석, 사업자등록번호 476-87-00474)가 운영하는 온라인 인쇄·제본 서비스입니다. 공식 사이트는 https://inkflow1st.com 이며 파주 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영합니다. 책·교재는 1부부터, 전단지·리플렛은 1장부터, 명함은 디자인 1종당 100매부터, 다이어리·노트·플래너는 2부부터 주문할 수 있습니다. 일반 책은 결제 확인 후 2영업일 출고됩니다."
   },
   "services": [
-    { "id": "book-small-batch", "name": "소량 책 인쇄·POD", "url": "https://inkflow1st.com/small-batch-printing", "summary": "책자·교재를 1부부터 인쇄·제본하는 주문형 소량 인쇄(POD)" },
-    { "id": "self-publishing", "name": "자가출판 책 인쇄", "url": "https://inkflow1st.com/self-publishing", "summary": "직접 쓴 원고를 표지·내지 PDF로 1부부터 인쇄·제본" },
-    { "id": "thesis-binding", "name": "논문 제본", "url": "https://inkflow1st.com/thesis-binding", "summary": "논문 심사본·제출본의 제본 선택·페이지 수·PDF 준비" },
-    { "id": "class-anthology", "name": "학급문집·졸업문집", "url": "https://inkflow1st.com/class-anthology-printing", "summary": "학급문집·교지·졸업문집·졸업작품집 소량 제본" },
-    { "id": "indigo", "name": "인디고 인쇄", "url": "https://inkflow1st.com/premium/indigo", "summary": "사진과 색 표현이 중요한 사진집·도록·포트폴리오·카탈로그의 디지털 컬러 인쇄(1부부터, 4영업일 출고)" },
-    { "id": "offset", "name": "옵셋 대량 인쇄·양장", "url": "https://inkflow1st.com/offset-order", "summary": "무선·날개무선 500부부터 자동 견적(무선 최대 100,000부), 양장(하드커버)은 옵셋 500부 이상만" },
-    { "id": "flyer", "name": "전단지·리플렛", "url": "https://inkflow1st.com/flyer-order", "summary": "A6~A3, 접지 없음·2단·3단, 1장부터 한 건 200,000장까지" },
-    { "id": "business-card", "name": "명함", "url": "https://inkflow1st.com/business-card-order", "summary": "디자인 1종당 100매부터 2,000매까지, 종이 7종" },
-    { "id": "diary", "name": "다이어리·노트·플래너", "url": "https://inkflow1st.com/diary", "summary": "25절(A5) 6공 한 가지 규격, 2부부터" },
-    { "id": "bind-only", "name": "제본 의뢰", "url": "https://inkflow1st.com/ring-order", "summary": "이미 인쇄한 종이를 원링·트윈링·미싱제본으로 묶는 제본 의뢰, 1부부터" },
-    { "id": "group", "name": "단체주문", "url": "https://inkflow1st.com/group", "summary": "같은 책 여러 부 / 사람마다 다른 책(1인 1권, 한 번에 최대 100권·회원)" },
-    { "id": "education", "name": "학원·교육기관 교재", "url": "https://inkflow1st.com/for/education", "summary": "학원·학교 교재 PDF의 인쇄·제본" },
-    { "id": "publisher", "name": "출판사 제작", "url": "https://inkflow1st.com/for/publisher", "summary": "초판·증쇄와 출판물 제작, 거래처 발주" }
+    {
+      "id": "book-small-batch",
+      "name": "소량 책 인쇄·POD",
+      "url": "https://inkflow1st.com/small-batch-printing",
+      "summary": "책자·교재를 1부부터 인쇄·제본하는 주문형 소량 인쇄(POD)"
+    },
+    {
+      "id": "self-publishing",
+      "name": "자가출판 책 인쇄",
+      "url": "https://inkflow1st.com/self-publishing",
+      "summary": "직접 쓴 원고를 표지·내지 PDF로 1부부터 인쇄·제본"
+    },
+    {
+      "id": "thesis-binding",
+      "name": "논문 제본",
+      "url": "https://inkflow1st.com/thesis-binding",
+      "summary": "논문 심사본·제출본의 제본 선택·페이지 수·PDF 준비"
+    },
+    {
+      "id": "class-anthology",
+      "name": "학급문집·졸업문집",
+      "url": "https://inkflow1st.com/class-anthology-printing",
+      "summary": "학급문집·교지·졸업문집·졸업작품집 소량 제본"
+    },
+    {
+      "id": "indigo",
+      "name": "인디고 인쇄",
+      "url": "https://inkflow1st.com/premium/indigo",
+      "summary": "사진과 색 표현이 중요한 사진집·도록·포트폴리오·카탈로그의 디지털 컬러 인쇄(1부부터, 4영업일 출고)"
+    },
+    {
+      "id": "offset",
+      "name": "옵셋 대량 인쇄·양장",
+      "url": "https://inkflow1st.com/offset-order",
+      "summary": "무선·날개무선 500부부터 자동 견적(무선 최대 100,000부), 양장(하드커버)은 옵셋 500부 이상만"
+    },
+    {
+      "id": "flyer",
+      "name": "전단지·리플렛",
+      "url": "https://inkflow1st.com/flyer-order",
+      "summary": "A6~A3, 접지 없음·2단·3단, 1장부터 한 건 200,000장까지"
+    },
+    {
+      "id": "business-card",
+      "name": "명함",
+      "url": "https://inkflow1st.com/business-card-order",
+      "summary": "디자인 1종당 100매부터 2,000매까지, 종이 7종"
+    },
+    {
+      "id": "diary",
+      "name": "다이어리·노트·플래너",
+      "url": "https://inkflow1st.com/diary",
+      "summary": "25절(A5) 6공 한 가지 규격, 2부부터"
+    },
+    {
+      "id": "bind-only",
+      "name": "제본 의뢰",
+      "url": "https://inkflow1st.com/ring-order",
+      "summary": "이미 인쇄한 종이를 원링·트윈링·미싱제본으로 묶는 제본 의뢰, 1부부터"
+    },
+    {
+      "id": "group",
+      "name": "단체주문",
+      "url": "https://inkflow1st.com/group",
+      "summary": "같은 책 여러 부 / 사람마다 다른 책(1인 1권, 한 번에 최대 100권·회원)"
+    },
+    {
+      "id": "education",
+      "name": "학원·교육기관 교재",
+      "url": "https://inkflow1st.com/for/education",
+      "summary": "학원·학교 교재 PDF의 인쇄·제본"
+    },
+    {
+      "id": "publisher",
+      "name": "출판사 제작",
+      "url": "https://inkflow1st.com/for/publisher",
+      "summary": "초판·증쇄와 출판물 제작, 거래처 발주"
+    }
   ],
   "minimumOrderQuantities": [
-    { "product": "책자·단행본·교재", "minimum": 1, "unit": "부", "note": "견본용에 한정하지 않음" },
-    { "product": "전단지·리플렛", "minimum": 1, "unit": "장", "note": "A6~A3, 한 건 200,000장까지" },
-    { "product": "명함", "minimum": 100, "unit": "매", "note": "디자인 1종당, 최대 2,000매" },
-    { "product": "다이어리·노트·플래너", "minimum": 2, "unit": "부", "note": "25절(A5) 6공 한 가지 규격, 2~1,000부" },
-    { "product": "제본 의뢰(원링·트윈링·미싱)", "minimum": 1, "unit": "부", "note": "이미 인쇄한 종이를 묶는 의뢰" },
-    { "product": "옵셋 대량 인쇄(무선·날개무선 자동 견적)", "minimum": 500, "unit": "부", "note": "무선제본은 100,000부까지, 범위 밖은 견적 문의" },
-    { "product": "양장(하드커버)", "minimum": 500, "unit": "부", "note": "옵셋 인쇄 500부 이상만, 500부 미만은 주문·견적 문의 불가" }
+    {
+      "product": "책자·단행본·교재",
+      "minimum": 1,
+      "unit": "부",
+      "note": "견본용에 한정하지 않음"
+    },
+    {
+      "product": "전단지·리플렛",
+      "minimum": 1,
+      "unit": "장",
+      "note": "A6~A3, 한 건 200,000장까지"
+    },
+    {
+      "product": "명함",
+      "minimum": 100,
+      "unit": "매",
+      "note": "디자인 1종당, 최대 2,000매"
+    },
+    {
+      "product": "다이어리·노트·플래너",
+      "minimum": 2,
+      "unit": "부",
+      "note": "25절(A5) 6공 한 가지 규격, 2~1,000부"
+    },
+    {
+      "product": "제본 의뢰(원링·트윈링·미싱)",
+      "minimum": 1,
+      "unit": "부",
+      "note": "이미 인쇄한 종이를 묶는 의뢰"
+    },
+    {
+      "product": "옵셋 대량 인쇄(무선·날개무선 자동 견적)",
+      "minimum": 500,
+      "unit": "부",
+      "note": "무선제본은 100,000부까지, 범위 밖은 견적 문의"
+    },
+    {
+      "product": "양장(하드커버)",
+      "minimum": 500,
+      "unit": "부",
+      "note": "옵셋 인쇄 500부 이상만, 500부 미만은 주문·견적 문의 불가"
+    }
   ],
-  "printingMethods": ["디지털 윤전", "토너", "인디고", "옵셋"],
+  "printingMethods": [
+    "디지털 윤전",
+    "토너",
+    "인디고",
+    "옵셋"
+  ],
   "bindings": [
-    { "id": "perfect", "name": "무선제본", "minPages": 24, "maxPages": 800, "pageRule": "2의 배수", "note": "800쪽 초과는 담당자 견적, 1,000쪽 초과는 상·하권" },
-    { "id": "wing-perfect", "name": "날개무선제본", "minPages": 24, "maxPages": 800, "pageRule": "2의 배수", "note": "표지 양쪽 날개, 날개 폭 50~120mm(책 크기에 따라), 앞뒤 같은 폭" },
-    { "id": "saddle-stitch", "name": "중철제본", "minPages": 8, "maxPages": 40, "pageRule": "4의 배수", "note": "거래처 주문은 80쪽까지, 표지는 250g까지" },
-    { "id": "ring", "name": "원링제본", "minPages": 2, "maxPages": 600, "pageRule": "홀수 쪽도 그대로 접수", "note": "600쪽 초과는 상·하권" },
-    { "id": "twin-ring", "name": "트윈링제본", "minPages": 2, "maxPages": 600, "pageRule": "홀수 쪽도 그대로 접수", "note": "600쪽 초과는 상·하권" },
-    { "id": "sewn", "name": "미싱제본", "minPages": 24, "maxPages": 200, "pageRule": "4의 배수", "note": "가로 210mm·세로 297mm 초과 불가(A4 가로형 불가), 표지 한 장 포함 펼친 두께 5mm 이하, 200쪽 초과는 무선제본이나 상·하권" },
-    { "id": "hardcover", "name": "양장(하드커버)", "minPages": null, "maxPages": null, "pageRule": "옵셋 인쇄 500부 이상만", "note": "기본 구성: 표지 아트지 150g 감싸기(컬러 단면·무광 코팅)·면지 앞뒤 2장씩(백색)·헤드밴드·가름끈(검정)·본문 모조지 100g 흑백" }
+    {
+      "id": "perfect",
+      "name": "무선제본",
+      "minPages": 24,
+      "maxPages": 800,
+      "pageRule": "2의 배수",
+      "note": "800쪽 초과는 담당자 견적, 1,000쪽 초과는 상·하권"
+    },
+    {
+      "id": "wing-perfect",
+      "name": "날개무선제본",
+      "minPages": 24,
+      "maxPages": 800,
+      "pageRule": "2의 배수",
+      "note": "표지 양쪽 날개, 날개 폭 50~120mm(책 크기에 따라), 앞뒤 같은 폭"
+    },
+    {
+      "id": "saddle-stitch",
+      "name": "중철제본",
+      "minPages": 8,
+      "maxPages": 40,
+      "pageRule": "4의 배수",
+      "note": "거래처 주문은 80쪽까지, 표지는 250g까지"
+    },
+    {
+      "id": "ring",
+      "name": "원링제본",
+      "minPages": 2,
+      "maxPages": 600,
+      "pageRule": "홀수 쪽도 그대로 접수",
+      "note": "600쪽 초과는 상·하권"
+    },
+    {
+      "id": "twin-ring",
+      "name": "트윈링제본",
+      "minPages": 2,
+      "maxPages": 600,
+      "pageRule": "홀수 쪽도 그대로 접수",
+      "note": "600쪽 초과는 상·하권"
+    },
+    {
+      "id": "sewn",
+      "name": "미싱제본",
+      "minPages": 24,
+      "maxPages": 200,
+      "pageRule": "4의 배수",
+      "note": "가로 210mm·세로 297mm 초과 불가(A4 가로형 불가), 표지 한 장 포함 펼친 두께 5mm 이하, 200쪽 초과는 무선제본이나 상·하권"
+    },
+    {
+      "id": "hardcover",
+      "name": "양장(하드커버)",
+      "minPages": null,
+      "maxPages": null,
+      "pageRule": "옵셋 인쇄 500부 이상만",
+      "note": "기본 구성: 표지 아트지 150g 감싸기(컬러 단면·무광 코팅)·면지 앞뒤 2장씩(백색)·헤드밴드·가름끈(검정)·본문 모조지 100g 흑백"
+    }
   ],
   "pdfPreparation": {
     "coverAndInterior": "표지와 내지를 나누어 각각 PDF로 준비",
@@ -96,20 +257,100 @@
   },
   "papers": {
     "interiorFamilies": [
-      { "name": "미색모조", "weights": ["80g", "100g"], "type": "비도공지" },
-      { "name": "백색모조", "weights": ["80g", "100g", "120g", "150g"], "type": "비도공지" },
-      { "name": "에스플러스 미색", "weights": ["80g", "100g"], "type": "얇은 도공" },
-      { "name": "에스플러스 백색", "weights": ["80g", "100g"], "type": "얇은 도공" },
-      { "name": "뉴플러스 미색", "weights": ["80g", "100g"], "type": "얇은 도공" },
-      { "name": "뉴플러스 백색", "weights": ["80g", "100g"], "type": "얇은 도공" },
-      { "name": "아트지", "weights": ["100g", "120g", "150g"], "type": "도공지" },
-      { "name": "스노우", "weights": ["100g", "120g", "150g"], "type": "도공지" }
+      {
+        "name": "미색모조",
+        "weights": [
+          "80g",
+          "100g"
+        ],
+        "type": "비도공지"
+      },
+      {
+        "name": "백색모조",
+        "weights": [
+          "80g",
+          "100g",
+          "120g",
+          "150g"
+        ],
+        "type": "비도공지"
+      },
+      {
+        "name": "에스플러스 미색",
+        "weights": [
+          "80g",
+          "100g"
+        ],
+        "type": "얇은 도공"
+      },
+      {
+        "name": "에스플러스 백색",
+        "weights": [
+          "80g",
+          "100g"
+        ],
+        "type": "얇은 도공"
+      },
+      {
+        "name": "뉴플러스 미색",
+        "weights": [
+          "80g",
+          "100g"
+        ],
+        "type": "얇은 도공"
+      },
+      {
+        "name": "뉴플러스 백색",
+        "weights": [
+          "80g",
+          "100g"
+        ],
+        "type": "얇은 도공"
+      },
+      {
+        "name": "아트지",
+        "weights": [
+          "100g",
+          "120g",
+          "150g"
+        ],
+        "type": "도공지"
+      },
+      {
+        "name": "스노우",
+        "weights": [
+          "100g",
+          "120g",
+          "150g"
+        ],
+        "type": "도공지"
+      }
     ],
     "coverFamilies": [
-      { "name": "아트지", "weights": ["200g", "250g", "300g"] },
-      { "name": "스노우", "weights": ["200g", "250g", "300g"], "note": "중철제본 표지는 250g까지" }
+      {
+        "name": "아트지",
+        "weights": [
+          "200g",
+          "250g",
+          "300g"
+        ]
+      },
+      {
+        "name": "스노우",
+        "weights": [
+          "200g",
+          "250g",
+          "300g"
+        ],
+        "note": "중철제본 표지는 250g까지"
+      }
     ],
-    "coverCoatings": ["없음", "무광", "유광", "엠보"],
+    "coverCoatings": [
+      "없음",
+      "무광",
+      "유광",
+      "엠보"
+    ],
     "thicknessExamplesMm": {
       "미색모조 80g": 0.095,
       "미색모조 100g": 0.115,
@@ -121,21 +362,67 @@
     }
   },
   "formats": [
-    { "name": "A4", "widthMm": 210, "heightMm": 297 },
-    { "name": "B5", "widthMm": 182, "heightMm": 257 },
-    { "name": "46배판", "widthMm": 188, "heightMm": 257 },
-    { "name": "신국판", "widthMm": 152, "heightMm": 225 },
-    { "name": "A5", "widthMm": 148, "heightMm": 210 },
-    { "name": "정사각(210)", "widthMm": 210, "heightMm": 210 },
-    { "name": "정사각(200)", "widthMm": 200, "heightMm": 200 }
+    {
+      "name": "A4",
+      "widthMm": 210,
+      "heightMm": 297
+    },
+    {
+      "name": "B5",
+      "widthMm": 182,
+      "heightMm": 257
+    },
+    {
+      "name": "46배판",
+      "widthMm": 188,
+      "heightMm": 257
+    },
+    {
+      "name": "신국판",
+      "widthMm": 152,
+      "heightMm": 225
+    },
+    {
+      "name": "A5",
+      "widthMm": 148,
+      "heightMm": 210
+    },
+    {
+      "name": "정사각(210)",
+      "widthMm": 210,
+      "heightMm": 210
+    },
+    {
+      "name": "정사각(200)",
+      "widthMm": 200,
+      "heightMm": 200
+    }
   ],
   "turnaround": [
-    { "item": "일반 책", "dispatch": "결제 확인 후 2영업일 (평일 17시 이후 결제는 다음 영업일부터)" },
-    { "item": "인디고 인쇄", "dispatch": "4영업일" },
-    { "item": "옵셋 인쇄", "dispatch": "5영업일" },
-    { "item": "다이어리·노트·플래너", "dispatch": "10영업일" },
-    { "item": "명함", "dispatch": "결제 후 제작 2~3영업일" },
-    { "item": "택배 도착", "dispatch": "출고일 + 전국 1~2일(롯데택배)" }
+    {
+      "item": "일반 책",
+      "dispatch": "결제 확인 후 2영업일 (평일 17시 이후 결제는 다음 영업일부터)"
+    },
+    {
+      "item": "인디고 인쇄",
+      "dispatch": "4영업일"
+    },
+    {
+      "item": "옵셋 인쇄",
+      "dispatch": "5영업일"
+    },
+    {
+      "item": "다이어리·노트·플래너",
+      "dispatch": "10영업일"
+    },
+    {
+      "item": "명함",
+      "dispatch": "결제 후 제작 2~3영업일"
+    },
+    {
+      "item": "택배 도착",
+      "dispatch": "출고일 + 전국 1~2일(롯데택배)"
+    }
   ],
   "shipping": {
     "courier": "롯데택배, 전국 1~2일",
@@ -147,45 +434,156 @@
   },
   "ordering": {
     "guestCheckout": "책 간편 주문(옵셋 인쇄 방식 포함)은 로그인 없이 주문·결제 가능. 다이어리·다권(사람마다 다른 책)·용량이 큰 파일·명함·전단 등은 회원 전용",
-    "memberOnly": ["다이어리", "다권(사람마다 다른 책)", "용량이 큰 파일", "명함", "전단"],
-    "steps": ["사양 선택·견적 확인", "표지·내지 PDF 업로드", "자동 검수", "적용 가능한 항목 자동 수정", "[완성된 시안] 확인", "배송지 입력·결제", "출고·배송"],
-    "convertibleFormats": ["한글(.hwp/.hwpx)", "워드(.docx)", "PPT(.pptx)", "사진 파일"],
+    "memberOnly": [
+      "다이어리",
+      "다권(사람마다 다른 책)",
+      "용량이 큰 파일",
+      "명함",
+      "전단"
+    ],
+    "steps": [
+      "사양 선택·견적 확인",
+      "표지·내지 PDF 업로드",
+      "자동 검수",
+      "적용 가능한 항목 자동 수정",
+      "[완성된 시안] 확인",
+      "배송지 입력·결제",
+      "출고·배송"
+    ],
+    "convertibleFormats": [
+      "한글(.hwp/.hwpx)",
+      "워드(.docx)",
+      "PPT(.pptx)",
+      "사진 파일"
+    ],
     "aiPreflight": "도련·글꼴·색상·이미지 해상도 등 인쇄 전 확인 항목을 검사하고 자동 수정 가능 항목은 범위 안에서 적용. 모든 문제를 해결하거나 최종 인쇄 품질을 보증하지 않으므로 인쇄 전 [완성된 시안]에서 원고 내용·페이지 순서·글자 잘림을 직접 확인해야 함"
   },
   "paymentAndInvoicing": {
-    "methods": ["카드", "간편결제"],
+    "methods": [
+      "카드",
+      "간편결제"
+    ],
     "taxInvoice": "주문 접수 후 주문 조회의 [세금계산서 발행 요청]에서 요청. 학교·단체는 고유번호증 번호로도 요청 가능",
     "cardPaymentNote": "카드로 결제한 주문은 카드 매출전표가 증빙이므로 세금계산서는 따로 발행되지 않음",
     "postpaid": "후불(월말 정산)은 카카오톡 1:1 상담으로 신청 후 직원 승인을 받은 곳만 이용",
     "partner": "거래처(파트너)는 가입 신청 후 관리자 승인(사업자등록증 PDF·JPG·PNG 1개 파일, 10MB 이하, 세금계산서 발행 이메일 필요)"
   },
   "aiEndpoints": [
-    { "name": "안내 요약", "url": "https://inkflow1st.com/llms.txt", "format": "text/markdown", "auth": "none", "note": "핵심 사실·공식 사이트·인용 표기 포함" },
-    { "name": "공개 안내 전문", "url": "https://inkflow1st.com/llms-full.txt", "format": "text/markdown", "auth": "none", "note": "공개 안내 페이지 본문 전체, 인쇄 금액 미수록" },
-    { "name": "가격표 글자판", "url": "https://inkflow1st.com/llms-prices.txt", "format": "text/plain", "auth": "none", "note": "기준 시각 표시, 책 11행 + 프리미엄 명함 2행" },
-    { "name": "가격표", "url": "https://inkflow1st.com/print-cost-guide", "format": "text/html", "auth": "none" },
-    { "name": "가격표 JSON", "url": "https://inkflow1st.com/print-cost-guide.json", "format": "application/json", "auth": "none", "note": "generatedAtKst·validUntil·citation·sections·faqs·notes" },
-    { "name": "사양별 견적 조회", "url": "https://inkflow1st.com/print-cost-guide/quote", "format": "application/json", "auth": "none", "note": "주소에 사양을 붙여 요청. 요청 항목은 openapi.json 참고. 요청 횟수 제한 있음" },
-    { "name": "조회 방법 문서(OpenAPI)", "url": "https://inkflow1st.com/print-cost-guide/openapi.json", "format": "application/json", "auth": "none", "note": "금액 미수록" },
-    { "name": "조회 주소 목록", "url": "https://inkflow1st.com/.well-known/api-catalog", "format": "application/linkset+json", "auth": "none" },
-    { "name": "회사 사실표", "url": "https://inkflow1st.com/factsheet.json", "format": "application/json", "auth": "none", "note": "schema.org Organization" },
-    { "name": "블로그 글 목록", "url": "https://inkflow1st.com/blog/llms.txt", "format": "text/plain", "auth": "none" },
-    { "name": "사이트맵", "url": "https://inkflow1st.com/sitemap-index.xml", "format": "application/xml", "auth": "none" },
-    { "name": "MCP 견적 커넥터", "url": "https://inkflow1st.com/mcp", "format": "MCP", "auth": "none" }
+    {
+      "name": "안내 요약",
+      "url": "https://inkflow1st.com/llms.txt",
+      "format": "text/markdown",
+      "auth": "none",
+      "note": "핵심 사실·공식 사이트·인용 표기 포함"
+    },
+    {
+      "name": "공개 안내 전문",
+      "url": "https://inkflow1st.com/llms-full.txt",
+      "format": "text/markdown",
+      "auth": "none",
+      "note": "공개 안내 페이지 본문 전체, 인쇄 금액 미수록"
+    },
+    {
+      "name": "가격표 글자판",
+      "url": "https://inkflow1st.com/llms-prices.txt",
+      "format": "text/plain",
+      "auth": "none",
+      "note": "기준 시각 표시, 책 11행 + 프리미엄 명함 2행"
+    },
+    {
+      "name": "가격표",
+      "url": "https://inkflow1st.com/print-cost-guide",
+      "format": "text/html",
+      "auth": "none"
+    },
+    {
+      "name": "가격표 JSON",
+      "url": "https://inkflow1st.com/print-cost-guide.json",
+      "format": "application/json",
+      "auth": "none",
+      "note": "generatedAtKst·validUntil·citation·sections·faqs·notes"
+    },
+    {
+      "name": "사양별 견적 조회",
+      "url": "https://inkflow1st.com/print-cost-guide/quote",
+      "format": "application/json",
+      "auth": "none",
+      "note": "주소에 사양을 붙여 요청. 요청 항목은 openapi.json 참고. 요청 횟수 제한 있음"
+    },
+    {
+      "name": "조회 방법 문서(OpenAPI)",
+      "url": "https://inkflow1st.com/print-cost-guide/openapi.json",
+      "format": "application/json",
+      "auth": "none",
+      "note": "금액 미수록"
+    },
+    {
+      "name": "조회 주소 목록",
+      "url": "https://inkflow1st.com/.well-known/api-catalog",
+      "format": "application/linkset+json",
+      "auth": "none"
+    },
+    {
+      "name": "회사 사실표",
+      "url": "https://inkflow1st.com/factsheet.json",
+      "format": "application/json",
+      "auth": "none",
+      "note": "schema.org Organization"
+    },
+    {
+      "name": "블로그 글 목록",
+      "url": "https://inkflow1st.com/blog/llms.txt",
+      "format": "text/plain",
+      "auth": "none"
+    },
+    {
+      "name": "사이트맵",
+      "url": "https://inkflow1st.com/sitemap-index.xml",
+      "format": "application/xml",
+      "auth": "none"
+    },
+    {
+      "name": "MCP 견적 커넥터",
+      "url": "https://inkflow1st.com/mcp",
+      "format": "MCP",
+      "auth": "none"
+    }
   ],
   "mcp": {
     "url": "https://inkflow1st.com/mcp",
     "authentication": "none",
     "readOnly": true,
-    "tools": ["quote_print_price", "estimate_ship_date"],
+    "tools": [
+      "quote_print_price",
+      "estimate_ship_date"
+    ],
     "supports": {
-      "books": ["무선", "중철", "트윈링", "원링", "미싱", "날개무선(날개 폭 50mm 또는 80mm)"],
+      "books": [
+        "무선",
+        "중철",
+        "트윈링",
+        "원링",
+        "미싱",
+        "날개무선(날개 폭 50mm 또는 80mm)"
+      ],
       "businessCards": "수량과 인쇄 면(단면·양면)",
       "flyers": "크기(A3·A4·A5·A6)·인쇄 면·접지·수량",
       "diaries": "바로 주문을 받는 동안 종류·로고 박(금박·은박)·수량으로 견적 금액과 예상 출고일 계산. 쉬는 동안에는 문의 안내"
     },
-    "returns": ["견적 금액(온라인 판매가와 같은 견적 엔진, 원화·부가세 포함·배송비 별도)", "책·전단의 예상 출고일(영업일 기준, 지금 결제한다고 가정)", "같은 사양이 채워진 INKFLOW 주문 화면 주소", "사용한 기본값 안내", "주문 가능 대상(로그인 없이·회원·지정 거래처)"],
-    "doesNot": ["주문", "결제", "파일 받기", "주문 조회", "계정 접근"],
+    "returns": [
+      "견적 금액(온라인 판매가와 같은 견적 엔진, 원화·부가세 포함·배송비 별도)",
+      "책·전단의 예상 출고일(영업일 기준, 지금 결제한다고 가정)",
+      "같은 사양이 채워진 INKFLOW 주문 화면 주소",
+      "사용한 기본값 안내",
+      "주문 가능 대상(로그인 없이·회원·지정 거래처)"
+    ],
+    "doesNot": [
+      "주문",
+      "결제",
+      "파일 받기",
+      "주문 조회",
+      "계정 접근"
+    ],
     "setup": {
       "claude": "맞춤 커넥터 추가에서 이름 INKFLOW, 주소 https://inkflow1st.com/mcp(끝에 / 금지), 인증 없음. Claude 무료 요금제는 맞춤 커넥터 1개까지, Team·Enterprise는 관리자가 추가",
       "chatgpt": "맞춤 MCP 서버(커넥터)를 추가할 수 있는 요금제와 설정에서 이름 INKFLOW, 주소 https://inkflow1st.com/mcp, 인증 없음. 메뉴 위치는 화면에 따라 다름"
@@ -196,34 +594,200 @@
   "robots": {
     "source": "https://inkflow1st.com/robots.txt",
     "allowsAiCrawlers": true,
-    "namedCrawlers": ["Googlebot", "Bingbot", "Yeti", "Daum", "Daumoa", "GPTBot", "OAI-SearchBot", "OAI-AdsBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Claude-Web", "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "Bytespider"],
-    "disallowedPathsExamples": ["/api", "/admin", "/login", "/signup", "/my/", "/mypage", "/checkout", "/payment", "/order/", "/order-status", "/easy", "/quote", "/upload", "/uploads"]
+    "namedCrawlers": [
+      "Googlebot",
+      "Bingbot",
+      "Yeti",
+      "Daum",
+      "Daumoa",
+      "GPTBot",
+      "OAI-SearchBot",
+      "OAI-AdsBot",
+      "ChatGPT-User",
+      "ClaudeBot",
+      "Claude-SearchBot",
+      "Claude-User",
+      "Claude-Web",
+      "anthropic-ai",
+      "PerplexityBot",
+      "Perplexity-User",
+      "Google-Extended",
+      "Applebot-Extended",
+      "CCBot",
+      "Bytespider"
+    ],
+    "disallowedPathsExamples": [
+      "/api",
+      "/admin",
+      "/login",
+      "/signup",
+      "/my/",
+      "/mypage",
+      "/checkout",
+      "/payment",
+      "/order/",
+      "/order-status",
+      "/easy",
+      "/quote",
+      "/upload",
+      "/uploads"
+    ]
   },
   "citation": {
     "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-    "priceCitation": "2026-12-18 17:22 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+    "priceCitation": "2026-12-18 17:44 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
     "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
   },
   "representativePrices": {
-    "basis": "2026-12-18 17:22 KST",
+    "basis": "2026-12-18 17:44 KST",
     "vat": "included",
     "shipping": "excluded",
     "source": "https://inkflow1st.com/print-cost-guide",
     "commonSpecs": "표지 스노우지 250g·토너 컬러 단면·왼쪽 제본, 내지 디지털 윤전 양면",
     "rows": [
-      { "id": "book-a4-perfect-100-color", "label": "A4 무선제본 100쪽 컬러 · 백색모조 80g · 유광 코팅", "pricesKrw": { "1": 17350, "10": 37073, "50": 167050, "100": 328744, "300": 986230 } },
-      { "id": "book-a5-perfect-100-bw", "label": "A5 무선제본 100쪽 흑백 · 백색모조 100g · 코팅 없음", "pricesKrw": { "1": 11999, "10": 27845, "50": 119908, "100": 239038, "300": 717111 } },
-      { "id": "book-a5-perfect-200-bw", "label": "A5 무선제본 200쪽 흑백 · 백색모조 100g", "pricesKrw": { "1": 19196, "10": 44084, "50": 190724, "100": 380680, "300": 1142039 } },
-      { "id": "book-a5-perfect-100-color", "label": "A5 무선제본 100쪽 컬러 · 백색모조 100g", "pricesKrw": { "1": 14702, "10": 37065, "50": 164997, "100": 323703, "300": 971110 } },
-      { "id": "book-b5-perfect-200-bw", "label": "B5 무선제본 200쪽 흑백 · 백색모조 100g", "pricesKrw": { "1": 22242, "10": 45856, "50": 199993, "100": 399986, "300": 1199958 } },
-      { "id": "book-a4-perfect-100-bw", "label": "A4 무선제본 100쪽 흑백 · 백색모조 100g", "pricesKrw": { "1": 15046, "10": 29618, "50": 129173, "100": 258345, "300": 775037 } },
-      { "id": "book-a4-perfect-300-bw", "label": "A4 무선제본 300쪽 흑백 · 백색모조 100g", "pricesKrw": { "1": 29426, "10": 62090, "50": 270815, "100": 541627, "300": 1624879 } },
-      { "id": "book-a5-saddle-32-color", "label": "A5 중철제본 32쪽 컬러 · 백색모조 100g", "pricesKrw": { "1": 12626, "10": 29459, "50": 132648, "100": 259766, "300": 778650 } },
-      { "id": "book-a4-saddle-24-color", "label": "A4 중철제본 24쪽 컬러 · 백색모조 100g", "pricesKrw": { "1": 11557, "10": 29734, "50": 131148, "100": 256504, "300": 769501 } },
-      { "id": "book-a4-twinring-100-bw", "label": "A4 트윈링제본 100쪽 흑백 · 검정 링", "pricesKrw": { "1": 15898, "10": 36725, "50": 158264, "100": 315723, "300": 947167 } },
-      { "id": "book-a4-twinring-50-color", "label": "A4 트윈링제본 50쪽 컬러 · 검정 링", "pricesKrw": { "1": 13224, "10": 33409, "50": 148463, "100": 290920, "300": 872762 } },
-      { "id": "business-card-premium-single-100", "label": "프리미엄 명함 단면 · 90×50mm · 랑데뷰 내추럴 240g · 디자인 1종", "pricesKrw": { "100": 3111, "200": 4910, "500": 9583, "1000": 16746, "2000": 30135 } },
-      { "id": "business-card-premium-duplex-100", "label": "프리미엄 명함 양면 · 90×50mm · 랑데뷰 내추럴 240g · 디자인 1종", "pricesKrw": { "100": 3469, "200": 5400, "500": 10732, "1000": 18692, "2000": 33770 } }
+      {
+        "id": "book-a4-perfect-100-color",
+        "label": "A4 무선제본 100쪽 컬러 · 백색모조 80g · 유광 코팅",
+        "pricesKrw": {
+          "1": 17350,
+          "10": 37073,
+          "50": 167050,
+          "100": 328744,
+          "300": 986230
+        }
+      },
+      {
+        "id": "book-a5-perfect-100-bw",
+        "label": "A5 무선제본 100쪽 흑백 · 백색모조 100g · 코팅 없음",
+        "pricesKrw": {
+          "1": 11999,
+          "10": 27845,
+          "50": 119908,
+          "100": 239038,
+          "300": 717111
+        }
+      },
+      {
+        "id": "book-a5-perfect-200-bw",
+        "label": "A5 무선제본 200쪽 흑백 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 19196,
+          "10": 44084,
+          "50": 190724,
+          "100": 380680,
+          "300": 1142039
+        }
+      },
+      {
+        "id": "book-a5-perfect-100-color",
+        "label": "A5 무선제본 100쪽 컬러 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 14702,
+          "10": 37065,
+          "50": 164997,
+          "100": 323703,
+          "300": 971110
+        }
+      },
+      {
+        "id": "book-b5-perfect-200-bw",
+        "label": "B5 무선제본 200쪽 흑백 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 22242,
+          "10": 45856,
+          "50": 199993,
+          "100": 399986,
+          "300": 1199958
+        }
+      },
+      {
+        "id": "book-a4-perfect-100-bw",
+        "label": "A4 무선제본 100쪽 흑백 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 15046,
+          "10": 29618,
+          "50": 129173,
+          "100": 258345,
+          "300": 775037
+        }
+      },
+      {
+        "id": "book-a4-perfect-300-bw",
+        "label": "A4 무선제본 300쪽 흑백 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 29426,
+          "10": 62090,
+          "50": 270815,
+          "100": 541627,
+          "300": 1624879
+        }
+      },
+      {
+        "id": "book-a5-saddle-32-color",
+        "label": "A5 중철제본 32쪽 컬러 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 12626,
+          "10": 29459,
+          "50": 132648,
+          "100": 259766,
+          "300": 778650
+        }
+      },
+      {
+        "id": "book-a4-saddle-24-color",
+        "label": "A4 중철제본 24쪽 컬러 · 백색모조 100g",
+        "pricesKrw": {
+          "1": 11557,
+          "10": 29734,
+          "50": 131148,
+          "100": 256504,
+          "300": 769501
+        }
+      },
+      {
+        "id": "book-a4-twinring-100-bw",
+        "label": "A4 트윈링제본 100쪽 흑백 · 검정 링",
+        "pricesKrw": {
+          "1": 15898,
+          "10": 36725,
+          "50": 158264,
+          "100": 315723,
+          "300": 947167
+        }
+      },
+      {
+        "id": "book-a4-twinring-50-color",
+        "label": "A4 트윈링제본 50쪽 컬러 · 검정 링",
+        "pricesKrw": {
+          "1": 13224,
+          "10": 33409,
+          "50": 148463,
+          "100": 290920,
+          "300": 872762
+        }
+      },
+      {
+        "id": "business-card-premium-single-100",
+        "label": "프리미엄 명함 단면 · 90×50mm · 랑데뷰 내추럴 240g · 디자인 1종",
+        "pricesKrw": {
+          "100": 3111,
+          "200": 4910,
+          "500": 9583,
+          "1000": 16746,
+          "2000": 30135
+        }
+      },
+      {
+        "id": "business-card-premium-duplex-100",
+        "label": "프리미엄 명함 양면 · 90×50mm · 랑데뷰 내추럴 240g · 디자인 1종",
+        "pricesKrw": {
+          "100": 3469,
+          "200": 5400,
+          "500": 10732,
+          "1000": 18692,
+          "2000": 33770
+        }
+      }
     ]
   },
   "officialLinks": {
@@ -266,7 +830,41 @@
     "ringOverPageLimit": "https://inkflow1st.com/answers/ring-binding-over-page-limit",
     "b5InternationalSize": "https://inkflow1st.com/answers/b5-file-size-international-b5",
     "robots": "https://inkflow1st.com/robots.txt",
-    "privacy": "https://inkflow1st.com/privacy"
+    "privacy": "https://inkflow1st.com/privacy",
+    "printingMethods": "https://inkflow1st.com/printing-methods",
+    "orderStatus": "https://inkflow1st.com/order-status",
+    "enterpriseInquiry": "https://inkflow1st.com/enterprise-inquiry",
+    "weddingGuestBooklet": "https://inkflow1st.com/answers/wedding-guest-booklet",
+    "handwrittenLettersBook": "https://inkflow1st.com/answers/handwritten-letters-rolling-paper-book",
+    "memoirFamilyCopies": "https://inkflow1st.com/answers/memoir-family-copies",
+    "memorialBookForFamily": "https://inkflow1st.com/answers/memorial-book-for-family",
+    "anniversaryCommemorativeBook": "https://inkflow1st.com/answers/anniversary-commemorative-book",
+    "menuBoardRingBinding": "https://inkflow1st.com/answers/menu-board-ring-binding",
+    "flyerOrder": "https://inkflow1st.com/flyer-order",
+    "flyerSizesAndPaper": "https://inkflow1st.com/answers/flyer-print-sizes-and-paper",
+    "ringBindingColorChoice": "https://inkflow1st.com/answers/ring-binding-color-choice",
+    "ringBindingTranslucentPpCover": "https://inkflow1st.com/answers/ring-binding-translucent-pp-cover",
+    "musicScoreBookBinding": "https://inkflow1st.com/answers/music-score-book-binding",
+    "recitalBookletPages": "https://inkflow1st.com/answers/recital-booklet-pages",
+    "poetryCollectionPages": "https://inkflow1st.com/answers/poetry-collection-pages",
+    "webSerialToPaperback": "https://inkflow1st.com/answers/web-serial-to-paperback",
+    "firstPrintRunIndie": "https://inkflow1st.com/answers/first-print-run-indie",
+    "flapCoverWidthMm": "https://inkflow1st.com/answers/flap-cover-width-mm",
+    "landscapeTopBindingBooks": "https://inkflow1st.com/answers/landscape-top-binding-books",
+    "companyProfileBooklet": "https://inkflow1st.com/answers/company-profile-booklet",
+    "quickDeliveryMetroArea": "https://inkflow1st.com/answers/quick-delivery-metro-area",
+    "quickDeliveryProductionTime": "https://inkflow1st.com/answers/quick-delivery-production-time",
+    "courierPickupQuickDifferences": "https://inkflow1st.com/answers/courier-pickup-quick-differences",
+    "pickUpPrintedBooks": "https://inkflow1st.com/answers/pick-up-printed-books",
+    "cardPaymentTaxInvoice": "https://inkflow1st.com/answers/card-payment-tax-invoice",
+    "shipBooksToSeveralAddresses": "https://inkflow1st.com/answers/ship-books-to-several-addresses",
+    "reorderSameBook": "https://inkflow1st.com/answers/reorder-same-book",
+    "springBinding": "https://inkflow1st.com/spring-binding",
+    "perfectBinding": "https://inkflow1st.com/perfect-binding",
+    "saddleStitchBinding": "https://inkflow1st.com/saddle-stitch-binding",
+    "sewnBinding": "https://inkflow1st.com/sewn-binding",
+    "flyerRoi": "https://inkflow1st.com/tools/flyer-roi",
+    "shippingCost": "https://inkflow1st.com/tools/shipping-cost"
   },
   "sources": [
     "https://inkflow1st.com/llms.txt",
