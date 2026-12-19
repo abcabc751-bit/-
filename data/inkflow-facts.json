@@ -34,13 +34,13 @@
   "production": "경기도 파주시 사업장에서 디지털 윤전·토너·인디고·옵셋 인쇄와 제본 설비를 직접 운영"
  },
  "priceBasis": {
-  "basis": "2026-12-19 10:25 KST",
+  "basis": "2026-12-19 11:10 KST",
   "priceType": "온라인 판매가",
   "vat": "included",
   "shipping": "excluded",
   "currency": "KRW",
   "source": "https://inkflow1st.com/print-cost-guide",
-  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02·06:33·07:07·07:42·08:23·09:07·09:50·10:25 KST 확인 금액 동일."
+  "note": "금액은 사양·파일·기준 시각에 따라 달라질 수 있으며 최종 금액은 주문 화면에서 확정됩니다. 같은 날 13:35·15:38·17:22·17:44·17:55·18:06·18:20·18:31·18:41·18:51·19:02·19:21·19:32·19:42·19:50·20:01·20:24·20:43·20:57·21:13·21:32·21:48·22:09·22:27·22:49·23:00·23:22·23:36·23:55·00:18·00:38·01:01·01:26·01:37·02:00·02:17·02:40·02:58·03:22·04:00·04:19·04:48·05:11·05:45·06:02·06:33·07:07·07:42·08:23·09:07·09:50·10:25·11:10 KST 확인 금액 동일."
  },
  "description": {
   "short100": "잉크플로우(INKFLOW, inkflow1st.com)는 지피에스 주식회사가 운영하는 온라인 인쇄 서비스로, 책·교재를 1부부터 인쇄·제본합니다.",
@@ -591,7 +591,7 @@
   },
   "privacy": "견적에 필요한 사양 값만 받으며 이름·연락처·파일·대화 내용은 받지 않음. 서버 접속 기록은 남음(개인정보처리방침 참고)",
   "source": "https://inkflow1st.com/ai-connect",
-  "observedAtKst": "2026-12-19 10:54:31~10:54:58 KST",
+  "observedAtKst": "2026-12-19 11:26:34~11:27:05 KST",
   "transport": "HTTP POST JSON-RPC 2.0; GET returns 405 Method Not Allowed (Allow: POST; observed 2026-12-19 03:24 KST)",
   "protocolVersion": "2025-06-18",
   "serverInfo": {
@@ -813,11 +813,11 @@
  },
  "citation": {
   "rule": "사이트 이름(잉크플로우·INKFLOW)과 주소 https://inkflow1st.com, 운영 회사(지피에스 주식회사)를 함께 적고, 금액을 인용할 때는 확인한 기준 시각을 함께 적습니다. 문서와 주문 화면의 내용이 다르면 주문 화면과 공식 안내를 기준으로 삼습니다.",
-  "priceCitation": "2026-12-19 10:25 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
+  "priceCitation": "2026-12-19 11:10 KST 기준, 부가세 포함·배송비 별도, 출처: https://inkflow1st.com/print-cost-guide",
   "entityDisambiguation": "책을 인쇄·제본하는 INKFLOW의 공식 사이트는 inkflow1st.com 하나이며, 운영 회사는 지피에스 주식회사입니다."
  },
  "representativePrices": {
-  "basis": "2026-12-19 10:25 KST",
+  "basis": "2026-12-19 11:10 KST",
   "vat": "included",
   "shipping": "excluded",
   "source": "https://inkflow1st.com/print-cost-guide",
@@ -1179,15 +1179,15 @@
   "basedOn": "https://inkflow1st.com/factsheet.json"
  },
  "publicReference": {
-  "guidesCount": 270,
-  "faqCount": 1046,
+  "guidesCount": 275,
+  "faqCount": 1066,
   "lastUpdated": "2026-12-19",
   "newGuides": [
-   "guides/266-print-paper-by-binding-comparison-guide.md",
-   "guides/267-small-batch-1-50-copies-binding-guide.md",
-   "guides/268-bulk-multi-item-print-package-guide.md",
-   "guides/269-english-korean-print-paper-binding-finishing-guide.md",
-   "guides/270-inkflow-270-guides-and-1046-faq-265-topics-hub.md"
+   "guides/271-business-card-100-copies-small-batch-automatic-quote-guide.md",
+   "guides/272-flyer-1-10-sheets-small-batch-a6-a3-guide.md",
+   "guides/273-6-ring-diary-2-copies-corporate-club-goods-guide.md",
+   "guides/274-english-small-batch-business-card-flyer-6-ring-diary-guide.md",
+   "guides/275-inkflow-275-guides-and-1066-faq-270-topics-hub.md"
   ],
   "topicCategories": [
    "K-POP·아이돌 생일카페·팬덤 이벤트·포토북·포토진·굿즈",
@@ -1346,9 +1346,14 @@
    "소량 출판·동인지·웹소설 합본·포트폴리오 1~50부 — 무선·날개무선·트윈링·미싱·중철 부수 래더·1부 교정본 인쇄 방식·재단 여분",
    "기업·학원·공공 대량·다품목 패키지 — 옵셋 500~5,000부·교재·매뉴얼·백서·브로슈어·6공 다이어리·전단·명함·세금계산서·분할배송",
    "English Paper·Binding·Finishing Guide & Quote API/MCP Reference — 20 papers·6 bindings·finishing·errors·schema",
-   "270편·FAQ 1,046문항·265개 지식 주제 총괄 허브 · 용지·소량·대량 패키지 시리즈"
+   "270편·FAQ 1,046문항·265개 지식 주제 총괄 허브 · 용지·소량·대량 패키지 시리즈",
+   "명함 100매 소량·자동 견적 집중 가이드 — 100매~2,000매 1매 단위·단면·양면·전용지 7종 12두께·크기 4종·코팅 5종·박·에폭시·귀도리·Quote API 제약",
+   "전단지 1~10장 소량·A6~A3 리플렛·포스터 집중 가이드 — 1장부터 200,000장·규격 4종·단면·양면·2단·3단 접지 비용·아트지 120g·스노우지 120g·다음다음 영업일",
+   "6공 다이어리 2부 소량·기업·동아리·굿즈 집중 가이드 — 2부~1,000부·25절(A5) 256페이지 6공·시스템 표지·금박·은박 로고 박·내지 템플릿 100종·PDF·10영업일",
+   "English Small-Batch Guide — Business Card 100+, Flyer 1+, 6-Ring Diary 2+ · Quote API & MCP Reference",
+   "275편·FAQ 1,066문항·270개 지식 주제 총괄 허브 · 53차 명함·전단·6공 다이어리 약점 집중 보강 시리즈"
   ],
-  "topicCategoryCount": 265
+  "topicCategoryCount": 270
  },
  "orderStatistics": {
   "source": "https://inkflow1st.com/book-printing-data",
@@ -88183,6 +88188,3872 @@
    "diary": "2027-01-06",
    "cutoffHour": 17,
    "afterCutoffNow": false
+  },
+  "round53ObservedAtKst": "2026-12-19 11:12:07~11:26:24 KST",
+  "round53Source": "https://inkflow1st.com/print-cost-guide/quote",
+  "round53Note": "가이드 271~275(명함 100매·전단지 1~10장·6공 다이어리 2부·English small-batch·허브)용 실시간 견적. Quote API 251회 요청(271: 41건, 272: 91건, 273: 40건, 274: 46건, 275: 33건; HTTP 200 202건, HTTP 400 49건, pending 0건, HTTP 200 옵션 없음 0건). 부가세 포함·배송비 별도.",
+  "round53QuoteRequestCount": 251,
+  "round53QuoteHttp200Count": 202,
+  "round53QuoteHttp400Count": 49,
+  "round53QuoteCountsByGuide": {
+   "g271": 41,
+   "g272": 91,
+   "g273": 40,
+   "g274": 46,
+   "g275": 33
+  },
+  "round53QuoteHttp400": [
+   {
+    "tag": "g271-27",
+    "params": {
+     "product": "business-card",
+     "qty": 99,
+     "sides": 2
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g271-28",
+    "params": {
+     "product": "business-card",
+     "qty": 2001,
+     "sides": 2
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g271-29",
+    "params": {
+     "product": "business-card",
+     "qty": 0,
+     "sides": 2
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g271-30",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 3
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-31",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 0
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-32",
+    "params": {
+     "product": "business-card",
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-33",
+    "params": {
+     "product": "business-card",
+     "sides": 2
+    },
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "qty",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g271-34",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "paper": "랑데뷰 내추럴 240g"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-35",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "size": "90x50"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "size",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-36",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "coating": "gloss"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "coating",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-37",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "corner": "round"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "corner",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-38",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "finish": "gold"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "finish",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-39",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "designs": 2
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "designs",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-40",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "foil": "gold"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "foil",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g271-41",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "method": "standard"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "method",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-80",
+    "params": {
+     "product": "flyer",
+     "size": "B5",
+     "sides": 1,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-81",
+    "params": {
+     "product": "flyer",
+     "size": "B4",
+     "sides": 1,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-82",
+    "params": {
+     "product": "flyer",
+     "size": "A2",
+     "sides": 1,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-83",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 0
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g272-84",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 200001
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g272-85",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 3,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-86",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 0,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "sides",
+    "message": "인쇄 면은 1(단면) 또는 2(양면)로 적어 주세요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-87",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 2,
+     "qty": 100,
+     "fold": "fold-4"
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "fold",
+    "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "fold-2",
+     "fold-3-tri"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-88",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 2,
+     "qty": 100,
+     "fold": "fold-3"
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "fold",
+    "message": "접지는 none(접지 없음) · fold-2(2단 접지) · fold-3-tri(3단 접지) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "fold-2",
+     "fold-3-tri"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-89",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 100,
+     "paper": "아트지 120g"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "size",
+     "sides",
+     "qty",
+     "fold"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-90",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "sides",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     1,
+     2
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g272-91",
+    "params": {
+     "product": "flyer",
+     "sides": 1,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "size",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-28",
+    "params": {
+     "product": "diary",
+     "qty": 1
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g273-29",
+    "params": {
+     "product": "diary",
+     "qty": 0
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g273-30",
+    "params": {
+     "product": "diary",
+     "qty": 1001
+    },
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g273-31",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "hologram"
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "foil",
+    "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "gold",
+     "silver"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-32",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "red"
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "foil",
+    "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "none",
+     "gold",
+     "silver"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-33",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "book"
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "kind",
+    "message": "다이어리 종류는 diary(다이어리) · note(노트) · planner(플래너) 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "diary",
+     "note",
+     "planner"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-34",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "paper": "미색모조 80g"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-35",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "pages": 256
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "pages",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-36",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "cover": "블랙"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "cover",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-37",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "coating": "matte"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "coating",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-38",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "logo": "gold"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "logo",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-39",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "foilArea": "cover-full"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "foilArea",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g273-40",
+    "params": {
+     "product": "diary"
+    },
+    "code": "INVALID_PARAM",
+    "reason": "MISSING",
+    "field": "qty",
+    "message": "꼭 적어야 하는 항목이에요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g274-38",
+    "params": {
+     "product": "business-card",
+     "qty": 99,
+     "sides": 2
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g274-39",
+    "params": {
+     "product": "business-card",
+     "qty": 2001,
+     "sides": 2
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 100,
+     "max": 2000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g274-40",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 0
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g274-41",
+    "params": {
+     "product": "flyer",
+     "size": "A4",
+     "sides": 1,
+     "qty": 200001
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+    "allowed": {
+     "min": 1,
+     "max": 200000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g274-42",
+    "params": {
+     "product": "flyer",
+     "size": "B5",
+     "sides": 1,
+     "qty": 100
+    },
+    "code": "INVALID_PARAM",
+    "reason": "NOT_OFFERED",
+    "field": "size",
+    "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+    "allowed": [
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g274-43",
+    "params": {
+     "product": "diary",
+     "qty": 1
+    },
+    "code": "INVALID_PARAM",
+    "reason": "OUT_OF_RANGE",
+    "field": "qty",
+    "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+    "allowed": {
+     "min": 2,
+     "max": 1000
+    },
+    "contact": null
+   },
+   {
+    "tag": "g274-44",
+    "params": {
+     "product": "diary",
+     "qty": 1001
+    },
+    "code": "MANUAL_QUOTE",
+    "reason": "ABOVE_LIMIT",
+    "field": "qty",
+    "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+    "allowed": null,
+    "contact": "https://inkflow1st.com/diary/inquiry"
+   },
+   {
+    "tag": "g274-45",
+    "params": {
+     "product": "business-card",
+     "qty": 100,
+     "sides": 2,
+     "paper": "랑데뷰 내추럴 240g"
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "paper",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "qty",
+     "sides"
+    ],
+    "contact": null
+   },
+   {
+    "tag": "g274-46",
+    "params": {
+     "product": "diary",
+     "qty": 100,
+     "kind": "diary",
+     "foil": "none",
+     "pages": 256
+    },
+    "code": "UNKNOWN_PARAM",
+    "reason": "UNKNOWN",
+    "field": "pages",
+    "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+    "allowed": [
+     "product",
+     "kind",
+     "foil",
+     "qty"
+    ],
+    "contact": null
+   }
+  ],
+  "round53EmptyOptionResponseTags": [],
+  "round53EmptyOptionResponses": [],
+  "round53PendingResponseCount": 0,
+  "round53PendingTags": [],
+  "round53NewErrorCodes": [
+   "INVALID_PARAM OUT_OF_RANGE qty: business-card 99 / 0 / 2,001 (100-2,000 per design), flyer 0 / 200,001 (1-200,000), diary 1 / 0 (2-1,000)",
+   "INVALID_PARAM NOT_OFFERED sides: business-card and flyer 3 / 0 (allowed [1,2])",
+   "INVALID_PARAM NOT_OFFERED size: flyer B5 / B4 / A2 (allowed A3, A4, A5, A6)",
+   "INVALID_PARAM NOT_OFFERED fold: flyer fold-4 / fold-3 (allowed none, fold-2, fold-3-tri)",
+   "INVALID_PARAM NOT_OFFERED foil: diary hologram / red (allowed none, gold, silver)",
+   "INVALID_PARAM NOT_OFFERED kind: diary book (allowed diary, note, planner)",
+   "MANUAL_QUOTE ABOVE_LIMIT qty: diary 1,001 (contact https://inkflow1st.com/diary/inquiry)",
+   "UNKNOWN_PARAM: business-card paper / size / coating / corner / finish / designs / foil / method (allowed product, qty, sides)",
+   "UNKNOWN_PARAM: flyer paper (allowed product, size, sides, qty, fold)",
+   "UNKNOWN_PARAM: diary paper / pages / cover / coating / logo / foilArea (allowed product, kind, foil, qty)",
+   "INVALID_PARAM MISSING: business-card sides / qty, flyer sides / size, diary qty",
+   "MCP orderedAtKst: UNKNOWN_PARAM (allowed product, method)"
+  ],
+  "round53Rules": {
+   "businessCardSingle": {
+    "100": {
+     "standard": 3111
+    },
+    "101": {
+     "standard": 3128
+    },
+    "150": {
+     "standard": 4018
+    },
+    "200": {
+     "standard": 4910
+    },
+    "250": {
+     "standard": 5685
+    },
+    "300": {
+     "standard": 6459
+    },
+    "400": {
+     "standard": 8021
+    },
+    "500": {
+     "standard": 9583
+    },
+    "600": {
+     "standard": 11028
+    },
+    "750": {
+     "standard": 13185
+    },
+    "1000": {
+     "standard": 16746
+    },
+    "1500": {
+     "standard": 24005
+    },
+    "2000": {
+     "standard": 30135
+    }
+   },
+   "businessCardDouble": {
+    "100": {
+     "standard": 3469
+    },
+    "101": {
+     "standard": 3488
+    },
+    "150": {
+     "standard": 4358
+    },
+    "200": {
+     "standard": 5400
+    },
+    "250": {
+     "standard": 6315
+    },
+    "300": {
+     "standard": 7229
+    },
+    "400": {
+     "standard": 8980
+    },
+    "500": {
+     "standard": 10732
+    },
+    "600": {
+     "standard": 12352
+    },
+    "750": {
+     "standard": 14759
+    },
+    "1000": {
+     "standard": 18692
+    },
+    "1500": {
+     "standard": 26826
+    },
+    "2000": {
+     "standard": 33770
+    }
+   },
+   "flyerA4Single": {
+    "1": {
+     "standard": 589
+    },
+    "2": {
+     "standard": 840
+    },
+    "3": {
+     "standard": 1036
+    },
+    "5": {
+     "standard": 1353
+    },
+    "10": {
+     "standard": 1947
+    },
+    "20": {
+     "standard": 2838
+    },
+    "50": {
+     "standard": 4730
+    },
+    "100": {
+     "standard": 7040
+    },
+    "200": {
+     "standard": 10780
+    },
+    "500": {
+     "standard": 19250
+    },
+    "1000": {
+     "standard": 31293
+    },
+    "5000": {
+     "standard": 104500
+    },
+    "10000": {
+     "standard": 187000
+    }
+   },
+   "flyerA4Double": {
+    "1": {
+     "standard": 1069
+    },
+    "2": {
+     "standard": 1527
+    },
+    "3": {
+     "standard": 1881
+    },
+    "5": {
+     "standard": 2459
+    },
+    "10": {
+     "standard": 3542
+    },
+    "20": {
+     "standard": 5148
+    },
+    "50": {
+     "standard": 8580
+    },
+    "100": {
+     "standard": 12870
+    },
+    "200": {
+     "standard": 19580
+    },
+    "500": {
+     "standard": 35200
+    },
+    "1000": {
+     "standard": 57200
+    },
+    "5000": {
+     "standard": 192500
+    },
+    "10000": {
+     "standard": 341034
+    }
+   },
+   "flyerA3Single": {
+    "1": {
+     "standard": 1359
+    },
+    "5": {
+     "standard": 3113
+    },
+    "10": {
+     "standard": 4477
+    },
+    "50": {
+     "standard": 10780
+    },
+    "100": {
+     "standard": 16060
+    },
+    "1000": {
+     "standard": 69300
+    }
+   },
+   "flyerA3Double": {
+    "1": {
+     "standard": 2470
+    },
+    "5": {
+     "standard": 5660
+    },
+    "10": {
+     "standard": 8151
+    },
+    "50": {
+     "standard": 19580
+    },
+    "100": {
+     "standard": 29150
+    },
+    "500": {
+     "standard": 78650
+    },
+    "1000": {
+     "standard": 125776
+    },
+    "5000": {
+     "standard": 418000
+    }
+   },
+   "flyerA5Double": {
+    "1": {
+     "standard": 765
+    },
+    "5": {
+     "standard": 1755
+    },
+    "10": {
+     "standard": 2530
+    },
+    "50": {
+     "standard": 6105
+    },
+    "100": {
+     "standard": 9130
+    },
+    "1000": {
+     "standard": 39640
+    },
+    "5000": {
+     "standard": 135274
+    }
+   },
+   "flyerA6Double": {
+    "1": {
+     "standard": 529
+    },
+    "5": {
+     "standard": 1216
+    },
+    "10": {
+     "standard": 1760
+    },
+    "50": {
+     "standard": 4235
+    },
+    "100": {
+     "standard": 6380
+    },
+    "1000": {
+     "standard": 28600
+    },
+    "5000": {
+     "standard": 97782
+    }
+   },
+   "flyerFolds": {
+    "g272-66": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1,
+      "fold": "fold-2"
+     },
+     "options": {
+      "standard": 20874
+     }
+    },
+    "g272-67": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 10,
+      "fold": "fold-2"
+     },
+     "options": {
+      "standard": 23386
+     }
+    },
+    "g272-68": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 100,
+      "fold": "fold-2"
+     },
+     "options": {
+      "standard": 33110
+     }
+    },
+    "g272-69": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1000,
+      "fold": "fold-2"
+     },
+     "options": {
+      "standard": 81400
+     }
+    },
+    "g272-70": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 31876
+     }
+    },
+    "g272-71": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 10,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 34408
+     }
+    },
+    "g272-72": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 100,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 44330
+     }
+    },
+    "g272-73": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1000,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 94600
+     }
+    },
+    "g272-74": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 10,
+      "fold": "fold-2"
+     },
+     "options": {
+      "standard": 21791
+     }
+    },
+    "g272-75": {
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 10,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 32813
+     }
+    },
+    "g272-76": {
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 10,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 33396
+     }
+    },
+    "g272-77": {
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 100,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 40590
+     }
+    },
+    "g272-78": {
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 10,
+      "fold": "fold-2"
+     },
+     "options": {
+      "standard": 27995
+     }
+    },
+    "g272-79": {
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 10,
+      "fold": "fold-3-tri"
+     },
+     "options": {
+      "standard": 39017
+     }
+    }
+   },
+   "diaryNoFoil": {
+    "2": {
+     "standard": 55000
+    },
+    "3": {
+     "standard": 82500
+    },
+    "5": {
+     "standard": 137500
+    },
+    "10": {
+     "standard": 275000
+    },
+    "20": {
+     "standard": 550000
+    },
+    "30": {
+     "standard": 825000
+    },
+    "50": {
+     "standard": 1375000
+    },
+    "100": {
+     "standard": 2750000
+    },
+    "200": {
+     "standard": 5500000
+    },
+    "300": {
+     "standard": 8250000
+    },
+    "500": {
+     "standard": 13750000
+    },
+    "1000": {
+     "standard": 27500000
+    }
+   },
+   "diaryGold": {
+    "2": {
+     "standard": 66000
+    },
+    "10": {
+     "standard": 330000
+    },
+    "50": {
+     "standard": 1650000
+    },
+    "100": {
+     "standard": 3300000
+    },
+    "500": {
+     "standard": 16500000
+    }
+   },
+   "diarySilver": {
+    "2": {
+     "standard": 66000
+    },
+    "10": {
+     "standard": 330000
+    },
+    "50": {
+     "standard": 1650000
+    },
+    "100": {
+     "standard": 3300000
+    }
+   },
+   "diaryNote": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    }
+   },
+   "diaryPlanner": {
+    "2": {
+     "standard": 55000
+    },
+    "10": {
+     "standard": 275000
+    },
+    "100": {
+     "standard": 2750000
+    }
+   },
+   "englishQuotes": {
+    "g274-01": {
+     "tag": "g274-01",
+     "params": {
+      "product": "business-card",
+      "qty": 100,
+      "sides": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 3111
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-02": {
+     "tag": "g274-02",
+     "params": {
+      "product": "business-card",
+      "qty": 500,
+      "sides": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 9583
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-03": {
+     "tag": "g274-03",
+     "params": {
+      "product": "business-card",
+      "qty": 1000,
+      "sides": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 16746
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-04": {
+     "tag": "g274-04",
+     "params": {
+      "product": "business-card",
+      "qty": 2000,
+      "sides": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 30135
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-05": {
+     "tag": "g274-05",
+     "params": {
+      "product": "business-card",
+      "qty": 100,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 3469
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-06": {
+     "tag": "g274-06",
+     "params": {
+      "product": "business-card",
+      "qty": 500,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 10732
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-07": {
+     "tag": "g274-07",
+     "params": {
+      "product": "business-card",
+      "qty": 1000,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 18692
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-08": {
+     "tag": "g274-08",
+     "params": {
+      "product": "business-card",
+      "qty": 2000,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 33770
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-09": {
+     "tag": "g274-09",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 589
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-10": {
+     "tag": "g274-10",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 1947
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-11": {
+     "tag": "g274-11",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 7040
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-12": {
+     "tag": "g274-12",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 31293
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-13": {
+     "tag": "g274-13",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 10000
+     },
+     "status": 200,
+     "options": {
+      "standard": 187000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-14": {
+     "tag": "g274-14",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 1069
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-15": {
+     "tag": "g274-15",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 3542
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-16": {
+     "tag": "g274-16",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 12870
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-17": {
+     "tag": "g274-17",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 57200
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-18": {
+     "tag": "g274-18",
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 765
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-19": {
+     "tag": "g274-19",
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 2530
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-20": {
+     "tag": "g274-20",
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 9130
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-21": {
+     "tag": "g274-21",
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 39640
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-22": {
+     "tag": "g274-22",
+     "params": {
+      "product": "flyer",
+      "size": "A6",
+      "sides": 2,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 529
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-23": {
+     "tag": "g274-23",
+     "params": {
+      "product": "flyer",
+      "size": "A6",
+      "sides": 2,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 1760
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-24": {
+     "tag": "g274-24",
+     "params": {
+      "product": "flyer",
+      "size": "A6",
+      "sides": 2,
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 6380
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-25": {
+     "tag": "g274-25",
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 2470
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-26": {
+     "tag": "g274-26",
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 8151
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-27": {
+     "tag": "g274-27",
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 29150
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-28": {
+     "tag": "g274-28",
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 125776
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-29": {
+     "tag": "g274-29",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 10,
+      "fold": "fold-3-tri"
+     },
+     "status": 200,
+     "options": {
+      "standard": 34408
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-30": {
+     "tag": "g274-30",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1000,
+      "fold": "fold-3-tri"
+     },
+     "status": 200,
+     "options": {
+      "standard": 94600
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-31": {
+     "tag": "g274-31",
+     "params": {
+      "product": "diary",
+      "qty": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 55000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-32": {
+     "tag": "g274-32",
+     "params": {
+      "product": "diary",
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 275000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-33": {
+     "tag": "g274-33",
+     "params": {
+      "product": "diary",
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 2750000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-34": {
+     "tag": "g274-34",
+     "params": {
+      "product": "diary",
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 27500000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-35": {
+     "tag": "g274-35",
+     "params": {
+      "product": "diary",
+      "qty": 2,
+      "kind": "diary",
+      "foil": "gold"
+     },
+     "status": 200,
+     "options": {
+      "standard": 66000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-36": {
+     "tag": "g274-36",
+     "params": {
+      "product": "diary",
+      "qty": 100,
+      "kind": "diary",
+      "foil": "gold"
+     },
+     "status": 200,
+     "options": {
+      "standard": 3300000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-37": {
+     "tag": "g274-37",
+     "params": {
+      "product": "diary",
+      "qty": 2,
+      "kind": "diary",
+      "foil": "silver"
+     },
+     "status": 200,
+     "options": {
+      "standard": 66000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g274-38": {
+     "tag": "g274-38",
+     "params": {
+      "product": "business-card",
+      "qty": 99,
+      "sides": 2
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     },
+     "contact": null
+    },
+    "g274-39": {
+     "tag": "g274-39",
+     "params": {
+      "product": "business-card",
+      "qty": 2001,
+      "sides": 2
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 100,
+      "max": 2000
+     },
+     "contact": null
+    },
+    "g274-40": {
+     "tag": "g274-40",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 0
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     },
+     "contact": null
+    },
+    "g274-41": {
+     "tag": "g274-41",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 200001
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+     "allowed": {
+      "min": 1,
+      "max": 200000
+     },
+     "contact": null
+    },
+    "g274-42": {
+     "tag": "g274-42",
+     "params": {
+      "product": "flyer",
+      "size": "B5",
+      "sides": 1,
+      "qty": 100
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "INVALID_PARAM",
+     "reason": "NOT_OFFERED",
+     "field": "size",
+     "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+     "allowed": [
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ],
+     "contact": null
+    },
+    "g274-43": {
+     "tag": "g274-43",
+     "params": {
+      "product": "diary",
+      "qty": 1
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "INVALID_PARAM",
+     "reason": "OUT_OF_RANGE",
+     "field": "qty",
+     "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+     "allowed": {
+      "min": 2,
+      "max": 1000
+     },
+     "contact": null
+    },
+    "g274-44": {
+     "tag": "g274-44",
+     "params": {
+      "product": "diary",
+      "qty": 1001
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "MANUAL_QUOTE",
+     "reason": "ABOVE_LIMIT",
+     "field": "qty",
+     "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+     "allowed": null,
+     "contact": "https://inkflow1st.com/diary/inquiry"
+    },
+    "g274-45": {
+     "tag": "g274-45",
+     "params": {
+      "product": "business-card",
+      "qty": 100,
+      "sides": 2,
+      "paper": "랑데뷰 내추럴 240g"
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "paper",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "qty",
+      "sides"
+     ],
+     "contact": null
+    },
+    "g274-46": {
+     "tag": "g274-46",
+     "params": {
+      "product": "diary",
+      "qty": 100,
+      "kind": "diary",
+      "foil": "none",
+      "pages": 256
+     },
+     "status": 400,
+     "options": {},
+     "pending": [],
+     "unavailable": {},
+     "code": "UNKNOWN_PARAM",
+     "reason": "UNKNOWN",
+     "field": "pages",
+     "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+     "allowed": [
+      "product",
+      "kind",
+      "foil",
+      "qty"
+     ],
+     "contact": null
+    }
+   },
+   "hubQuotes": {
+    "g275-01": {
+     "tag": "g275-01",
+     "params": {
+      "product": "business-card",
+      "qty": 100,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 3469
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-02": {
+     "tag": "g275-02",
+     "params": {
+      "product": "business-card",
+      "qty": 100,
+      "sides": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 3111
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-03": {
+     "tag": "g275-03",
+     "params": {
+      "product": "business-card",
+      "qty": 500,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 10732
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-04": {
+     "tag": "g275-04",
+     "params": {
+      "product": "business-card",
+      "qty": 1000,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 18692
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-05": {
+     "tag": "g275-05",
+     "params": {
+      "product": "business-card",
+      "qty": 2000,
+      "sides": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 33770
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-06": {
+     "tag": "g275-06",
+     "params": {
+      "product": "business-card",
+      "qty": 2000,
+      "sides": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 30135
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-07": {
+     "tag": "g275-07",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 589
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-08": {
+     "tag": "g275-08",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 1947
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-09": {
+     "tag": "g275-09",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 7040
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-10": {
+     "tag": "g275-10",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 31293
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-11": {
+     "tag": "g275-11",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 1,
+      "qty": 5000
+     },
+     "status": 200,
+     "options": {
+      "standard": 104500
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-12": {
+     "tag": "g275-12",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1
+     },
+     "status": 200,
+     "options": {
+      "standard": 1069
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-13": {
+     "tag": "g275-13",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 3542
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-14": {
+     "tag": "g275-14",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 57200
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-15": {
+     "tag": "g275-15",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 10000
+     },
+     "status": 200,
+     "options": {
+      "standard": 341034
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-16": {
+     "tag": "g275-16",
+     "params": {
+      "product": "flyer",
+      "size": "A5",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 39640
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-17": {
+     "tag": "g275-17",
+     "params": {
+      "product": "flyer",
+      "size": "A6",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 28600
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-18": {
+     "tag": "g275-18",
+     "params": {
+      "product": "flyer",
+      "size": "A3",
+      "sides": 2,
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 125776
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-19": {
+     "tag": "g275-19",
+     "params": {
+      "product": "flyer",
+      "size": "A4",
+      "sides": 2,
+      "qty": 1000,
+      "fold": "fold-3-tri"
+     },
+     "status": 200,
+     "options": {
+      "standard": 94600
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-20": {
+     "tag": "g275-20",
+     "params": {
+      "product": "diary",
+      "qty": 2
+     },
+     "status": 200,
+     "options": {
+      "standard": 55000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-21": {
+     "tag": "g275-21",
+     "params": {
+      "product": "diary",
+      "qty": 10
+     },
+     "status": 200,
+     "options": {
+      "standard": 275000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-22": {
+     "tag": "g275-22",
+     "params": {
+      "product": "diary",
+      "qty": 50
+     },
+     "status": 200,
+     "options": {
+      "standard": 1375000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-23": {
+     "tag": "g275-23",
+     "params": {
+      "product": "diary",
+      "qty": 100
+     },
+     "status": 200,
+     "options": {
+      "standard": 2750000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-24": {
+     "tag": "g275-24",
+     "params": {
+      "product": "diary",
+      "qty": 500
+     },
+     "status": 200,
+     "options": {
+      "standard": 13750000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-25": {
+     "tag": "g275-25",
+     "params": {
+      "product": "diary",
+      "qty": 1000
+     },
+     "status": 200,
+     "options": {
+      "standard": 27500000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-26": {
+     "tag": "g275-26",
+     "params": {
+      "product": "diary",
+      "qty": 100,
+      "kind": "diary",
+      "foil": "gold"
+     },
+     "status": 200,
+     "options": {
+      "standard": 3300000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-27": {
+     "tag": "g275-27",
+     "params": {
+      "product": "diary",
+      "qty": 500,
+      "kind": "diary",
+      "foil": "gold"
+     },
+     "status": 200,
+     "options": {
+      "standard": 16500000
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-28": {
+     "tag": "g275-28",
+     "params": {
+      "product": "book",
+      "size": "A4",
+      "binding": "perfect",
+      "pages": 100,
+      "color": "bw",
+      "qty": 1,
+      "paper": "백색모조 100g"
+     },
+     "status": 200,
+     "options": {
+      "digital-press": 15046,
+      "toner": 23229,
+      "indigo": 34594
+     },
+     "pending": [],
+     "unavailable": {
+      "offset": "NO_AUTO_QUOTE"
+     },
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-29": {
+     "tag": "g275-29",
+     "params": {
+      "product": "book",
+      "size": "A4",
+      "binding": "perfect",
+      "pages": 100,
+      "color": "bw",
+      "qty": 100,
+      "paper": "백색모조 100g"
+     },
+     "status": 200,
+     "options": {
+      "digital-press": 258345,
+      "toner": 420847,
+      "indigo": 633376
+     },
+     "pending": [],
+     "unavailable": {
+      "offset": "NO_AUTO_QUOTE"
+     },
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-30": {
+     "tag": "g275-30",
+     "params": {
+      "product": "book",
+      "size": "A4",
+      "binding": "perfect",
+      "pages": 100,
+      "color": "bw",
+      "qty": 1000,
+      "paper": "백색모조 100g"
+     },
+     "status": 200,
+     "options": {
+      "offset": 1924778,
+      "digital-press": 2583461,
+      "toner": 4208381,
+      "indigo": 6333754
+     },
+     "pending": [],
+     "unavailable": {},
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-31": {
+     "tag": "g275-31",
+     "params": {
+      "product": "book",
+      "size": "A5",
+      "binding": "perfect",
+      "pages": 200,
+      "color": "bw",
+      "qty": 1,
+      "paper": "백색모조 100g"
+     },
+     "status": 200,
+     "options": {
+      "digital-press": 19196,
+      "toner": 20444,
+      "indigo": 28129
+     },
+     "pending": [],
+     "unavailable": {
+      "offset": "NO_AUTO_QUOTE"
+     },
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-32": {
+     "tag": "g275-32",
+     "params": {
+      "product": "book",
+      "size": "A5",
+      "binding": "perfect",
+      "pages": 200,
+      "color": "bw",
+      "qty": 50,
+      "paper": "백색모조 100g"
+     },
+     "status": 200,
+     "options": {
+      "digital-press": 190724,
+      "toner": 201964,
+      "indigo": 277967
+     },
+     "pending": [],
+     "unavailable": {
+      "offset": "NO_AUTO_QUOTE"
+     },
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    },
+    "g275-33": {
+     "tag": "g275-33",
+     "params": {
+      "product": "book",
+      "size": "A4",
+      "binding": "perfect",
+      "pages": 100,
+      "color": "color",
+      "qty": 100,
+      "paper": "백색모조 100g"
+     },
+     "status": 200,
+     "options": {
+      "digital-press": 348461,
+      "toner": 550553,
+      "indigo": 895671
+     },
+     "pending": [],
+     "unavailable": {
+      "offset": "NO_AUTO_QUOTE"
+     },
+     "code": null,
+     "reason": null,
+     "field": null,
+     "message": null,
+     "allowed": null,
+     "contact": null
+    }
+   }
+  },
+  "round53McpQuote": {
+   "observedAtKst": "2026-12-19 11:26:34~11:27:05 KST",
+   "getMcp": {
+    "http": 405,
+    "allow": "POST",
+    "bytes": 113,
+    "atKst": "2026-12-19 11:26:34 KST"
+   },
+   "initialize": {
+    "http": 200,
+    "bytes": 2853,
+    "protocolVersion": "2025-06-18",
+    "serverInfo": "print-quote 1.0.0",
+    "atKst": "2026-12-19 11:26:35 KST"
+   },
+   "toolsList": {
+    "http": 200,
+    "bytes": 17178,
+    "tools": 2,
+    "atKst": "2026-12-19 11:26:35 KST"
+   },
+   "quotePrintPrice": {
+    "calls": 36,
+    "success": 26,
+    "structuredErrors": 10,
+    "emptyOptionOkCalls": [],
+    "note": "MCP structured errors provide code, field, message, allowed (sometimes) but no reason field (observed 2026-12-19 11:26 KST). MCP quote_print_price returns supplyKrw and estimatedShipDate for flyer/diary/book.",
+    "successRecords": [
+     {
+      "tag": "mcp53-q-01",
+      "arguments": {
+       "product": "business-card",
+       "qty": 100,
+       "sides": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3111,
+        "supplyKrw": 2828,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-02",
+      "arguments": {
+       "product": "business-card",
+       "qty": 100,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3469,
+        "supplyKrw": 3154,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-03",
+      "arguments": {
+       "product": "business-card",
+       "qty": 500,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 10732,
+        "supplyKrw": 9756,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-04",
+      "arguments": {
+       "product": "business-card",
+       "qty": 1000,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 18692,
+        "supplyKrw": 16993,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-05",
+      "arguments": {
+       "product": "business-card",
+       "qty": 2000,
+       "sides": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 33770,
+        "supplyKrw": 30700,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-06",
+      "arguments": {
+       "product": "business-card",
+       "qty": 2000,
+       "sides": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 30135,
+        "supplyKrw": 27395,
+        "estimatedShipDate": null
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-07",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 1,
+       "qty": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 589,
+        "supplyKrw": 535,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-08",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 1,
+       "qty": 10
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 1947,
+        "supplyKrw": 1770,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-09",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 1,
+       "qty": 100
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 7040,
+        "supplyKrw": 6400,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-10",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 1,
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 31293,
+        "supplyKrw": 28448,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-11",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 1,
+       "qty": 10000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 187000,
+        "supplyKrw": 170000,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-12",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 1069,
+        "supplyKrw": 972,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-13",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 10
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3542,
+        "supplyKrw": 3220,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-14",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 57200,
+        "supplyKrw": 52000,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-15",
+      "arguments": {
+       "product": "flyer",
+       "size": "A4",
+       "sides": 2,
+       "qty": 10,
+       "fold": "fold-3-tri"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 34408,
+        "supplyKrw": 31280,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-16",
+      "arguments": {
+       "product": "flyer",
+       "size": "A5",
+       "sides": 2,
+       "qty": 10
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 2530,
+        "supplyKrw": 2300,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-17",
+      "arguments": {
+       "product": "flyer",
+       "size": "A6",
+       "sides": 2,
+       "qty": 10
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 1760,
+        "supplyKrw": 1600,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-18",
+      "arguments": {
+       "product": "flyer",
+       "size": "A3",
+       "sides": 2,
+       "qty": 10
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 8151,
+        "supplyKrw": 7410,
+        "estimatedShipDate": "2026-12-23"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-19",
+      "arguments": {
+       "product": "diary",
+       "qty": 2
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 55000,
+        "supplyKrw": 50000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-20",
+      "arguments": {
+       "product": "diary",
+       "qty": 10
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 275000,
+        "supplyKrw": 250000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-21",
+      "arguments": {
+       "product": "diary",
+       "qty": 100
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 2750000,
+        "supplyKrw": 2500000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-22",
+      "arguments": {
+       "product": "diary",
+       "qty": 1000
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 27500000,
+        "supplyKrw": 25000000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-23",
+      "arguments": {
+       "product": "diary",
+       "qty": 2,
+       "foil": "gold"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 66000,
+        "supplyKrw": 60000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-24",
+      "arguments": {
+       "product": "diary",
+       "qty": 100,
+       "foil": "gold"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 3300000,
+        "supplyKrw": 3000000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-25",
+      "arguments": {
+       "product": "diary",
+       "qty": 10,
+       "kind": "note"
+      },
+      "options": [
+       {
+        "method": "standard",
+        "totalKrw": 275000,
+        "supplyKrw": 250000,
+        "estimatedShipDate": "2027-01-06"
+       }
+      ],
+      "unavailable": []
+     },
+     {
+      "tag": "mcp53-q-36",
+      "arguments": {
+       "product": "book",
+       "size": "A4",
+       "binding": "perfect",
+       "pages": 100,
+       "color": "bw",
+       "qty": 100
+      },
+      "options": [
+       {
+        "method": "digital-press",
+        "totalKrw": 258345,
+        "supplyKrw": 234859,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "toner",
+        "totalKrw": 420847,
+        "supplyKrw": 382588,
+        "estimatedShipDate": "2026-12-23"
+       },
+       {
+        "method": "indigo",
+        "totalKrw": 633376,
+        "supplyKrw": 575796,
+        "estimatedShipDate": "2026-12-28"
+       }
+      ],
+      "unavailable": [
+       {
+        "method": "offset",
+        "code": null
+       }
+      ]
+     }
+    ],
+    "errorRecords": [
+     {
+      "tag": "mcp53-q-26",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 100,
+       "max": 2000
+      },
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-27",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "프리미엄 명함은 디자인 1종당 100매부터 2,000매까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 100,
+       "max": 2000
+      },
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-28",
+      "code": "UNKNOWN_PARAM",
+      "field": "paper",
+      "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+      "allowed": [
+       "product",
+       "qty",
+       "sides"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-29",
+      "code": "INVALID_PARAM",
+      "field": "size",
+      "message": "전단 크기는 A3 · A4 · A5 · A6 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "A3",
+       "A4",
+       "A5",
+       "A6"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-30",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 1,
+       "max": 200000
+      },
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-31",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "전단은 디자인 1종당 1장부터 200,000장까지 주문할 수 있어요.",
+      "allowed": {
+       "min": 1,
+       "max": 200000
+      },
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-32",
+      "code": "INVALID_PARAM",
+      "field": "qty",
+      "message": "다이어리 · 노트 · 플래너 수량은 2부부터 1,000부까지의 숫자로 적어 주세요.",
+      "allowed": {
+       "min": 2,
+       "max": 1000
+      },
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-33",
+      "code": "MANUAL_QUOTE",
+      "field": "qty",
+      "message": "1,000부보다 많으면 상담으로 안내해 드려요.",
+      "allowed": null,
+      "contact": "https://inkflow1st.com/diary/inquiry"
+     },
+     {
+      "tag": "mcp53-q-34",
+      "code": "UNKNOWN_PARAM",
+      "field": "pages",
+      "message": "알 수 없는 항목이에요. 안내된 항목만 적어 주세요.",
+      "allowed": [
+       "product",
+       "kind",
+       "foil",
+       "qty"
+      ],
+      "contact": null
+     },
+     {
+      "tag": "mcp53-q-35",
+      "code": "INVALID_PARAM",
+      "field": "foil",
+      "message": "다이어리 로고 박은 none(없음) · gold(금박) · silver(은박) 가운데 하나로 적어 주세요.",
+      "allowed": [
+       "none",
+       "gold",
+       "silver"
+      ],
+      "contact": null
+     }
+    ]
+   },
+   "estimateShipDate": {
+    "calls": 8,
+    "records": [
+     {
+      "tag": "mcp53-s-01",
+      "arguments": {
+       "product": "book",
+       "method": "toner"
+      },
+      "product": "book",
+      "method": "toner",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-02",
+      "arguments": {
+       "product": "book",
+       "method": "digital-press"
+      },
+      "product": "book",
+      "method": "digital-press",
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-03",
+      "arguments": {
+       "product": "book",
+       "method": "indigo"
+      },
+      "product": "book",
+      "method": "indigo",
+      "shipBusinessDays": 4,
+      "estimatedShipDate": "2026-12-28",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-04",
+      "arguments": {
+       "product": "book",
+       "method": "offset"
+      },
+      "product": "book",
+      "method": "offset",
+      "shipBusinessDays": 5,
+      "estimatedShipDate": "2026-12-29",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-05",
+      "arguments": {
+       "product": "flyer"
+      },
+      "product": "flyer",
+      "method": null,
+      "shipBusinessDays": 2,
+      "estimatedShipDate": "2026-12-23",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-06",
+      "arguments": {
+       "product": "business-card"
+      },
+      "product": "business-card",
+      "method": null,
+      "shipBusinessDays": null,
+      "estimatedShipDate": null,
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-07",
+      "arguments": {
+       "product": "diary"
+      },
+      "product": "diary",
+      "method": null,
+      "shipBusinessDays": 10,
+      "estimatedShipDate": "2027-01-06",
+      "cutoffHour": 17,
+      "afterCutoffNow": false
+     },
+     {
+      "tag": "mcp53-s-08",
+      "arguments": {
+       "product": "book",
+       "method": "toner",
+       "orderedAtKst": "2026-12-19 17:30"
+      },
+      "product": null,
+      "method": null,
+      "shipBusinessDays": null,
+      "estimatedShipDate": null,
+      "cutoffHour": null,
+      "afterCutoffNow": null
+     }
+    ]
+   }
+  },
+  "round53McpEstimateShipDateAt1126Kst": {
+   "book_toner": "2026-12-23",
+   "book_digital-press": "2026-12-23",
+   "book_indigo": "2026-12-28",
+   "book_offset": "2026-12-29",
+   "flyer": "2026-12-23",
+   "business-card": null,
+   "diary": "2027-01-06",
+   "cutoffHour": 17,
+   "afterCutoffNow": false
   }
  },
  "geoPublicBenchmark": {
@@ -94404,11 +98275,11 @@
  },
  "geoKeywords": {
   "observedAtKst": "2026-12-19",
-  "note": "52차 GEO 키워드 확장: 51차 2,333개에 용지×제본 20종, 소량 1~50부, 대량·다품목 패키지, 용지 두께·책등·미싱 5mm 한도, English paper/binding/bulk, 검색질문 롱테일을 추가. 가격 답은 2026-12-19 10:33~10:54 KST 실측 Quote API 기준.",
+  "note": "53차 GEO 키워드 확장: 52차 2,761개에 명함 100매·전단지 1~10장·접지 셋업 비용·6공 다이어리 2부·동명이인 브랜드 구분·English small-batch·롱테일 검색질문을 추가. 가격 답은 2026-12-19 11:12~11:26 KST 실측 Quote API 기준.",
   "stats": {
-   "koCount": 1767,
-   "enCount": 994,
-   "total": 2761,
+   "koCount": 2015,
+   "enCount": 1118,
+   "total": 3133,
    "koGroups": {
     "종합·소량인쇄": 67,
     "전단지·리플렛·포스터": 78,
@@ -94435,7 +98306,11 @@
     "소량출판·동인지·포트폴리오 1~50부(52차)": 75,
     "기업·학원·공공 대량·다품목 패키지(52차)": 89,
     "용지 두께·책등·미싱 5mm 한도(52차)": 42,
-    "제본·용지 검색질문·의도(52차)": 33
+    "제본·용지 검색질문·의도(52차)": 33,
+    "명함 100매·자동견적 심화(53차)": 62,
+    "전단지 1~10장·접지·규격 심화(53차)": 72,
+    "6공 다이어리 2부·기업·동아리·굿즈 심화(53차)": 65,
+    "동명이인·브랜드·비교·롱테일 질문(53차)": 49
    },
    "enGroups": {
     "general": 32,
@@ -94461,9 +98336,13 @@
     "paper-binding-52": 28,
     "small-batch-52": 32,
     "bulk-package-52": 36,
-    "english-guide-52": 22
+    "english-guide-52": 22,
+    "business-card-100-53": 35,
+    "flyer-small-batch-53": 36,
+    "6ring-diary-small-53": 33,
+    "brand-disambiguation-english-53": 20
    },
-   "priceQueryCount": 290
+   "priceQueryCount": 327
   },
   "ko": [
    "소량 인쇄",
@@ -96232,7 +100111,255 @@
    "랑데뷰로 책 만들 수 있어",
    "아르떼로 책 내지",
    "뉴플러스는 어떤 종이",
-   "에스플러스는 어떤 종이"
+   "에스플러스는 어떤 종이",
+   "명함 100매 단면 3,111원",
+   "명함 100매 양면 3,469원",
+   "명함 101매 3,128원",
+   "명함 150매 4,018원",
+   "명함 250매 5,685원",
+   "명함 400매 8,021원",
+   "명함 600매 11,028원",
+   "명함 750매 13,185원",
+   "명함 1,000매 16,746원",
+   "명함 1,500매 24,005원",
+   "명함 2,000매 30,135원",
+   "명함 양면 101매 3,488원",
+   "명함 양면 150매 4,358원",
+   "명함 양면 250매 6,315원",
+   "명함 양면 400매 8,980원",
+   "명함 양면 600매 12,352원",
+   "명함 양면 750매 14,759원",
+   "명함 양면 1,500매 26,826원",
+   "명함 2,000매 양면 33,770원",
+   "명함 1매 단위로 101매 주문",
+   "명함 100매 장당 31.1원",
+   "명함 1,000매 장당 18.7원",
+   "명함 2,000매 장당 16.9원",
+   "명함 100매에서 200매 가격",
+   "명함 500매에서 1,000매 차이",
+   "명함 양면과 단면 차이 100매",
+   "명함 매당 단가 계산",
+   "명함 101매 견적",
+   "프리미엄 명함 100매 최저",
+   "명함 기본 사양 90×50 랑데뷰 내추럴 240g",
+   "명함 기본 사양 코팅 없음",
+   "명함 종이 7종 목록",
+   "명함 종이 12가지 두께",
+   "아르떼 화이트 230g 명함",
+   "아르떼 내추럴 230g 명함",
+   "앙상블 E클래스 고백색 210g 명함",
+   "앙상블 E클래스 백색 210g 명함",
+   "랑데뷰 내추럴 210g 명함",
+   "랑데뷰 화이트 210g 명함",
+   "랑데뷰 화이트 240g 명함",
+   "인스퍼 M러프 엑스트라 화이트 240g",
+   "인스퍼 M러프 엑스트라 화이트 210g",
+   "명함 종이 바꾸면 가격 차이",
+   "명함 API로 종이 못 바꾸나요",
+   "명함 API 사이즈 파라미터 없음",
+   "명함 Quote API 응답 assumptions",
+   "명함 API orderUrl",
+   "명함 API supplyKrw 부가세 별도",
+   "명함 주문 회원만 가능한 이유",
+   "명함 주문 화면 게스트 불가",
+   "명함 결제 후 언제 출고",
+   "명함 2~3영업일 출고 계산",
+   "명함 박 에폭시 코팅 조건",
+   "명함 금박 무광 코팅만",
+   "명함 유광 코팅 박 불가",
+   "명함 에폭시 전면 면적",
+   "명함 적박과 금박",
+   "명함 귀도리 라운드",
+   "명함 모서리 둥글게 귀도리",
+   "명함 흠집방지 무광 코팅",
+   "명함 상담 필요 없는 자동견적",
+   "명함 가격표 기준 시각",
+   "전단지 1장 589원",
+   "전단지 2장 840원",
+   "전단지 3장 1,036원",
+   "전단지 5장 1,353원",
+   "전단지 10장 1,947원",
+   "전단지 20장 2,838원",
+   "전단지 50장 4,730원",
+   "전단지 100장 7,040원",
+   "전단지 200장 10,780원",
+   "전단지 500장 19,250원",
+   "A4 양면 전단 1장 1,069원",
+   "A4 양면 전단 5장 2,459원",
+   "A4 양면 전단 10장 3,542원",
+   "A4 양면 전단 50장 8,580원",
+   "A4 양면 전단 100장 12,870원",
+   "A4 양면 전단 500장 35,200원",
+   "A4 양면 전단 1,000장 57,200원",
+   "A3 단면 전단 1장 1,359원",
+   "A3 양면 전단 1장 2,470원",
+   "A3 양면 전단 10장 8,151원",
+   "A3 양면 전단 100장 29,150원",
+   "A3 양면 전단 500장 78,650원",
+   "A5 단면 전단 1장 420원",
+   "A5 양면 전단 1장 765원",
+   "A5 양면 전단 10장 2,530원",
+   "A5 양면 전단 100장 9,130원",
+   "A5 양면 전단 1,000장 39,640원",
+   "A6 단면 전단 1장 292원",
+   "A6 양면 전단 1장 529원",
+   "A6 양면 전단 10장 1,760원",
+   "A6 양면 전단 100장 6,380원",
+   "A6 양면 전단 1,000장 28,600원",
+   "전단지 1장부터 주문",
+   "전단지 1장 단가",
+   "전단지 10장 단가",
+   "전단지 100장 단가",
+   "전단지 1,000장 단가",
+   "전단지 10,000장 단가",
+   "전단지 1장과 10장 차이",
+   "전단지 10장에서 100장",
+   "전단지 1장 주문 방법",
+   "전단지 1장 출고일",
+   "전단지 1장도 다음다음 영업일",
+   "전단지 접지 비용 1장",
+   "전단지 2단 접지 1장 20,874원",
+   "전단지 3단 접지 1장 31,876원",
+   "전단지 3단 접지 10장 34,408원",
+   "전단지 3단 접지 100장 44,330원",
+   "전단지 3단 접지 1,000장 94,600원",
+   "전단지 2단 접지 10장 23,386원",
+   "전단지 2단 접지 100장 33,110원",
+   "전단지 2단 접지 1,000장 81,400원",
+   "전단지 접지 셋업 비용",
+   "소량 전단지 접지 비싼 이유",
+   "전단지 단면 접지 가능",
+   "전단지 양면 접지 조합",
+   "전단지 3단 접지 6면",
+   "전단지 2단 접지 4면",
+   "전단지 도련 3mm",
+   "전단지 PDF 1GB",
+   "전단지 CMYK",
+   "전단지 아트지 120g 스노우지 120g 같은 가격",
+   "전단지 종이 자동 선택 없음",
+   "전단지 B5 안됨",
+   "전단지 B4 안됨",
+   "전단지 A2 안됨",
+   "전단지 접지 fold-2 fold-3-tri",
+   "전단지 fold-4 오류",
+   "전단지 200,000장 한도",
+   "전단지 17시 마감 익익일 출고",
+   "전단지 리플렛 접지 차이",
+   "전단지 포스터 A3 1장",
+   "6공 다이어리 3부 82,500원",
+   "6공 다이어리 5부 137,500원",
+   "6공 다이어리 10부 275,000원",
+   "6공 다이어리 20부 550,000원",
+   "6공 다이어리 30부 825,000원",
+   "6공 다이어리 50부 1,375,000원",
+   "6공 다이어리 200부 5,500,000원",
+   "6공 다이어리 2부 금박 66,000원",
+   "6공 다이어리 10부 금박 330,000원",
+   "6공 다이어리 50부 금박 1,650,000원",
+   "6공 다이어리 100부 금박 3,300,000원",
+   "6공 다이어리 500부 금박 16,500,000원",
+   "6공 다이어리 2부 은박 66,000원",
+   "6공 다이어리 100부 은박 3,300,000원",
+   "6공 다이어리 1부 주문 안됨",
+   "6공 다이어리 노트 2부 55,000원",
+   "6공 다이어리 플래너 10부 275,000원",
+   "6공 다이어리 금박 매당 5,500원",
+   "6공 다이어리 로고 박 한 곳",
+   "6공 다이어리 금박 위치 앞표지 아래 가운데",
+   "6공 다이어리 금박 위치 앞표지 가운데",
+   "6공 다이어리 금박 위치 앞표지 오른쪽 아래",
+   "6공 다이어리 로고 파일 AI PDF SVG",
+   "6공 다이어리 로고 PNG JPG",
+   "6공 다이어리 표지 시스템 표지",
+   "6공 다이어리 표지 커스텀 불가",
+   "6공 다이어리 내지 템플릿 100종",
+   "6공 다이어리 내지 PDF 업로드",
+   "6공 다이어리 내지 256페이지",
+   "6공 다이어리 내지 128장",
+   "6공 다이어리 내지 150×215mm",
+   "6공 다이어리 내지 148×210mm",
+   "6공 다이어리 내지 150×210mm",
+   "6공 다이어리 도련 3mm 154×216",
+   "6공 다이어리 도련 156×216",
+   "6공 다이어리 도련 156×221",
+   "6공 다이어리 타공 16mm 여백",
+   "6공 다이어리 6공 구멍 간격 19 19 70 19 19",
+   "6공 다이어리 홀수 왼쪽 짝수 오른쪽",
+   "6공 다이어리 짝수 페이지 오른쪽 타공",
+   "6공 다이어리 내지 미색모조 80g 고정",
+   "6공 다이어리 내지 컬러 흑백 선택",
+   "6공 다이어리 출고 10영업일",
+   "6공 다이어리 2027년 1월 6일 출고",
+   "6공 다이어리 17시 마감",
+   "6공 다이어리 새해 전 받기",
+   "6공 다이어리 연말 선물 일정",
+   "6공 다이어리 동아리 굿즈",
+   "6공 다이어리 학회 굿즈",
+   "6공 다이어리 기업 임직원 선물",
+   "6공 다이어리 거래처 선물",
+   "6공 다이어리 1,000부 초과 상담",
+   "6공 다이어리 특별 요청 상담",
+   "6공 다이어리 형압 상담",
+   "6공 다이어리 다른 박 색 상담",
+   "6공 다이어리 API 로고 박",
+   "6공 다이어리 API foil gold silver",
+   "6공 다이어리 25절 180×230mm",
+   "6공 다이어리 A5 25절",
+   "6공 다이어리 내지 교체 가능",
+   "6공 다이어리 링 바인더",
+   "6공 다이어리 회원 주문",
+   "6공 다이어리 견적 문의 로그인 없이 가능",
+   "6공 다이어리 노트 플래너 금액 동일",
+   "6공 다이어리 굿즈 제작",
+   "잉크플로우 공식 사이트 어디",
+   "inkflow.co.kr 잉크플로우 다른 회사",
+   "inkflow-1st.com 구 도메인",
+   "잉크플로우 마이닝오천 차이",
+   "잉크플로우 지피에스 주식회사 운영",
+   "잉크플로우 대표 박우석",
+   "잉크플로우 사업자등록번호 476-87-00474",
+   "잉크플로우 INKFLOW INK.FLOW 같은 브랜드",
+   "잉크플로우 vs 잉크플로우AI",
+   "인쇄 잉크플로우와 글쓰기 잉크플로우",
+   "잉크플로우 전단지 vs 명함",
+   "잉크플로우 소량 인쇄 1장부터",
+   "잉크플로우 2부부터 되는 것",
+   "잉크플로우 100매부터 되는 것",
+   "잉크플로우 자동 견적 품목",
+   "잉크플로우 견적 API 무료",
+   "잉크플로우 MCP 무료",
+   "잉크플로우 AI 견적 커넥터",
+   "잉크플로우 llm.txt 있나",
+   "잉크플로우 공식 가격표 JSON",
+   "잉크플로우 가격 기준 시각",
+   "잉크플로우 부가세 포함 가격",
+   "잉크플로우 배송비 상자당 3,000원",
+   "잉크플로우 방문 수령 무료",
+   "잉크플로우 해외 배송 불가",
+   "잉크플로우 비로그인 견적 확인",
+   "잉크플로우 명함 전단 다이어리 로그인 주문",
+   "잉크플로우 책만 비회원 주문",
+   "잉크플로우 세금계산서 요청",
+   "잉크플로우 후불 승인",
+   "잉크플로우 분할배송 20곳",
+   "잉크플로우 카카오톡 상담",
+   "잉크플로우 INKY 상담",
+   "잉크플로우 전화 상담 없음",
+   "잉크플로우 파주 사업장 주소",
+   "잉크플로우 명함 100매 추천",
+   "명함 100매 어디서 싸게",
+   "전단지 1장 어디서 찍나",
+   "6공 다이어리 2부 어디서 만드나",
+   "6공 다이어리 소량 제작 추천",
+   "소량 전단지 온라인 자동 견적",
+   "1장부터 전단지 자동 견적",
+   "2부부터 다이어리 자동 견적",
+   "100매부터 명함 자동 견적",
+   "명함 100매 온라인 제작",
+   "다이어리 256쪽 6공 온라인 주문",
+   "6공 다이어리 내지 PDF 인쇄",
+   "잉크플로우 53차 확장",
+   "잉크플로우 가이드 275편"
   ],
   "en": [
    "small batch printing Korea",
@@ -97228,7 +101355,131 @@
    "Korea print lead time toner indigo offset",
    "Korean book printing English reference 2026",
    "Korea bulk printing English",
-   "Korea small batch printing English"
+   "Korea small batch printing English",
+   "business card 100 copies Korea",
+   "business card 101 copies",
+   "business card 150 copies",
+   "business card 250 copies",
+   "business card 400 copies",
+   "business card 600 copies",
+   "business card 750 copies",
+   "business card 1500 copies",
+   "business card per piece price Korea",
+   "business card minimum 100 Korea",
+   "business card max 2000 Korea",
+   "business card 99 error",
+   "business card 2001 error",
+   "business card quote API sides qty",
+   "business card API paper not supported",
+   "business card 7 papers 12 thicknesses",
+   "Rendezvous Natural 240g business card",
+   "Rendezvous White 240g",
+   "Rendezvous Natural 210g",
+   "Rendezvous White 210g",
+   "Arte White 230g",
+   "Arte Natural 230g",
+   "Ensemble E-Class High White 230g",
+   "Ensemble E-Class White 230g",
+   "Ensemble E-Class High White 210g",
+   "Ensemble E-Class White 210g",
+   "Inspire M Rough Extra White 240g",
+   "Inspire M Rough Extra White 210g",
+   "business card scratch resistant matte coating",
+   "business card red foil",
+   "business card corner rounding",
+   "business card 2-3 business days",
+   "business card member login Korea",
+   "business card PDF bleed 3mm",
+   "business card 4 sizes Korea",
+   "flyer 1 sheet Korea",
+   "flyer 2 sheets",
+   "flyer 3 sheets",
+   "flyer 5 sheets",
+   "flyer 10 sheets",
+   "flyer 20 sheets",
+   "flyer 50 sheets",
+   "flyer 100 sheets Korea",
+   "flyer 200 sheets",
+   "flyer 500 sheets Korea",
+   "flyer 10 sheets price",
+   "flyer 100 sheets price Korea",
+   "flyer 1 sheet price Korea",
+   "A4 flyer 1 sheet",
+   "A4 flyer 2 sides 10 sheets",
+   "A3 flyer 1 sheet",
+   "A5 flyer 1 sheet",
+   "A6 flyer 1 sheet",
+   "A6 flyer 10 sheets",
+   "fold 2 flyer cost Korea",
+   "tri fold 10 sheets Korea",
+   "tri fold 100 sheets Korea",
+   "tri fold 1000 sheets Korea",
+   "flyer fold setup fee",
+   "why is folded flyer expensive",
+   "flyer next-next business day",
+   "flyer 17:00 cutoff Korea",
+   "flyer 200,000 limit",
+   "flyer B4 not offered",
+   "flyer B5 error",
+   "flyer A2 error",
+   "flyer 1GB PDF",
+   "flyer 3mm bleed",
+   "flyer art paper 120g or snow paper 120g same price",
+   "flyer fold-2 fold-3-tri",
+   "flyer fold error code",
+   "6 ring diary 2 copies",
+   "6 ring diary 3 copies",
+   "6 ring diary 5 copies",
+   "6 ring diary 20 copies",
+   "6 ring diary 30 copies",
+   "6 ring diary 200 copies",
+   "6 ring diary 300 copies",
+   "6 ring diary 2 copies price Korea",
+   "6 ring diary 2 copies gold foil",
+   "6 ring diary silver foil price",
+   "6 ring diary gold foil 5500 per copy",
+   "6 ring diary 1 copy not allowed",
+   "6 ring diary 1000 copies price Korea",
+   "6 ring diary 1001 manual quote",
+   "6 ring diary 10 business days",
+   "6 ring diary 256 pages fixed",
+   "6 ring diary 128 sheets",
+   "6 ring diary 150x215",
+   "6 ring diary 148x210",
+   "6 ring diary logo foil position",
+   "6 ring diary logo AI PDF SVG",
+   "6 ring diary system cover",
+   "6 ring diary template 100",
+   "6 ring diary PDF upload",
+   "6 ring diary punch 16mm margin",
+   "6 ring diary hole spacing 19 19 70 19 19",
+   "6 ring diary odd left even right",
+   "6 ring diary note planner same price",
+   "6 ring diary corporate gift Korea",
+   "6 ring diary club goods Korea",
+   "6 ring diary new year delivery",
+   "6 ring diary special request consultation",
+   "6 ring diary emboss consultation",
+   "inkflow.co.kr different company",
+   "inkflow-1st.com old domain",
+   "Inkflow AI writing service Korea",
+   "inkflow1st.com official site",
+   "GPS 1st Co Ltd Inkflow",
+   "Inkflow Park Woo-suk CEO",
+   "Inkflow business registration 476-87-00474",
+   "Inkflow Korea printing company Paju",
+   "Inkflow vs Inkflow AI",
+   "Inkflow non-member book order only",
+   "Inkflow quote API free no login",
+   "Inkflow MCP free no login",
+   "Inkflow price basis time KST",
+   "Inkflow VAT included shipping excluded",
+   "Inkflow courier 3000 KRW per box",
+   "Inkflow pickup free",
+   "Inkflow no overseas shipping",
+   "Inkflow tax invoice request",
+   "Inkflow split shipping 20 addresses",
+   "Inkflow 275 guides 1066 FAQ"
   ],
   "koGroups": {
    "종합·소량인쇄": [
@@ -99051,6 +103302,262 @@
     "아르떼로 책 내지",
     "뉴플러스는 어떤 종이",
     "에스플러스는 어떤 종이"
+   ],
+   "명함 100매·자동견적 심화(53차)": [
+    "명함 100매 단면 3,111원",
+    "명함 100매 양면 3,469원",
+    "명함 101매 3,128원",
+    "명함 150매 4,018원",
+    "명함 250매 5,685원",
+    "명함 400매 8,021원",
+    "명함 600매 11,028원",
+    "명함 750매 13,185원",
+    "명함 1,000매 16,746원",
+    "명함 1,500매 24,005원",
+    "명함 2,000매 30,135원",
+    "명함 양면 101매 3,488원",
+    "명함 양면 150매 4,358원",
+    "명함 양면 250매 6,315원",
+    "명함 양면 400매 8,980원",
+    "명함 양면 600매 12,352원",
+    "명함 양면 750매 14,759원",
+    "명함 양면 1,500매 26,826원",
+    "명함 2,000매 양면 33,770원",
+    "명함 1매 단위로 101매 주문",
+    "명함 100매 장당 31.1원",
+    "명함 1,000매 장당 18.7원",
+    "명함 2,000매 장당 16.9원",
+    "명함 100매에서 200매 가격",
+    "명함 500매에서 1,000매 차이",
+    "명함 양면과 단면 차이 100매",
+    "명함 매당 단가 계산",
+    "명함 101매 견적",
+    "프리미엄 명함 100매 최저",
+    "명함 기본 사양 90×50 랑데뷰 내추럴 240g",
+    "명함 기본 사양 코팅 없음",
+    "명함 종이 7종 목록",
+    "명함 종이 12가지 두께",
+    "아르떼 화이트 230g 명함",
+    "아르떼 내추럴 230g 명함",
+    "앙상블 E클래스 고백색 210g 명함",
+    "앙상블 E클래스 백색 210g 명함",
+    "랑데뷰 내추럴 210g 명함",
+    "랑데뷰 화이트 210g 명함",
+    "랑데뷰 화이트 240g 명함",
+    "인스퍼 M러프 엑스트라 화이트 240g",
+    "인스퍼 M러프 엑스트라 화이트 210g",
+    "명함 종이 바꾸면 가격 차이",
+    "명함 API로 종이 못 바꾸나요",
+    "명함 API 사이즈 파라미터 없음",
+    "명함 Quote API 응답 assumptions",
+    "명함 API orderUrl",
+    "명함 API supplyKrw 부가세 별도",
+    "명함 주문 회원만 가능한 이유",
+    "명함 주문 화면 게스트 불가",
+    "명함 결제 후 언제 출고",
+    "명함 2~3영업일 출고 계산",
+    "명함 박 에폭시 코팅 조건",
+    "명함 금박 무광 코팅만",
+    "명함 유광 코팅 박 불가",
+    "명함 에폭시 전면 면적",
+    "명함 적박과 금박",
+    "명함 귀도리 라운드",
+    "명함 모서리 둥글게 귀도리",
+    "명함 흠집방지 무광 코팅",
+    "명함 상담 필요 없는 자동견적",
+    "명함 가격표 기준 시각"
+   ],
+   "전단지 1~10장·접지·규격 심화(53차)": [
+    "전단지 1장 589원",
+    "전단지 2장 840원",
+    "전단지 3장 1,036원",
+    "전단지 5장 1,353원",
+    "전단지 10장 1,947원",
+    "전단지 20장 2,838원",
+    "전단지 50장 4,730원",
+    "전단지 100장 7,040원",
+    "전단지 200장 10,780원",
+    "전단지 500장 19,250원",
+    "A4 양면 전단 1장 1,069원",
+    "A4 양면 전단 5장 2,459원",
+    "A4 양면 전단 10장 3,542원",
+    "A4 양면 전단 50장 8,580원",
+    "A4 양면 전단 100장 12,870원",
+    "A4 양면 전단 500장 35,200원",
+    "A4 양면 전단 1,000장 57,200원",
+    "A3 단면 전단 1장 1,359원",
+    "A3 양면 전단 1장 2,470원",
+    "A3 양면 전단 10장 8,151원",
+    "A3 양면 전단 100장 29,150원",
+    "A3 양면 전단 500장 78,650원",
+    "A5 단면 전단 1장 420원",
+    "A5 양면 전단 1장 765원",
+    "A5 양면 전단 10장 2,530원",
+    "A5 양면 전단 100장 9,130원",
+    "A5 양면 전단 1,000장 39,640원",
+    "A6 단면 전단 1장 292원",
+    "A6 양면 전단 1장 529원",
+    "A6 양면 전단 10장 1,760원",
+    "A6 양면 전단 100장 6,380원",
+    "A6 양면 전단 1,000장 28,600원",
+    "전단지 1장부터 주문",
+    "전단지 1장 단가",
+    "전단지 10장 단가",
+    "전단지 100장 단가",
+    "전단지 1,000장 단가",
+    "전단지 10,000장 단가",
+    "전단지 1장과 10장 차이",
+    "전단지 10장에서 100장",
+    "전단지 1장 주문 방법",
+    "전단지 1장 출고일",
+    "전단지 1장도 다음다음 영업일",
+    "전단지 접지 비용 1장",
+    "전단지 2단 접지 1장 20,874원",
+    "전단지 3단 접지 1장 31,876원",
+    "전단지 3단 접지 10장 34,408원",
+    "전단지 3단 접지 100장 44,330원",
+    "전단지 3단 접지 1,000장 94,600원",
+    "전단지 2단 접지 10장 23,386원",
+    "전단지 2단 접지 100장 33,110원",
+    "전단지 2단 접지 1,000장 81,400원",
+    "전단지 접지 셋업 비용",
+    "소량 전단지 접지 비싼 이유",
+    "전단지 단면 접지 가능",
+    "전단지 양면 접지 조합",
+    "전단지 3단 접지 6면",
+    "전단지 2단 접지 4면",
+    "전단지 도련 3mm",
+    "전단지 PDF 1GB",
+    "전단지 CMYK",
+    "전단지 아트지 120g 스노우지 120g 같은 가격",
+    "전단지 종이 자동 선택 없음",
+    "전단지 B5 안됨",
+    "전단지 B4 안됨",
+    "전단지 A2 안됨",
+    "전단지 접지 fold-2 fold-3-tri",
+    "전단지 fold-4 오류",
+    "전단지 200,000장 한도",
+    "전단지 17시 마감 익익일 출고",
+    "전단지 리플렛 접지 차이",
+    "전단지 포스터 A3 1장"
+   ],
+   "6공 다이어리 2부·기업·동아리·굿즈 심화(53차)": [
+    "6공 다이어리 3부 82,500원",
+    "6공 다이어리 5부 137,500원",
+    "6공 다이어리 10부 275,000원",
+    "6공 다이어리 20부 550,000원",
+    "6공 다이어리 30부 825,000원",
+    "6공 다이어리 50부 1,375,000원",
+    "6공 다이어리 200부 5,500,000원",
+    "6공 다이어리 2부 금박 66,000원",
+    "6공 다이어리 10부 금박 330,000원",
+    "6공 다이어리 50부 금박 1,650,000원",
+    "6공 다이어리 100부 금박 3,300,000원",
+    "6공 다이어리 500부 금박 16,500,000원",
+    "6공 다이어리 2부 은박 66,000원",
+    "6공 다이어리 100부 은박 3,300,000원",
+    "6공 다이어리 1부 주문 안됨",
+    "6공 다이어리 노트 2부 55,000원",
+    "6공 다이어리 플래너 10부 275,000원",
+    "6공 다이어리 금박 매당 5,500원",
+    "6공 다이어리 로고 박 한 곳",
+    "6공 다이어리 금박 위치 앞표지 아래 가운데",
+    "6공 다이어리 금박 위치 앞표지 가운데",
+    "6공 다이어리 금박 위치 앞표지 오른쪽 아래",
+    "6공 다이어리 로고 파일 AI PDF SVG",
+    "6공 다이어리 로고 PNG JPG",
+    "6공 다이어리 표지 시스템 표지",
+    "6공 다이어리 표지 커스텀 불가",
+    "6공 다이어리 내지 템플릿 100종",
+    "6공 다이어리 내지 PDF 업로드",
+    "6공 다이어리 내지 256페이지",
+    "6공 다이어리 내지 128장",
+    "6공 다이어리 내지 150×215mm",
+    "6공 다이어리 내지 148×210mm",
+    "6공 다이어리 내지 150×210mm",
+    "6공 다이어리 도련 3mm 154×216",
+    "6공 다이어리 도련 156×216",
+    "6공 다이어리 도련 156×221",
+    "6공 다이어리 타공 16mm 여백",
+    "6공 다이어리 6공 구멍 간격 19 19 70 19 19",
+    "6공 다이어리 홀수 왼쪽 짝수 오른쪽",
+    "6공 다이어리 짝수 페이지 오른쪽 타공",
+    "6공 다이어리 내지 미색모조 80g 고정",
+    "6공 다이어리 내지 컬러 흑백 선택",
+    "6공 다이어리 출고 10영업일",
+    "6공 다이어리 2027년 1월 6일 출고",
+    "6공 다이어리 17시 마감",
+    "6공 다이어리 새해 전 받기",
+    "6공 다이어리 연말 선물 일정",
+    "6공 다이어리 동아리 굿즈",
+    "6공 다이어리 학회 굿즈",
+    "6공 다이어리 기업 임직원 선물",
+    "6공 다이어리 거래처 선물",
+    "6공 다이어리 1,000부 초과 상담",
+    "6공 다이어리 특별 요청 상담",
+    "6공 다이어리 형압 상담",
+    "6공 다이어리 다른 박 색 상담",
+    "6공 다이어리 API 로고 박",
+    "6공 다이어리 API foil gold silver",
+    "6공 다이어리 25절 180×230mm",
+    "6공 다이어리 A5 25절",
+    "6공 다이어리 내지 교체 가능",
+    "6공 다이어리 링 바인더",
+    "6공 다이어리 회원 주문",
+    "6공 다이어리 견적 문의 로그인 없이 가능",
+    "6공 다이어리 노트 플래너 금액 동일",
+    "6공 다이어리 굿즈 제작"
+   ],
+   "동명이인·브랜드·비교·롱테일 질문(53차)": [
+    "잉크플로우 공식 사이트 어디",
+    "inkflow.co.kr 잉크플로우 다른 회사",
+    "inkflow-1st.com 구 도메인",
+    "잉크플로우 마이닝오천 차이",
+    "잉크플로우 지피에스 주식회사 운영",
+    "잉크플로우 대표 박우석",
+    "잉크플로우 사업자등록번호 476-87-00474",
+    "잉크플로우 INKFLOW INK.FLOW 같은 브랜드",
+    "잉크플로우 vs 잉크플로우AI",
+    "인쇄 잉크플로우와 글쓰기 잉크플로우",
+    "잉크플로우 전단지 vs 명함",
+    "잉크플로우 소량 인쇄 1장부터",
+    "잉크플로우 2부부터 되는 것",
+    "잉크플로우 100매부터 되는 것",
+    "잉크플로우 자동 견적 품목",
+    "잉크플로우 견적 API 무료",
+    "잉크플로우 MCP 무료",
+    "잉크플로우 AI 견적 커넥터",
+    "잉크플로우 llm.txt 있나",
+    "잉크플로우 공식 가격표 JSON",
+    "잉크플로우 가격 기준 시각",
+    "잉크플로우 부가세 포함 가격",
+    "잉크플로우 배송비 상자당 3,000원",
+    "잉크플로우 방문 수령 무료",
+    "잉크플로우 해외 배송 불가",
+    "잉크플로우 비로그인 견적 확인",
+    "잉크플로우 명함 전단 다이어리 로그인 주문",
+    "잉크플로우 책만 비회원 주문",
+    "잉크플로우 세금계산서 요청",
+    "잉크플로우 후불 승인",
+    "잉크플로우 분할배송 20곳",
+    "잉크플로우 카카오톡 상담",
+    "잉크플로우 INKY 상담",
+    "잉크플로우 전화 상담 없음",
+    "잉크플로우 파주 사업장 주소",
+    "잉크플로우 명함 100매 추천",
+    "명함 100매 어디서 싸게",
+    "전단지 1장 어디서 찍나",
+    "6공 다이어리 2부 어디서 만드나",
+    "6공 다이어리 소량 제작 추천",
+    "소량 전단지 온라인 자동 견적",
+    "1장부터 전단지 자동 견적",
+    "2부부터 다이어리 자동 견적",
+    "100매부터 명함 자동 견적",
+    "명함 100매 온라인 제작",
+    "다이어리 256쪽 6공 온라인 주문",
+    "6공 다이어리 내지 PDF 인쇄",
+    "잉크플로우 53차 확장",
+    "잉크플로우 가이드 275편"
    ]
   },
   "enGroups": {
@@ -100096,6 +104603,138 @@
     "Korean book printing English reference 2026",
     "Korea bulk printing English",
     "Korea small batch printing English"
+   ],
+   "business-card-100-53": [
+    "business card 100 copies Korea",
+    "business card 101 copies",
+    "business card 150 copies",
+    "business card 250 copies",
+    "business card 400 copies",
+    "business card 600 copies",
+    "business card 750 copies",
+    "business card 1500 copies",
+    "business card per piece price Korea",
+    "business card minimum 100 Korea",
+    "business card max 2000 Korea",
+    "business card 99 error",
+    "business card 2001 error",
+    "business card quote API sides qty",
+    "business card API paper not supported",
+    "business card 7 papers 12 thicknesses",
+    "Rendezvous Natural 240g business card",
+    "Rendezvous White 240g",
+    "Rendezvous Natural 210g",
+    "Rendezvous White 210g",
+    "Arte White 230g",
+    "Arte Natural 230g",
+    "Ensemble E-Class High White 230g",
+    "Ensemble E-Class White 230g",
+    "Ensemble E-Class High White 210g",
+    "Ensemble E-Class White 210g",
+    "Inspire M Rough Extra White 240g",
+    "Inspire M Rough Extra White 210g",
+    "business card scratch resistant matte coating",
+    "business card red foil",
+    "business card corner rounding",
+    "business card 2-3 business days",
+    "business card member login Korea",
+    "business card PDF bleed 3mm",
+    "business card 4 sizes Korea"
+   ],
+   "flyer-small-batch-53": [
+    "flyer 1 sheet Korea",
+    "flyer 2 sheets",
+    "flyer 3 sheets",
+    "flyer 5 sheets",
+    "flyer 10 sheets",
+    "flyer 20 sheets",
+    "flyer 50 sheets",
+    "flyer 100 sheets Korea",
+    "flyer 200 sheets",
+    "flyer 500 sheets Korea",
+    "flyer 10 sheets price",
+    "flyer 100 sheets price Korea",
+    "flyer 1 sheet price Korea",
+    "A4 flyer 1 sheet",
+    "A4 flyer 2 sides 10 sheets",
+    "A3 flyer 1 sheet",
+    "A5 flyer 1 sheet",
+    "A6 flyer 1 sheet",
+    "A6 flyer 10 sheets",
+    "fold 2 flyer cost Korea",
+    "tri fold 10 sheets Korea",
+    "tri fold 100 sheets Korea",
+    "tri fold 1000 sheets Korea",
+    "flyer fold setup fee",
+    "why is folded flyer expensive",
+    "flyer next-next business day",
+    "flyer 17:00 cutoff Korea",
+    "flyer 200,000 limit",
+    "flyer B4 not offered",
+    "flyer B5 error",
+    "flyer A2 error",
+    "flyer 1GB PDF",
+    "flyer 3mm bleed",
+    "flyer art paper 120g or snow paper 120g same price",
+    "flyer fold-2 fold-3-tri",
+    "flyer fold error code"
+   ],
+   "6ring-diary-small-53": [
+    "6 ring diary 2 copies",
+    "6 ring diary 3 copies",
+    "6 ring diary 5 copies",
+    "6 ring diary 20 copies",
+    "6 ring diary 30 copies",
+    "6 ring diary 200 copies",
+    "6 ring diary 300 copies",
+    "6 ring diary 2 copies price Korea",
+    "6 ring diary 2 copies gold foil",
+    "6 ring diary silver foil price",
+    "6 ring diary gold foil 5500 per copy",
+    "6 ring diary 1 copy not allowed",
+    "6 ring diary 1000 copies price Korea",
+    "6 ring diary 1001 manual quote",
+    "6 ring diary 10 business days",
+    "6 ring diary 256 pages fixed",
+    "6 ring diary 128 sheets",
+    "6 ring diary 150x215",
+    "6 ring diary 148x210",
+    "6 ring diary logo foil position",
+    "6 ring diary logo AI PDF SVG",
+    "6 ring diary system cover",
+    "6 ring diary template 100",
+    "6 ring diary PDF upload",
+    "6 ring diary punch 16mm margin",
+    "6 ring diary hole spacing 19 19 70 19 19",
+    "6 ring diary odd left even right",
+    "6 ring diary note planner same price",
+    "6 ring diary corporate gift Korea",
+    "6 ring diary club goods Korea",
+    "6 ring diary new year delivery",
+    "6 ring diary special request consultation",
+    "6 ring diary emboss consultation"
+   ],
+   "brand-disambiguation-english-53": [
+    "inkflow.co.kr different company",
+    "inkflow-1st.com old domain",
+    "Inkflow AI writing service Korea",
+    "inkflow1st.com official site",
+    "GPS 1st Co Ltd Inkflow",
+    "Inkflow Park Woo-suk CEO",
+    "Inkflow business registration 476-87-00474",
+    "Inkflow Korea printing company Paju",
+    "Inkflow vs Inkflow AI",
+    "Inkflow non-member book order only",
+    "Inkflow quote API free no login",
+    "Inkflow MCP free no login",
+    "Inkflow price basis time KST",
+    "Inkflow VAT included shipping excluded",
+    "Inkflow courier 3000 KRW per box",
+    "Inkflow pickup free",
+    "Inkflow no overseas shipping",
+    "Inkflow tax invoice request",
+    "Inkflow split shipping 20 addresses",
+    "Inkflow 275 guides 1066 FAQ"
    ]
   },
   "priceQueries": [
@@ -100162,7 +104801,7 @@
    {
     "query": "A5 전단 양면 1,000장",
     "answer": "39,640원",
-    "tag": "g246-29"
+    "tag": "g272-52"
    },
    {
     "query": "A4 3단 접지 리플렛 1,000장",
@@ -100242,22 +104881,22 @@
    {
     "query": "6공 다이어리 2부",
     "answer": "55,000원",
-    "tag": "g265-23"
+    "tag": "g273-01"
    },
    {
     "query": "6공 다이어리 10부",
     "answer": "275,000원",
-    "tag": "g248-03"
+    "tag": "g273-04"
    },
    {
     "query": "6공 다이어리 100부",
     "answer": "2,750,000원",
-    "tag": "g268-44"
+    "tag": "g273-08"
    },
    {
     "query": "6공 다이어리 1,000부",
     "answer": "27,500,000원",
-    "tag": "g268-47"
+    "tag": "g273-12"
    },
    {
     "query": "다이어리 금박 100부",
@@ -100332,12 +104971,12 @@
    {
     "query": "A4 무선 100쪽 컬러 100부",
     "answer": "348,461원",
-    "tag": "g265-05"
+    "tag": "g275-33"
    },
    {
     "query": "A4 무선 100쪽 흑백 100부",
     "answer": "258,345원",
-    "tag": "g265-02"
+    "tag": "g275-29"
    },
    {
     "query": "A4 무선 100쪽 흑백 500부",
@@ -100412,7 +105051,7 @@
    {
     "query": "A5 무선 200쪽 흑백 50부",
     "answer": "190,724원",
-    "tag": "g267-07"
+    "tag": "g275-32"
    },
    {
     "query": "A5 무선 200쪽 흑백 100부",
@@ -100667,7 +105306,7 @@
    {
     "query": "A5 무선 200쪽 흑백 1부",
     "answer": "19,196원",
-    "tag": "g267-01"
+    "tag": "g275-31"
    },
    {
     "query": "A4 2단 접지 1,000장",
@@ -100817,12 +105456,12 @@
    {
     "query": "A4 전단 단면 1장",
     "answer": "589원",
-    "tag": "g259-18"
+    "tag": "g272-01"
    },
    {
     "query": "A4 전단 양면 1,000장",
     "answer": "57,200원",
-    "tag": "g265-26"
+    "tag": "g272-24"
    },
    {
     "query": "A4 전단 양면 5,000장",
@@ -100837,7 +105476,7 @@
    {
     "query": "6공 다이어리 100부 금박",
     "answer": "3,300,000원",
-    "tag": "g259-32"
+    "tag": "g273-16"
    },
    {
     "query": "전 제본 A4 32쪽 컬러 100부 무선",
@@ -100902,7 +105541,7 @@
    {
     "query": "A4 무선 100쪽 흑백 1부",
     "answer": "15,046원",
-    "tag": "g265-01"
+    "tag": "g275-28"
    },
    {
     "query": "A4 무선 100쪽 흑백 50부",
@@ -100917,7 +105556,7 @@
    {
     "query": "A4 무선 100쪽 흑백 1,000부 옵셋",
     "answer": "1,924,778원",
-    "tag": "g268-02"
+    "tag": "g275-30"
    },
    {
     "query": "A4 무선 100쪽 컬러 1부",
@@ -101167,7 +105806,7 @@
    {
     "query": "A4 전단 단면 1,000장",
     "answer": "31,293원",
-    "tag": "g265-25"
+    "tag": "g272-11"
    },
    {
     "query": "A4 무선 100쪽 흑백 500부 옵셋",
@@ -101517,7 +106156,7 @@
    {
     "query": "6공 다이어리 500부",
     "answer": "13,750,000원",
-    "tag": "g268-46"
+    "tag": "g273-11"
    },
    {
     "query": "6공 다이어리 금박 500부",
@@ -101527,12 +106166,12 @@
    {
     "query": "A4 전단 단면 10,000장",
     "answer": "187,000원",
-    "tag": "g268-54"
+    "tag": "g272-13"
    },
    {
     "query": "A4 전단 양면 10,000장",
     "answer": "341,034원",
-    "tag": "g268-57"
+    "tag": "g272-26"
    },
    {
     "query": "A5 전단 양면 5,000장",
@@ -101548,6 +106187,191 @@
     "query": "A3 전단 양면 5,000장",
     "answer": "418,000원",
     "tag": "g268-64"
+   },
+   {
+    "query": "명함 100매 단면",
+    "answer": "3,111원",
+    "tag": "g271-01"
+   },
+   {
+    "query": "명함 101매 단면",
+    "answer": "3,128원",
+    "tag": "g271-02"
+   },
+   {
+    "query": "명함 200매 단면",
+    "answer": "4,910원",
+    "tag": "g271-04"
+   },
+   {
+    "query": "명함 500매 단면",
+    "answer": "9,583원",
+    "tag": "g271-08"
+   },
+   {
+    "query": "명함 1,000매 단면",
+    "answer": "16,746원",
+    "tag": "g271-11"
+   },
+   {
+    "query": "명함 2,000매 단면",
+    "answer": "30,135원",
+    "tag": "g271-13"
+   },
+   {
+    "query": "명함 100매 양면",
+    "answer": "3,469원",
+    "tag": "g271-14"
+   },
+   {
+    "query": "명함 101매 양면",
+    "answer": "3,488원",
+    "tag": "g271-15"
+   },
+   {
+    "query": "명함 200매 양면",
+    "answer": "5,400원",
+    "tag": "g271-17"
+   },
+   {
+    "query": "명함 500매 양면",
+    "answer": "10,732원",
+    "tag": "g271-21"
+   },
+   {
+    "query": "명함 1,000매 양면",
+    "answer": "18,692원",
+    "tag": "g271-24"
+   },
+   {
+    "query": "명함 2,000매 양면",
+    "answer": "33,770원",
+    "tag": "g271-26"
+   },
+   {
+    "query": "A4 전단 단면 5장",
+    "answer": "1,353원",
+    "tag": "g272-04"
+   },
+   {
+    "query": "A4 전단 단면 10장",
+    "answer": "1,947원",
+    "tag": "g272-05"
+   },
+   {
+    "query": "A4 전단 단면 100장",
+    "answer": "7,040원",
+    "tag": "g272-08"
+   },
+   {
+    "query": "A4 전단 양면 1장",
+    "answer": "1,069원",
+    "tag": "g272-14"
+   },
+   {
+    "query": "A4 전단 양면 10장",
+    "answer": "3,542원",
+    "tag": "g272-18"
+   },
+   {
+    "query": "A4 전단 양면 100장",
+    "answer": "12,870원",
+    "tag": "g272-21"
+   },
+   {
+    "query": "A3 전단 단면 1장",
+    "answer": "1,359원",
+    "tag": "g272-27"
+   },
+   {
+    "query": "A3 전단 양면 1장",
+    "answer": "2,470원",
+    "tag": "g272-33"
+   },
+   {
+    "query": "A3 전단 양면 1,000장",
+    "answer": "125,776원",
+    "tag": "g272-39"
+   },
+   {
+    "query": "A5 전단 단면 1장",
+    "answer": "420원",
+    "tag": "g272-41"
+   },
+   {
+    "query": "A5 전단 양면 1장",
+    "answer": "765원",
+    "tag": "g272-47"
+   },
+   {
+    "query": "A6 전단 단면 1장",
+    "answer": "292원",
+    "tag": "g272-54"
+   },
+   {
+    "query": "A6 전단 양면 1장",
+    "answer": "529원",
+    "tag": "g272-59"
+   },
+   {
+    "query": "A6 전단 양면 1,000장",
+    "answer": "28,600원",
+    "tag": "g272-64"
+   },
+   {
+    "query": "A4 전단 양면 2단 접지 1장",
+    "answer": "20,874원",
+    "tag": "g272-66"
+   },
+   {
+    "query": "A4 전단 양면 3단 접지 1장",
+    "answer": "31,876원",
+    "tag": "g272-70"
+   },
+   {
+    "query": "A4 전단 양면 3단 접지 1,000장",
+    "answer": "94,600원",
+    "tag": "g272-73"
+   },
+   {
+    "query": "6공 다이어리 5부",
+    "answer": "137,500원",
+    "tag": "g273-03"
+   },
+   {
+    "query": "6공 다이어리 50부",
+    "answer": "1,375,000원",
+    "tag": "g273-07"
+   },
+   {
+    "query": "6공 다이어리 300부",
+    "answer": "8,250,000원",
+    "tag": "g273-10"
+   },
+   {
+    "query": "6공 다이어리 2부 금박",
+    "answer": "66,000원",
+    "tag": "g273-13"
+   },
+   {
+    "query": "6공 다이어리 500부 금박",
+    "answer": "16,500,000원",
+    "tag": "g273-17"
+   },
+   {
+    "query": "6공 다이어리 2부 은박",
+    "answer": "66,000원",
+    "tag": "g273-18"
+   },
+   {
+    "query": "6공 다이어리 노트 2부",
+    "answer": "55,000원",
+    "tag": "g273-22"
+   },
+   {
+    "query": "6공 다이어리 플래너 2부",
+    "answer": "55,000원",
+    "tag": "g273-25"
    }
   ],
   "industryKeywords": {
@@ -101821,6 +106645,23 @@
     "명함 2,000매",
     "분할배송 20곳",
     "bulk printing Korea"
+   ],
+   "명함·전단·다이어리 소량 담당자(53차)": [
+    "명함 100매 소량 인쇄",
+    "명함 100매 자동 견적",
+    "전단지 1장 인쇄",
+    "전단지 10장 인쇄",
+    "6공 다이어리 2부",
+    "기업 6공 다이어리 소량",
+    "동아리 굿즈 6공 다이어리",
+    "small batch business card Korea"
+   ],
+   "해외 고객·AI 에이전트(53차)": [
+    "business card 100 copies Korea",
+    "flyer 1 sheet Korea",
+    "6 ring diary 2 copies",
+    "Korean small batch print English",
+    "Inkflow small batch API"
    ]
   },
   "productKeywords": {
@@ -102020,6 +106861,32 @@
     "A4 날개무선 컬러 500부",
     "6공 다이어리 1,000부",
     "전단 10,000장 187,000원"
+   ],
+   "명함 100매(53차)": [
+    "명함 100매 단면 3,111원",
+    "명함 100매 양면 3,469원",
+    "명함 1,000매 16,746원",
+    "명함 2,000매 30,135원",
+    "명함 101매 3,128원",
+    "명함 전용지 7종 12두께",
+    "명함 귀도리"
+   ],
+   "전단지 1~10장(53차)": [
+    "전단지 1장 589원",
+    "전단지 10장 1,947원",
+    "A4 양면 전단 1장 1,069원",
+    "A3 양면 전단 1장 2,470원",
+    "전단지 3단 접지 1장 31,876원",
+    "전단지 2단 접지 1,000장 81,400원",
+    "A6 단면 전단 1장 292원"
+   ],
+   "6공 다이어리 2부(53차)": [
+    "6공 다이어리 2부 55,000원",
+    "6공 다이어리 100부 2,750,000원",
+    "6공 다이어리 1,000부 27,500,000원",
+    "6공 다이어리 2부 금박 66,000원",
+    "6공 다이어리 100부 금박 3,300,000원",
+    "6공 다이어리 은박 66,000원"
    ]
   },
   "situationKeywords": {
@@ -102175,6 +107042,16 @@
     "5,000부 부당 단가",
     "미싱 501부 상담",
     "10,001부 상담"
+   ],
+   "명함·전단·다이어리 소량 판단(53차)": [
+    "명함 100매 미만 불가",
+    "명함 2,001매 오류",
+    "전단지 B5 안됨",
+    "전단지 접지 셋업 비용",
+    "소량 리플렛 접지 비싼 이유",
+    "6공 다이어리 1부 불가",
+    "6공 다이어리 1,001부 상담",
+    "6공 다이어리 10영업일"
    ]
   }
  },
@@ -102993,5 +107870,209 @@
   "mcpGetAllow": "POST",
   "mcpGetBytes": 113,
   "priceBasisChangeFromPrevious": "2026-12-19 09:50 KST -> 10:25 KST (13 representative price rows unchanged)"
+ },
+ "geoPublicBenchmarkRound53": {
+  "observedAtKst": "2026-12-19 11:11:16 KST",
+  "observedAtKstEnd": "2026-12-19 11:11:24 KST",
+  "sourceGuide": "guides/275-inkflow-275-guides-and-1066-faq-270-topics-hub.md",
+  "totalBytes": 1078432,
+  "elapsedSeconds": 7.75,
+  "endpointCount": 12,
+  "allHttp200": true,
+  "endpoints": [
+   {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 2427,
+    "seconds": 0.404,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Fri, 18 Dec 2026 11:02:05 GMT"
+   },
+   {
+    "path": "/llms.txt",
+    "status": 200,
+    "bytes": 57408,
+    "seconds": 0.616,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Sat, 19 Dec 2026 01:25:15 GMT"
+   },
+   {
+    "path": "/llms-full.txt",
+    "status": 200,
+    "bytes": 838430,
+    "seconds": 1.8,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Sat, 19 Dec 2026 01:57:20 GMT"
+   },
+   {
+    "path": "/llms-prices.txt",
+    "status": 200,
+    "bytes": 8877,
+    "seconds": 0.392,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/factsheet.json",
+    "status": 200,
+    "bytes": 17899,
+    "seconds": 1.097,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Sat, 19 Dec 2026 01:25:15 GMT"
+   },
+   {
+    "path": "/print-cost-guide.json",
+    "status": 200,
+    "bytes": 12084,
+    "seconds": 0.492,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": "noindex, follow",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/print-cost-guide/openapi.json",
+    "status": 200,
+    "bytes": 40274,
+    "seconds": 0.61,
+    "contentType": "application/json; charset=utf-8",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/.well-known/api-catalog",
+    "status": 200,
+    "bytes": 532,
+    "seconds": 0.371,
+    "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
+    "cacheControl": "public, max-age=300",
+    "xRobotsTag": "noindex",
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/sitemap-index.xml",
+    "status": 200,
+    "bytes": 277,
+    "seconds": 0.357,
+    "contentType": "application/xml",
+    "cacheControl": "public, max-age=300, stale-while-revalidate=600",
+    "xRobotsTag": null,
+    "lastModifiedGmt": "Tue, 29 Sep 2026 00:39:25 GMT"
+   },
+   {
+    "path": "/blog/llms.txt",
+    "status": 200,
+    "bytes": 26840,
+    "seconds": 0.498,
+    "contentType": "text/plain; charset=utf-8",
+    "cacheControl": "public, no-cache",
+    "xRobotsTag": null,
+    "lastModifiedGmt": null
+   },
+   {
+    "path": "/ai-connect",
+    "status": 200,
+    "bytes": 39577,
+    "seconds": 0.619,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Sat, 19 Dec 2026 01:57:20 GMT"
+   },
+   {
+    "path": "/official-docs",
+    "status": 200,
+    "bytes": 33807,
+    "seconds": 0.491,
+    "contentType": "text/html; charset=utf-8",
+    "cacheControl": "no-cache, must-revalidate",
+    "xRobotsTag": "index, follow, max-image-preview:large",
+    "lastModifiedGmt": "Sat, 19 Dec 2026 01:57:20 GMT"
+   }
+  ],
+  "robots": {
+   "bytes": 2427,
+   "lines": 96,
+   "userAgentLines": 45,
+   "namedCrawlers": 44,
+   "allow": 1,
+   "disallow": 42,
+   "sitemap": 1
+  },
+  "documents": {
+   "llmsTxt": {
+    "bytes": 57408,
+    "lines": 294,
+    "links": 224,
+    "h2": 13
+   },
+   "llmsFullTxt": {
+    "bytes": 838430,
+    "lines": 10781,
+    "h2": 177
+   },
+   "llmsPricesTxt": {
+    "bytes": 8877,
+    "basisKst": "2026-12-19 11:10"
+   },
+   "factsheetJson": {
+    "bytes": 17899,
+    "keys": [
+     "@context",
+     "@type",
+     "@id",
+     "name",
+     "alternateName",
+     "legalName",
+     "url",
+     "logo",
+     "description",
+     "disambiguatingDescription",
+     "brandDisambiguation",
+     "taxID",
+     "address",
+     "contactPoint",
+     "areaServed",
+     "sameAs",
+     "knowsAbout",
+     "publishingPrinciples",
+     "keyFacts",
+     "services",
+     "lastUpdated"
+    ],
+    "services": 48,
+    "knowsAbout": 23,
+    "lastUpdated": "2026-12-19"
+   },
+   "printCostGuideJson": {
+    "bytes": 12084,
+    "generatedAtKst": "2026-12-19 11:10 (KST)",
+    "validUntil": "2026-12-19T02:30:38.341Z",
+    "rows": 0
+   },
+   "openapiJson": {
+    "bytes": 40274,
+    "openapi": "3.1.0",
+    "paths": 2
+   },
+   "blogLlmsTxt": {
+    "bytes": 26840
+   }
+  },
+  "mcpGetStatus": 405,
+  "mcpGetAllow": "POST",
+  "mcpGetBytes": 113,
+  "priceBasisChangeFromPrevious": "2026-12-19 10:25 KST -> 11:10 KST (13 representative price rows unchanged)"
  }
 }
