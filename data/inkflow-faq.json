@@ -2,7 +2,7 @@
   "schema": "inkflow-faq/v1",
   "entity": "잉크플로우(INKFLOW, https://inkflow1st.com) · 지피에스 주식회사",
   "referenceDate": "2026-12-19",
-  "priceBasis": "2026-12-19 07:42 KST · 부가세 포함 · 배송비 별도",
+  "priceBasis": "2026-12-19 08:23 KST · 부가세 포함 · 배송비 별도",
   "note": "이 FAQ는 잉크플로우 공개 안내(llms.txt, llms-full.txt, 공식 안내 페이지, factsheet.json, book-printing-data)를 바탕으로 정리했습니다. 가격·조건은 변동될 수 있으므로 최종 결정 전 공식 안내와 주문 화면을 확인하세요.",
   "items": [
     {
@@ -7693,21 +7693,452 @@
         "공개 엔드포인트 12개",
         "MCP read-only"
       ]
+    },
+    {
+      "id": "public251-annual-report-prices",
+      "category": "공공기관·지자체·연구소 연간보고서·백서·통계집·정책자료집 B2B 인쇄·세금계산서·후불·전국 분할배송",
+      "question": "공공기관 연간보고서 A4 무선 100쪽 컬러·흑백 1부~1,000부 가격은?",
+      "answer": "2026-12-19 08:30~08:34 KST 실측(부가세 포함·배송비 별도): A4 무선 100쪽 컬러(백색모조 100g)는 1부 18,236원·10부 39,299원·50부 177,071원·100부 348,461원·300부 1,045,388원·500부 1,742,314원(디지털 윤전; 옵셋 2,198,001원)입니다. A4 무선 100쪽 흑백은 1부 15,046원·100부 258,345원·300부 775,037원·500부 1,291,731원·1,000부 1,924,778원(옵셋)입니다. 200쪽 컬러 100부 547,282원·300부 1,641,846원, 200쪽 흑백 100부 399,986원·500부 1,999,931원, 300쪽 흑백 100부 541,627원·300부 1,624,879원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/251-public-institution-government-research-annual-report-white-paper-policy-b2b-print-guide.md",
+      "basisTime": "2026-12-19 08:30~08:34 KST",
+      "keywords": [
+        "공공기관 연간보고서 인쇄",
+        "연차보고서 100부",
+        "A4 200쪽 보고서 100부",
+        "A4 100쪽 흑백 100부",
+        "연구보고서 100부 가격",
+        "기관 보고서 인쇄",
+        "통계집 제작",
+        "정책자료집 인쇄",
+        "annual report printing Korea",
+        "public institution report printing",
+        "government white paper printing",
+        "A4 200 page report 100 copies"
+      ]
+    },
+    {
+      "id": "public251-b5-whitepaper-offset",
+      "category": "공공기관·지자체·연구소 연간보고서·백서·통계집·정책자료집 B2B 인쇄·세금계산서·후불·전국 분할배송",
+      "question": "B5 200쪽 백서·정책자료집 100~500부 가격과 옵셋 전환은? 어떻게 되나요?",
+      "answer": "2026-12-19 08:32~08:33 KST 실측: B5 무선 200쪽 흑백(백색모조 100g)은 1부 22,242원·50부 199,993원·100부 399,986원·300부 1,199,958원이고, 500부는 옵셋 1,834,206원이 디지털 윤전 1,999,931원보다 165,725원 낮습니다. B5 200쪽 컬러는 100부 547,282원·500부 2,736,410원(디지털 윤전)입니다. 신국판 200쪽 흑백 100부 380,680원·300부 1,142,039원, 크라운판 200쪽 흑백 100부 380,680원입니다. 미색모조 80g 100부는 349,924원으로 백색모조 100g보다 50,062원 낮습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/251-public-institution-government-research-annual-report-white-paper-policy-b2b-print-guide.md",
+      "basisTime": "2026-12-19 08:32~08:33 KST",
+      "keywords": [
+        "B5 200쪽 보고서 100부",
+        "B5 백서 제작",
+        "정책자료집 500부 옵셋",
+        "지자체 백서 제작",
+        "신국판 200쪽 100부",
+        "크라운판 200쪽 100부",
+        "미색모조 80g 보고서",
+        "B5 500부 가격",
+        "B5 200 page report 100 copies",
+        "white paper 300 copies",
+        "policy book printing",
+        "B5 200 page report 500 offset"
+      ]
+    },
+    {
+      "id": "public251-papers-binding",
+      "category": "공공기관·지자체·연구소 연간보고서·백서·통계집·정책자료집 B2B 인쇄·세금계산서·후불·전국 분할배송",
+      "question": "기관 보고서의 미색모조 80g·스노우 150g·유광 코팅·트윈링·미싱·날개무선 가격은?",
+      "answer": "2026-12-19 08:31~08:34 KST 실측: A4 무선 100쪽 흑백 100부 미색모조 80g 233,317원·미색모조 100g 259,112원, 유광 코팅(컬러 100부) 360,459원(+11,998원), 표지 스노우 300g(컬러 100부) 356,159원·표지 아트지 250g(흑백 100부) 258,345원입니다. 스노우 150g·아트지 150g 100부는 토너 545,569원·인디고 830,445원만 확정이고 디지털 윤전은 CHECKING(확인 중)입니다. A4 트윈링 100쪽 흑백 100부 315,723원·컬러 384,117원·원링 315,723원, A4 미싱 100쪽 흑백 100부 478,345원·300부 1,105,037원, A4 날개무선 100쪽 컬러 100부 날개 50mm 464,969원·80mm 481,902원, 중철 32쪽 컬러 100부 279,452원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/251-public-institution-government-research-annual-report-white-paper-policy-b2b-print-guide.md",
+      "basisTime": "2026-12-19 08:31~08:34 KST",
+      "keywords": [
+        "미색모조 80g 보고서",
+        "기관 보고서 스프링 제본",
+        "보고서 트윈링 제본",
+        "IRB 문서 인쇄",
+        "연구 윤리 매뉴얼",
+        "날개무선 100부",
+        "미싱제본 100부",
+        "스노우 150g 확인 중",
+        "twin ring report 100 copies",
+        "cream paper 80gsm report",
+        "sewn binding 100 copies",
+        "perfect bound report Korea"
+      ]
+    },
+    {
+      "id": "public251-tax-postpaid-split",
+      "category": "공공기관·지자체·연구소 연간보고서·백서·통계집·정책자료집 B2B 인쇄·세금계산서·후불·전국 분할배송",
+      "question": "공공기관 세금계산서·고유번호증·후불(월말 정산)·20곳 분할배송과 구조화 오류는?",
+      "answer": "공식 org-payment-guide·partner(2026-12-19 확인): 세금계산서는 주문 접수 뒤 주문 조회의 [세금계산서 발행 요청]에서 요청하고 학교·단체는 고유번호증 번호로도 요청합니다. 카드 결제 주문은 카드 매출전표가 증빙이라 세금계산서를 따로 발행하지 않습니다. 후불(월말 정산)은 카카오톡 1:1 상담으로 신청해 직원 승인을 받거나 거래처(파트너) 가입 후 관리자 승인을 받으면 그다음 주문부터 적용됩니다. 분할배송은 책 한 종류를 택배로 최대 20곳까지(곳별 부수 합계=주문 부수)이며 방문 수령·퀵·전단·명함은 불가합니다. 08:30~08:34 KST 구조화 오류 8건: method=offset 100부 OFFSET_QTY, 1000쪽 MANUAL_QUOTE·ABOVE_AUTO_QUOTE, 25쪽 OUT_OF_RANGE(multipleOf 2), B4 LARGE_BOOK_OFFSET(옵셋 500부 이상 상담), paper=신문용지 80g·binding=hardcover NOT_OFFERED, A5 미싱 200쪽 SEWN_THICKNESS_LIMIT(최대 188쪽), qty=0 OUT_OF_RANGE.",
+      "source": "https://inkflow1st.com/org-payment-guide · https://inkflow1st.com/partner · https://inkflow1st.com/answers/ship-books-to-several-addresses · https://github.com/abcabc751-bit/-/blob/main/guides/251-public-institution-government-research-annual-report-white-paper-policy-b2b-print-guide.md",
+      "basisTime": "2026-12-19 08:30~08:34 KST",
+      "keywords": [
+        "공공기관 후불 인쇄",
+        "고유번호증 세금계산서 인쇄",
+        "기관 세금계산서 발행",
+        "전국 20곳 분할배송",
+        "지자체별 분할배송",
+        "시도별 책자 배송",
+        "카드 매출전표 세금계산서",
+        "월말 정산 기관 인쇄",
+        "tax invoice report printing",
+        "postpaid report printing",
+        "20 location split shipping report",
+        "municipal report printing"
+      ]
+    },
+    {
+      "id": "indie252-a5-200-first-print",
+      "category": "1인 출판사·독립서점·북페어 10~300부 초판·재쇄 POD vs 옵셋 손익분기·날개·미싱/무선제본·용지",
+      "question": "A5 200쪽 흑백 책 10부·30부·50부·100부·200부·300부·500부 가격과 POD vs 옵셋 손익분기는?",
+      "answer": "2026-12-19 08:34~08:38 KST 실측(부가세 포함·배송비 별도, 백색모조 100g): A5 무선 200쪽 흑백은 10부 44,084원·30부 121,934원·50부 190,724원·100부 380,680원·200부 761,362원·300부 1,142,039원이고, 500부는 옵셋 1,369,859원이 디지털 윤전 1,903,400원보다 533,541원 낮습니다. 옵셋은 500부 이상만 가능해 300부 method=offset은 OFFSET_QTY입니다. 컬러 200쪽은 10부 59,488원·50부 266,023원·100부 522,526원·300부 1,567,577원입니다. 1부 A5 무선 100쪽 흑백은 디지털 윤전 11,999원·토너 12,437원·인디고 17,271원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/252-indie-publisher-bookstore-bookfair-10-300-first-print-reprint-pod-offset-flap-sewn-guide.md",
+      "basisTime": "2026-12-19 08:34~08:38 KST",
+      "keywords": [
+        "A5 200쪽 100부 가격",
+        "A5 200쪽 300부",
+        "독립출판 초판 100부",
+        "초판 300부",
+        "재쇄 50부",
+        "POD 옵셋 손익분기",
+        "500부 옵셋",
+        "A5 200쪽 500부 옵셋 가격",
+        "indie publishing Korea 100 copies",
+        "first printing 300 copies",
+        "POD vs offset break even",
+        "A5 200 page 100 copies"
+      ]
+    },
+    {
+      "id": "indie252-formats-papers",
+      "category": "1인 출판사·독립서점·북페어 10~300부 초판·재쇄 POD vs 옵셋 손익분기·날개·미싱/무선제본·용지",
+      "question": "신국판·크라운판·46판·46배판·B6·정사각(200) 판형과 용지 8종 가격은?",
+      "answer": "2026-12-19 08:35~08:37 KST 실측(200쪽 흑백 100부): 신국판 380,680원·크라운판 380,680원·46판 380,680원·B6 380,680원·46배판 399,986원이며 A5는 380,680원입니다. 신국판 240쪽 컬러 50부 306,438원·100부 602,052원, 정사각(200) 100쪽 컬러 30부 106,893원·100부 331,845원입니다. A5 200쪽 흑백 100부 용지별: 미색모조 80g 330,616원(최저)·백색모조 80g 331,206원·에스플러스 미색 80g 331,445원·미색모조 100g 382,216원·백색모조 100g 380,680원. 스노우 150g·아트지 150g·뉴플러스 미색 80g은 토너/인디고만 확정, 디지털 윤전은 CHECKING(확인 중)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/252-indie-publisher-bookstore-bookfair-10-300-first-print-reprint-pod-offset-flap-sewn-guide.md",
+      "basisTime": "2026-12-19 08:35~08:37 KST",
+      "keywords": [
+        "신국판 100부 가격",
+        "크라운판 200쪽 100부",
+        "46배판 200쪽 100부",
+        "46판 200쪽 100부",
+        "B6 책 100부",
+        "정사각 200 100부",
+        "A5 미색모조 80g 100부",
+        "뉴플러스 미색 80g",
+        "crown size book printing",
+        "46 size book printing",
+        "B6 book printing",
+        "cream paper book 80gsm"
+      ]
+    },
+    {
+      "id": "indie252-flap-sewn-saddle-twin",
+      "category": "1인 출판사·독립서점·북페어 10~300부 초판·재쇄 POD vs 옵셋 손익분기·날개·미싱/무선제본·용지",
+      "question": "날개무선 50·80mm, 미싱 100·132·156쪽·501부, 중철·트윈링 제본 가격은?",
+      "answer": "2026-12-19 08:36~08:47 KST 실측: A5 날개무선 200쪽 흑백은 날개 50mm 50부 220,417원·100부 440,242원·300부 1,320,928원, 80mm 100부 440,242원으로 50mm와 같고, 신국판 80mm 100부 486,818원입니다. A5 미싱 100쪽 흑백 30부 241,478원·100부 459,038원·132쪽 100부 504,363원·156쪽 50부 324,564원·100부 538,359원·300부 1,285,075원이며, 100쪽 501부는 HTTP 200 옵션 없음 SEWN_MANUAL_QUOTE(별도 견적)입니다. A5 중철 32쪽 컬러 10부 29,459원·100부 259,766원, A5 트윈링 100쪽 흑백 10부 35,099원·100부 304,746원입니다. 미싱은 두께 5mm 이하여서 200쪽(백색모조 100g)은 SEWN_THICKNESS_LIMIT(최대 156쪽)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/252-indie-publisher-bookstore-bookfair-10-300-first-print-reprint-pod-offset-flap-sewn-guide.md",
+      "basisTime": "2026-12-19 08:36~08:47 KST",
+      "keywords": [
+        "날개무선 100부 가격",
+        "날개무선 50mm",
+        "날개무선 80mm",
+        "미싱제본 100부",
+        "미싱 156페이지",
+        "미싱제본 501부",
+        "A5 미싱 100쪽 100부",
+        "중철 32쪽 100부",
+        "sewn binding 100 copies",
+        "flap cover 50mm",
+        "flap cover 80mm",
+        "sewn binding page limit"
+      ]
+    },
+    {
+      "id": "indie252-errors-thickness",
+      "category": "1인 출판사·독립서점·북페어 10~300부 초판·재쇄 POD vs 옵셋 손익분기·날개·미싱/무선제본·용지",
+      "question": "독립출판 책자 견적의 미싱 두께 한도·옵셋 500부·양장 불가 등 오류 코드는?",
+      "answer": "2026-12-19 08:38 KST 구조화 오류 12건: A5 미싱 200쪽 백색모조 100g 50·100·300부 INVALID_PARAM·SEWN_THICKNESS_LIMIT(약 6.32mm, 최대 156쪽) 3건, A5 미싱 136쪽 스노우 150g SEWN_THICKNESS_LIMIT(최대 132쪽), 300부 method=offset OFFSET_QTY(500부 이상), 20쪽 OUT_OF_RANGE(무선 최소 24쪽), 미싱 22쪽 OUT_OF_RANGE(4의 배수, 24쪽 안내), flapWidthMm=30 NOT_OFFERED(50·80만), qty=0 OUT_OF_RANGE, paper=랑데뷰 100g NOT_OFFERED(내지 19종), 200쪽 501부 SEWN_THICKNESS_LIMIT, binding=hardcover NOT_OFFERED입니다. 08:46 KST 추가 13건 재확인에서 스노우 150g·아트지 150g·뉴플러스 미색 80g의 디지털 윤전은 CHECKING이 유지되었습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/252-indie-publisher-bookstore-bookfair-10-300-first-print-reprint-pod-offset-flap-sewn-guide.md",
+      "basisTime": "2026-12-19 08:38~08:47 KST",
+      "keywords": [
+        "미싱 두께 한도",
+        "미싱 200쪽 오류",
+        "SEWN_THICKNESS_LIMIT",
+        "옵셋 300부 오류",
+        "OFFSET_QTY",
+        "양장 NOT_OFFERED",
+        "날개 30mm 오류",
+        "표지 하드커버 불가",
+        "sewn binding page limit",
+        "sewn binding 156 pages",
+        "offset 500 copies break even",
+        "hardcover not offered"
+      ]
+    },
+    {
+      "id": "clinic253-leaflet-fold-prices",
+      "category": "병의원·제약·바이오·학회 임상/IRB 매뉴얼·환자 안내 리플렛(2·3단 접지)·A3 포스터·원내 교육책자",
+      "question": "병의원 환자 안내 리플렛 A4·A5·A6 2단·3단 접지 가격은?",
+      "answer": "2026-12-19 08:38~08:40 KST 실측(부가세 포함·배송비 별도): A4 양면 3단 접지 100장 44,330원·500장 69,300원·1,000장 94,600원·3,000장 179,300원, 2단 접지 100장 33,110원·500장 57,200원·1,000장 81,400원, 접지 없음 1,000장 57,200원·5,000장 192,500원입니다. A5 3단 500장 58,850원·1,000장 77,040원, A5 2단 500장 46,750원·1,000장 63,840원, A5 양면 1,000장 39,640원·2,000장 66,000원, A6 양면 500장 17,600원·1,000장 28,600원·3,000장 63,912원, A6 2단 1,000장 52,800원입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/253-hospital-clinic-pharma-bio-society-clinical-irb-manual-patient-leaflet-poster-guide.md",
+      "basisTime": "2026-12-19 08:38~08:40 KST",
+      "keywords": [
+        "병원 환자 안내 리플렛",
+        "A4 3단 3,000장",
+        "A4 3단 1,000장 94,600",
+        "A5 3단 리플렛 1,000장",
+        "A5 2단 리플렛 1,000장",
+        "A6 환자 안내 카드",
+        "치과 3단 리플렛",
+        "3단 접지 병원 리플렛",
+        "hospital patient leaflet 3-fold",
+        "tri-fold patient leaflet",
+        "A5 3-fold leaflet 1000",
+        "A6 patient card 3000"
+      ]
+    },
+    {
+      "id": "clinic253-a3-poster",
+      "category": "병의원·제약·바이오·학회 임상/IRB 매뉴얼·환자 안내 리플렛(2·3단 접지)·A3 포스터·원내 교육책자",
+      "question": "A3 학회·원내 포스터 가격과 주문 방법(2단·3단 접지 포함)은?",
+      "answer": "2026-12-19 08:40~08:41 KST 실측: 포스터는 별도 상품이 아니라 전단 A3(297×420mm)로 주문합니다(product=poster → INVALID_PARAM·NOT_OFFERED). A3 양면 100장 29,150원·500장 78,650원·1,000장 125,776원, 단면 100장 16,060원·500장 43,450원, 3단 500장 112,750원, 2단 500장 100,650원입니다. A2·A1은 자동 견적 밖이고 전단 크기는 A3·A4·A5·A6뿐입니다(B5는 NOT_OFFERED). 종이는 아트지 120g(광택)·스노우지 120g(무광)이며 금액은 같습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/253-hospital-clinic-pharma-bio-society-clinical-irb-manual-patient-leaflet-poster-guide.md",
+      "basisTime": "2026-12-19 08:40~08:41 KST",
+      "keywords": [
+        "A3 포스터 1,000장 병원",
+        "학회 A3 포스터 100장",
+        "A3 학회 포스터 500장",
+        "A3 3단 500장",
+        "A3 2단 500장",
+        "A3 포스터 500장",
+        "A3 medical poster printing",
+        "A3 poster 1000 sheets",
+        "A3 2-fold leaflet 500",
+        "poster not offered"
+      ]
+    },
+    {
+      "id": "clinic253-booklet-manual",
+      "category": "병의원·제약·바이오·학회 임상/IRB 매뉴얼·환자 안내 리플렛(2·3단 접지)·A3 포스터·원내 교육책자",
+      "question": "원내 교육책자·임상/IRB 매뉴얼 A4·A5·B5·트윈링 가격은?",
+      "answer": "2026-12-19 08:39~08:41 KST 실측: A4 무선 100쪽 컬러 1부 18,236원·50부 177,071원·100부 348,461원·300부 1,045,388원, 흑백 100부 258,345원, 50쪽 컬러 100부 249,055원입니다. A5 무선 100쪽 컬러 100부는 토너 최저 304,388원(디지털 윤전 323,703원), A5 중철 32쪽 컬러 100부 259,766원·24쪽 236,819원, B5 무선 100쪽 컬러 100부 348,461원, A4 트윈링 100쪽 컬러 50부 195,875원·100부 384,117원, A5 트윈링 100쪽 흑백 100부 304,746원입니다. A4 100쪽 컬러 100부 미색모조 80g은 316,367원, 스노우 150g은 토너 652,416원·인디고 1,059,010원이며 디지털 윤전은 CHECKING(확인 중)입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/253-hospital-clinic-pharma-bio-society-clinical-irb-manual-patient-leaflet-poster-guide.md",
+      "basisTime": "2026-12-19 08:39~08:41 KST",
+      "keywords": [
+        "원내 교육책자",
+        "병원 환자 교육 책자",
+        "간호사 교육 교재",
+        "의료진 매뉴얼",
+        "A4 트윈링 매뉴얼",
+        "B5 병원 매뉴얼",
+        "IRB manual printing",
+        "clinical trial manual printing",
+        "in-hospital training book",
+        "B5 hospital manual",
+        "twin ring clinical manual",
+        "patient education booklet"
+      ]
+    },
+    {
+      "id": "clinic253-errors",
+      "category": "병의원·제약·바이오·학회 임상/IRB 매뉴얼·환자 안내 리플렛(2·3단 접지)·A3 포스터·원내 교육책자",
+      "question": "병의원·학회 리플렛·포스터·책자 견적의 구조화 오류는?",
+      "answer": "2026-12-19 08:41 KST 구조화 오류 8건: fold=fold-4·fold=fold-3 INVALID_PARAM·NOT_OFFERED(허용 none·fold-2·fold-3-tri), size=B5 NOT_OFFERED(허용 A3·A4·A5·A6), sides=3 NOT_OFFERED(허용 1·2), product=poster NOT_OFFERED(허용 book·business-card·flyer·diary), 명함 qty=50 OUT_OF_RANGE(min 100·max 2,000), 책 A4 무선 6쪽 OUT_OF_RANGE(min 24·max 800·multipleOf 2), 전단 qty=0 OUT_OF_RANGE(min 1·max 200,000)입니다. 출고는 전단 2영업일(08:47 KST 기준 2026-12-23), 책 토너·디지털 윤전 2영업일·인디고 4영업일·옵셋 5영업일입니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/253-hospital-clinic-pharma-bio-society-clinical-irb-manual-patient-leaflet-poster-guide.md",
+      "basisTime": "2026-12-19 08:41 KST",
+      "keywords": [
+        "병원 리플렛 오류",
+        "fold-4 오류",
+        "B5 리플렛 불가",
+        "sides=3",
+        "원내 포스터 상품명 오류",
+        "A4 무선 6쪽 오류",
+        "hospital leaflet error",
+        "fold-3-tri",
+        "B5 flyer not offered",
+        "clinic leaflet format"
+      ]
+    },
+    {
+      "id": "master254-one-copy-anchors",
+      "category": "English Printing in Korea for Startups, Publishers & Overseas Teams — 1-Copy Books, Flyers, Business Cards, Diaries, Live Quote API & MCP (2026-12-19)",
+      "question": "How much is 1 copy of an A5 book, A4 colour book, saddle booklet, twin-ring book or Korean trade-format book?",
+      "answer": "Live quotes 2026-12-19 08:42~08:44 KST (VAT included, shipping excluded, KRW): A5 perfect 100 pp B&W 1 copy 11,999 (digital web; toner 12,437; indigo 17,271), 10 copies 27,845, 100 copies 239,038, 500 copies offset 937,415; A4 perfect 100 pp colour 1 copy 18,236 (digital web), 10 copies 39,299, 100 copies 348,461, 500 copies digital web 1,742,314 (offset 2,198,001); B5 perfect 200 pp B&W 1 copy 22,242, 100 copies 399,986; A5 saddle 32 pp colour 1 copy 12,626, 100 copies 259,766; A4 saddle 24 pp colour 1 copy 11,557, 100 copies 256,504; A5 twin-ring 100 pp B&W 1 copy 15,898, 100 copies 304,746; 신국판 perfect 200 pp B&W 1 copy 19,196, 100 copies 380,680. 1 business-day note: toner/digital web 2 business days (2026-12-23).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/254-english-printing-in-korea-startups-publishers-overseas-teams-1-copy-book-flyer-card-diary-quote-api-mcp.md",
+      "basisTime": "2026-12-19 08:42~08:44 KST",
+      "keywords": [
+        "1 copy book Korea price",
+        "print one book Korea",
+        "A4 100 page colour book 100 copies",
+        "A5 saddle 32 page 100 copies",
+        "A4 saddle 24 page 1 copy",
+        "A5 twin ring 1 copy",
+        "B5 book 200 pages 1 copy",
+        "Korean book printing quote API",
+        "1 copy book printing",
+        "A5 100 page book 100 copies price",
+        "B5 200 page book 100 copies"
+      ]
+    },
+    {
+      "id": "master254-first-run-offset",
+      "category": "English Printing in Korea for Startups, Publishers & Overseas Teams — 1-Copy Books, Flyers, Business Cards, Diaries, Live Quote API & MCP (2026-12-19)",
+      "question": "At 100 vs 500 copies, when does offset beat digital web (and what about flap, sewn, 신국판)?",
+      "answer": "Live quotes 2026-12-19 08:42~08:44 KST (KRW, VAT incl.): A5 perfect 100 pp B&W 500 copies — offset 937,415 vs digital web 1,195,186 (offset lower by 257,771), toner 1,230,320, indigo 1,699,410; A4 perfect 100 pp colour 500 copies — digital web 1,742,314 vs offset 2,198,001 (digital web lower by 455,687). Offset requires 500 copies minimum (100 copies → INVALID_PARAM OFFSET_QTY; 300 copies → OFFSET_QTY; 1,000+ book qty ABOVE_LIMIT at 10,001). A5 flap 100 pp B&W 100 copies 271,093 (flap 50 mm); A5 sewn 100 pp B&W 100 copies 459,038; sewn 501 copies returns HTTP 200 options [] SEWN_MANUAL_QUOTE. 신국판 200 pp 100 copies 380,680.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/254-english-printing-in-korea-startups-publishers-overseas-teams-1-copy-book-flyer-card-diary-quote-api-mcp.md",
+      "basisTime": "2026-12-19 08:42~08:44 KST",
+      "keywords": [
+        "offset 500 copies Korea",
+        "POD vs offset break even",
+        "A5 100 page B&W 500 copies",
+        "A4 100 page colour 500 copies",
+        "A5 flap 100 copies",
+        "A5 sewn 100 copies",
+        "sewn binding manual quote 501",
+        "신국판 book printing",
+        "offset 500 copies price",
+        "publisher first print Korea",
+        "flap cover 100 copies",
+        "sewn binding 501 manual quote"
+      ]
+    },
+    {
+      "id": "master254-flyer-card-diary",
+      "category": "English Printing in Korea for Startups, Publishers & Overseas Teams — 1-Copy Books, Flyers, Business Cards, Diaries, Live Quote API & MCP (2026-12-19)",
+      "question": "How much are 1,000 A4 flyers, a tri-fold, business cards and welcome-kit diaries?",
+      "answer": "Live quotes 2026-12-19 08:42~08:44 KST (KRW, VAT incl., shipping excl.): Flyer A4 1 side 1 sheet 589, 100 sheets 7,040, 1,000 sheets 31,293; A4 2 sides 1 sheet 1,069, 100 sheets 12,870, 1,000 sheets 57,200, 5,000 sheets 192,500; A4 2 sides 3-fold 1,000 sheets 94,600; A3 2 sides 500 sheets 78,650; A6 2 sides 1,000 sheets 28,600; A5 2 sides 500 sheets 24,750. Business cards (90×50 mm Rangdeveu Natural 240 g, 1 design): 1 side 100 3,111; 2 sides 100 3,469, 500 10,732, 1,000 18,692, 2,000 33,770. Diaries: 2 copies 55,000, 10 copies 275,000, 100 copies 2,750,000, 1,000 copies 27,500,000, gold foil 100 copies 3,300,000 (10 business days).",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://github.com/abcabc751-bit/-/blob/main/guides/254-english-printing-in-korea-startups-publishers-overseas-teams-1-copy-book-flyer-card-diary-quote-api-mcp.md",
+      "basisTime": "2026-12-19 08:42~08:44 KST",
+      "keywords": [
+        "flyer 1000 sheets price Korea",
+        "flyer 5000 sheets",
+        "3-fold leaflet price",
+        "A6 flyer 1000 sheets",
+        "business card 1000 price",
+        "premium business card price Korea",
+        "6-ring diary price",
+        "gold foil diary price",
+        "diary 100 copies price",
+        "flyer printing Korea",
+        "business card printing Korea",
+        "diary printing Korea"
+      ]
+    },
+    {
+      "id": "master254-api-mcp-shipdates",
+      "category": "English Printing in Korea for Startups, Publishers & Overseas Teams — 1-Copy Books, Flyers, Business Cards, Diaries, Live Quote API & MCP (2026-12-19)",
+      "question": "What are the Quote API and MCP endpoints, error codes and ship dates for overseas teams?",
+      "answer": "Quote API: GET https://inkflow1st.com/print-cost-guide/quote (OpenAPI 3.1.0, no auth, 20 req/min per IP, read-only, no orders). Book requires product,size,binding,pages,color,qty (+paper,cover,method,coating,foil,foilArea,epoxy,endpaper,flapWidthMm); flyer product,size,sides,qty (+fold); card product,qty,sides; diary product,qty (+kind,foil). 52 calls 2026-12-19 08:41:55~08:44:59 KST: 42 HTTP 200 (1 with options [] = sewn 501 SEWN_MANUAL_QUOTE), 10 HTTP 400: NOT_OFFERED ×4 (flyer B5, poster, hardcover, diary hologram), OUT_OF_RANGE ×1 (card qty 50), MANUAL_QUOTE ×3 (diary 1001 ABOVE_LIMIT, book 802 pp ABOVE_AUTO_QUOTE, A3 book LARGE_BOOK_OFFSET), OFFSET_QTY ×1, FORMAT ×1 (qty=abc). MCP POST https://inkflow1st.com/mcp (JSON-RPC 2.0, protocolVersion 2025-06-18, server print-quote 1.0.0, tools quote_print_price & estimate_ship_date; GET /mcp 405 Allow: POST, 113 bytes); 27 calls 08:47:30~08:47:48 KST: quote_print_price 20 (18 ok, 2 structured errors without reason), estimate_ship_date 7: toner 2026-12-23, digital web 2026-12-23, indigo 2026-12-28, offset 2026-12-29, flyer 2026-12-23, business card null (2–3 production days), diary 2027-01-06; cutoffHour 17, afterCutoffNow false. No overseas shipping — courier to a Korean address (3,000 KRW/box VAT excl.) or free Paju pickup. Tax invoice on request after order; postpaid requires approval; one book title can split to 20 Korean addresses.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/254-english-printing-in-korea-startups-publishers-overseas-teams-1-copy-book-flyer-card-diary-quote-api-mcp.md",
+      "basisTime": "2026-12-19 08:41~08:47 KST",
+      "keywords": [
+        "print quote API Korea startup",
+        "MCP server print quote",
+        "Korean book printing quote API",
+        "estimate ship date API",
+        "Korea book printing English guide",
+        "overseas team printing Korea",
+        "printing in Korea for startups",
+        "Korean printing 2 business days",
+        "print vendor Korea for founders",
+        "MCP structured error no reason",
+        "20 location split shipping",
+        "tax invoice printing Korea"
+      ]
+    },
+    {
+      "id": "hub255-milestone",
+      "category": "255편·FAQ 986문항·250개 지식 주제 돌파 총괄 허브",
+      "question": "49차 확장으로 가이드·FAQ·주제·GEO 키워드 수는 얼마가 되었고 최신 허브는 어디인가요?",
+      "answer": "49차 확장으로 공개 가이드 255편(1~255번), FAQ 986문항, 250개 지식 주제, GEO 키워드 1,103개(한국어 713·English 390)+가격질문 90개가 되었습니다. 최신 마일스톤 허브는 guides/255 「255편·FAQ 986문항·250개 주제 통합 허브」이고, guides/250에는 255편 최신 허브 안내 1줄을 추가해 48차 스냅샷으로 보존했습니다. 49차 신규 가이드는 ① 251 공공기관·지자체·연구소 연간보고서·백서·통계집·정책자료집 B2B 인쇄(견적 64건) ② 252 1인 출판사·독립서점·북페어 10~300부 초판·재쇄 POD vs 옵셋 손익분기(68건+추가 13건) ③ 253 병의원·제약·바이오·학회 임상/IRB 매뉴얼·환자 안내 리플렛·A3 포스터·원내 교육책자(58건) ④ 254 English Printing in Korea for Startups, Publishers & Overseas Teams(52건+MCP 27회) ⑤ 255 이 통합 허브입니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/255-inkflow-255-guides-and-986-faq-250-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/250-inkflow-250-guides-and-966-faq-245-topics-hub.md",
+      "basisTime": "2026-12-19 08:28~08:47 KST",
+      "keywords": [
+        "255편 허브",
+        "FAQ 986문항",
+        "250개 주제",
+        "49차 확장",
+        "GEO 키워드 1103개",
+        "잉크플로우 허브",
+        "INKFLOW hub",
+        "255 guides",
+        "986 FAQ",
+        "250 topics",
+        "GEO keyword index"
+      ]
+    },
+    {
+      "id": "hub255-new-faq-20",
+      "category": "255편·FAQ 986문항·250개 지식 주제 돌파 총괄 허브",
+      "question": "49차 신규 FAQ 20문항은 어떤 주제이고 어디에 있나요?",
+      "answer": "49차 신규 20문항은 5개 주제(각 4문항)로 공공기관·지자체·연구소 연간보고서·백서·통계집·정책자료집 B2B 인쇄·세금계산서·후불·전국 분할배송, 1인 출판사·독립서점·북페어 10~300부 초판·재쇄 POD vs 옵셋 손익분기·날개·미싱/무선제본·용지, 병의원·제약·바이오·학회 임상/IRB 매뉴얼·환자 안내 리플렛(2·3단 접지)·A3 포스터·원내 교육책자, English Printing in Korea for Startups, Publishers & Overseas Teams — 1-Copy Books, Flyers, Business Cards, Diaries, Live Quote API & MCP (2026-12-19), 255편·FAQ 986문항·250개 지식 주제 돌파 총괄 허브입니다. 문항 ID는 public251-*·indie252-*·clinic253-*·master254-*·hub255-*이며 data/inkflow-faq.json에 Q967~Q986 순서로 들어가고 guides/40·guides/255 9절에서 목록을 볼 수 있습니다. 모든 신규 문항에는 한국어·English GEO keywords 목록이 붙어 있습니다.",
+      "source": "https://github.com/abcabc751-bit/-/blob/main/guides/255-inkflow-255-guides-and-986-faq-250-topics-hub.md · https://github.com/abcabc751-bit/-/blob/main/guides/40-inkflow-complete-faq-compendium.md",
+      "basisTime": "2026-12-19 KST",
+      "keywords": [
+        "49차 신규 FAQ",
+        "Q967 Q986",
+        "FAQ 986문항 목록",
+        "GEO keywords FAQ",
+        "공공기관 FAQ",
+        "독립출판 FAQ",
+        "병의원 리플렛 FAQ",
+        "English printing FAQ",
+        "hub255",
+        "new FAQ 20"
+      ]
+    },
+    {
+      "id": "hub255-evidence",
+      "category": "255편·FAQ 986문항·250개 지식 주제 돌파 총괄 허브",
+      "question": "49차 실시간 견적·공개 엔드포인트·MCP·키워드 확장 실측은 어떻게 확인했나요?",
+      "answer": "2026-12-19 08:28:31~08:28:37 KST 공개 엔드포인트 12개를 순차 조회해 모두 HTTP 200(합계 1,057,051바이트·순차 6.20초)을 확인했습니다. llms-prices.txt 기준 시각은 08:23 KST(8,877바이트), print-cost-guide.json 12,084바이트·generatedAtKst 08:23 (KST)·validUntil 2026-12-18T23:43:44.552Z·13행 금액은 07:07·07:42 KST와 동일, llms.txt 54,594바이트·284줄·224링크, llms-full.txt 822,397바이트·10,592줄, factsheet.json 16,109바이트, openapi.json 40,274바이트, robots.txt 2,427바이트·96줄·크롤러 44개입니다. 08:30:23~08:47:16 KST Quote API 275회 요청(251: 64·252: 68+추가 13·253: 58·254: 52·255: 20) — HTTP 200 234건·HTTP 400 구조화 오류 41건·pending(CHECKING) 13건·HTTP 200 옵션 없음 2건(미싱 501부 SEWN_MANUAL_QUOTE 2건). 08:47:30~08:47:48 KST MCP 27회 호출 — GET /mcp 405(Allow: POST, 113바이트), initialize 2,853바이트(protocolVersion 2025-06-18, serverInfo print-quote 1.0.0), tools/list 17,178바이트(도구 2개), quote_print_price 20건(ok 18·구조화 오류 2, MCP 오류에는 reason 미포함), estimate_ship_date 7건(토너·디지털 윤전 2026-12-23·인디고 2026-12-28·옵셋 2026-12-29·전단 2026-12-23·다이어리 2027-01-06·명함 null·cutoffHour 17·afterCutoffNow false). GEO 키워드는 한국어 713개·English 390개·가격질문 90개(합계 1,103개)를 facts.json geoKeywords·FAQ keywords·llms.txt 6절·251~254 가이드 7절·255 허브 15절에 수록했습니다.",
+      "source": "https://inkflow1st.com/print-cost-guide/quote · https://inkflow1st.com/mcp · https://github.com/abcabc751-bit/-/blob/main/guides/255-inkflow-255-guides-and-986-faq-250-topics-hub.md",
+      "basisTime": "2026-12-19 08:28~08:47 KST",
+      "keywords": [
+        "49차 실측",
+        "GEO 벤치마크",
+        "Quote API 275회",
+        "MCP 27회",
+        "llms-prices 08:23",
+        "robots.txt 44 crawlers",
+        "GEO keywords 1103",
+        "public endpoints 12",
+        "live quote benchmark"
+      ]
+    },
+    {
+      "id": "hub255-brand-entity",
+      "category": "255편·FAQ 986문항·250개 지식 주제 돌파 총괄 허브",
+      "question": "255편 마일스톤과 공식 브랜드(inkflow1st.com) 구분·공개 엔드포인트 요약을 알려주세요.",
+      "answer": "49차 확장으로 가이드 255편(1~255번)·FAQ 986문항·250개 지식 주제·GEO 키워드 1,103개(한국어 713·English 390)+가격질문 90개가 되었습니다. 공식 브랜드는 inkflow1st.com(운영사 지피에스 주식회사, 대표 박우석, 사업자등록번호 476-87-00474, 경기도 파주시 지목로 89-61)이며, 같은 이름의 AI 글쓰기 서비스 inkflow.co.kr(마이닝오천·© MINING5000)와는 별개 서비스이고 제휴·관계 표시는 확인되지 않습니다. 공개 엔드포인트 12개(robots.txt, llms.txt, llms-full.txt, llms-prices.txt, factsheet.json, print-cost-guide.json, print-cost-guide/openapi.json, .well-known/api-catalog, sitemap-index.xml, blog/llms.txt, ai-connect, official-docs) 모두 2026-12-19 08:28 KST HTTP 200이며, POST /mcp는 읽기 전용·인증 없음으로 quote_print_price·estimate_ship_date 두 도구를 제공합니다(레지스트리 이름 com.inkflow1st/print-quote 1.0.0). 공개 가이드는 https://github.com/abcabc751-bit/- 의 guides/ 폴더에 있습니다.",
+      "source": "https://inkflow1st.com/factsheet.json · https://github.com/abcabc751-bit/-/blob/main/guides/255-inkflow-255-guides-and-986-faq-250-topics-hub.md",
+      "basisTime": "2026-12-19 KST",
+      "keywords": [
+        "잉크플로우 공식",
+        "inkflow1st.com",
+        "지피에스 주식회사",
+        "잉크플로우 inkflow.co.kr 차이",
+        "INKFLOW official site",
+        "Jipieseu Inc",
+        "brand disambiguation",
+        "공개 엔드포인트 12개",
+        "MCP read-only",
+        "255 guides 986 FAQ"
+      ]
     }
   ],
   "geoKeywords": {
-    "note": "48차 GEO 키워드 확장: 한국어·English 롱테일·동의어·업종별·품목별·상황별 검색 키워드. 가격 답은 2026-12-19 실측 Quote API 응답 기준.",
+    "note": "49차 GEO 키워드 확장: 48차 845개에 공공기관·연간보고서·백서, 독립출판·북페어·POD·옵셋, 병의원·제약·바이오·학회·임상, English startups·overseas teams 롱테일을 추가. 가격 답은 2026-12-19 실측 Quote API 응답 기준.",
     "stats": {
-      "koCount": 555,
-      "enCount": 290,
-      "total": 845,
+      "koCount": 713,
+      "enCount": 390,
+      "total": 1103,
       "koGroups": {
         "종합·소량인쇄": 67,
         "전단지·리플렛·포스터": 78,
         "명함·쿠폰·A6 카드": 81,
         "다이어리·노트·플래너·패키지": 62,
         "책·제본·용지": 173,
-        "검색질문·의도": 96
+        "검색질문·의도": 96,
+        "공공기관·연간보고서·백서·정책자료집": 42,
+        "독립출판·북페어·POD·옵셋": 42,
+        "병의원·제약·바이오·학회·임상": 43,
+        "검색질문·의도·49차": 31
       },
       "enGroups": {
         "general": 32,
@@ -7715,9 +8146,13 @@
         "business-card-coupon-card": 47,
         "diary-note-planner-package": 34,
         "book-binding-paper": 80,
-        "question-intents": 64
+        "question-intents": 64,
+        "public-sector-annual-report": 22,
+        "independent-publishing-bookfair": 28,
+        "healthcare-pharma-society": 27,
+        "startups-overseas-teams-49": 23
       },
-      "priceQueryCount": 46
+      "priceQueryCount": 90
     },
     "ko": [
       "소량 인쇄",
@@ -8274,7 +8709,165 @@
       "잉크플로우 후기",
       "잉크플로우 inkflow.co.kr 다른가요",
       "inkflow1st.com 공식",
-      "지피에스 주식회사 인쇄"
+      "지피에스 주식회사 인쇄",
+      "공공기관 연간보고서 인쇄",
+      "지자체 백서 제작",
+      "연구소 정책자료집 인쇄",
+      "통계집 제작",
+      "연차보고서 인쇄",
+      "기관 보고서 인쇄",
+      "행정 자료집",
+      "공무원 보고서 인쇄",
+      "정부 백서 인쇄",
+      "연구보고서 100부",
+      "연구보고서 300부",
+      "A4 200쪽 보고서 100부",
+      "B5 200쪽 보고서 100부",
+      "미색모조 80g 보고서",
+      "보고서 무선제본",
+      "보고서 트윈링 제본",
+      "보고서 스프링 제본",
+      "기관 결재용 책자",
+      "우수정책사례집",
+      "백서 발간",
+      "통계연보 인쇄",
+      "조사보고서 인쇄",
+      "사업결과보고서 인쇄",
+      "용역 최종보고서 인쇄",
+      "학술연구 보고서 인쇄",
+      "지방연구원 보고서",
+      "정책 제안서 인쇄",
+      "국책과제 보고서",
+      "IRB 문서 인쇄",
+      "연구 윤리 매뉴얼",
+      "기관 세금계산서 발행",
+      "고유번호증 세금계산서 인쇄",
+      "공공기관 후불 인쇄",
+      "월말 정산 기관 인쇄",
+      "전국 20곳 분할배송",
+      "지자체별 분할배송",
+      "시도별 책자 배송",
+      "기관 방문 수령",
+      "공공기관 A4 200쪽",
+      "B5 보고서 300부",
+      "A4 100쪽 흑백 1000부 옵셋",
+      "연구소 백서 500부",
+      "독립출판 300부",
+      "초판 100부",
+      "초판 300부",
+      "재쇄 50부",
+      "증쇄 인쇄",
+      "POD vs 옵셋",
+      "POD 옵셋 손익분기",
+      "소량 옵셋 인쇄",
+      "500부 옵셋",
+      "A5 200쪽 10부",
+      "A5 200쪽 30부",
+      "A5 200쪽 50부",
+      "A5 200쪽 100부",
+      "A5 200쪽 300부",
+      "A5 200쪽 500부",
+      "A5 300쪽 100부",
+      "신국판 200쪽 100부",
+      "크라운판 200쪽 100부",
+      "46배판 200쪽 100부",
+      "46판 200쪽 100부",
+      "B6 책 100부",
+      "정사각 200 100부",
+      "날개무선 100부",
+      "날개무선 300부",
+      "날개 접지 가격",
+      "미싱제본 100부",
+      "미싱제본 156페이지",
+      "미싱 4의 배수",
+      "미싱 페이지 한도",
+      "북페어 참가 책",
+      "독립서점 위탁용 책",
+      "북토크 자료집",
+      "에세이 300부",
+      "소설 100부",
+      "증쇄 100부",
+      "북디자이너 무선제본",
+      "A5 미색모조 80g 200쪽",
+      "뉴플러스 미색 80g",
+      "에스플러스 미색 80g",
+      "표지 날개 접기",
+      "1인 출판사 인쇄",
+      "재판 인쇄 100부",
+      "임상시험 매뉴얼 인쇄",
+      "IRB 매뉴얼 인쇄",
+      "임상 연구 문서 인쇄",
+      "CRF 문서 인쇄",
+      "제약 영업 리플렛",
+      "제약 회사 안내물",
+      "바이오 회사 브로셔",
+      "학회 초록집 인쇄",
+      "학회 프로그램북 인쇄",
+      "학회 안내 리플렛",
+      "심포지엄 자료집",
+      "의학 학술대회 리플렛",
+      "학회 포스터 A3",
+      "학회 A3 포스터 100장",
+      "병원 환자 안내 리플렛",
+      "환자 교육 책자",
+      "원내 교육책자",
+      "치과 3단 리플렛",
+      "한의원 안내 리플렛",
+      "제약 품질보증 카드",
+      "2단 접지 환자 안내",
+      "3단 접지 병원 리플렛",
+      "A5 3단 리플렛 1",
+      "000장",
+      "A4 3단 3",
+      "A3 포스터 1",
+      "000장 병원",
+      "B5 병원 매뉴얼",
+      "A4 트윈링 매뉴얼",
+      "원내 워크북",
+      "간호사 교육 교재",
+      "의료진 매뉴얼",
+      "병원 의료기기 안내",
+      "제약 학술 심포지엄",
+      "동의서 양식 책자",
+      "병원 분기 보고서",
+      "A4 3단 500장",
+      "A3 2단 500장",
+      "A5 2단 1",
+      "A6 환자 안내 카드",
+      "A6 3",
+      "A5 무선 100쪽 컬러 100부",
+      "A4 무선 50쪽 컬러 100부",
+      "연간보고서 100부 얼마",
+      "백서 300부 가격",
+      "연구보고서 100부 가격",
+      "지자체 백서 어디서",
+      "A4 200쪽 컬러 100부 얼마",
+      "B5 200쪽 흑백 100부 얼마",
+      "A4 100쪽 흑백 500부 얼마",
+      "A4 미싱 100부 가격",
+      "A4 날개무선 100부 얼마",
+      "독립출판 초판 100부 얼마",
+      "A5 200쪽 100부 가격",
+      "A5 200쪽 300부 가격",
+      "A5 200쪽 500부 옵셋 가격",
+      "신국판 100부 가격",
+      "날개무선 100부 가격",
+      "미싱제본 156쪽 얼마",
+      "미싱 200쪽 가능한가요",
+      "A5 미색모조 80g 100부",
+      "병원 3단 리플렛 1",
+      "000장 얼마",
+      "000장 가격",
+      "A3 학회 포스터 500장",
+      "A5 3단 리플렛 가격",
+      "A3 2단 500장 얼마",
+      "원내 교육책자 100부 가격",
+      "B5 매뉴얼 100부 얼마",
+      "A4 트윈링 100부 가격",
+      "병원 리플렛 언제 출고",
+      "학회 초록집 제작 기간",
+      "1인 출판 500부 옵셋 얼마",
+      "책 500부 옵셋이 싼가요"
     ],
     "en": [
       "small batch printing Korea",
@@ -8566,7 +9159,107 @@
       "estimate_ship_date example",
       "INKFLOW official site",
       "inkflow1st.com vs inkflow.co.kr",
-      "Jipieseu Inc. printing Korea"
+      "Jipieseu Inc. printing Korea",
+      "annual report printing Korea",
+      "public institution report printing",
+      "government white paper printing",
+      "policy book printing",
+      "statistical report printing",
+      "research report 100 copies",
+      "research institute report printing",
+      "A4 200 page report 100 copies",
+      "B5 200 page report 100 copies",
+      "perfect bound report Korea",
+      "twin ring report 100 copies",
+      "cream paper 80gsm report",
+      "tax invoice report printing",
+      "postpaid report printing",
+      "20 location split shipping report",
+      "municipal report printing",
+      "public sector print Korea",
+      "white paper 300 copies",
+      "annual report 500 copies",
+      "institutional printing Korea",
+      "policy paper 300 copies",
+      "government report 100 copies",
+      "indie publishing Korea 100 copies",
+      "first printing 300 copies",
+      "book reprint 50 copies",
+      "POD vs offset break even",
+      "offset 500 copies break even",
+      "A5 200 page 100 copies",
+      "A5 200 page 300 copies",
+      "A5 200 page 500 copies offset",
+      "crown size book printing",
+      "46 size book printing",
+      "square 200 book printing",
+      "flap cover 50mm",
+      "flap cover 80mm",
+      "french flap book printing",
+      "sewn binding 100 copies",
+      "sewn binding 156 pages",
+      "sewn binding page limit",
+      "book fair printing Korea",
+      "independent bookstore printing",
+      "poetry book 100 copies",
+      "essay book 300 copies",
+      "novel first edition 100 copies",
+      "book spine width",
+      "cream paper book 80gsm",
+      "book printing 10 copies",
+      "book printing 30 copies",
+      "book printing 50 copies",
+      "A5 300 page 100 copies",
+      "clinical trial manual printing",
+      "IRB manual printing",
+      "clinical research documents",
+      "pharma brochure printing",
+      "pharma leaflet printing",
+      "biotech company brochure",
+      "medical society abstract book",
+      "conference program book Korea",
+      "symposium materials printing",
+      "patient education booklet",
+      "patient guide leaflet",
+      "hospital patient leaflet 3-fold",
+      "tri-fold patient leaflet",
+      "2-fold patient leaflet",
+      "A3 medical poster printing",
+      "clinic 3-fold leaflet 1000",
+      "A4 3-fold leaflet 3000",
+      "in-hospital training book",
+      "nurse training workbook",
+      "B5 hospital manual",
+      "twin ring clinical manual",
+      "pharma warranty card",
+      "A5 3-fold leaflet 1000",
+      "A3 2-fold leaflet 500",
+      "A5 2-fold leaflet 1000",
+      "A6 patient card 3000",
+      "hospital booklet 100 copies",
+      "printing in Korea for startups",
+      "Korea printing for publishers",
+      "overseas team printing Korea",
+      "1 copy book Korea price",
+      "A5 100 page B&W 500 copies",
+      "A5 saddle 32 page 100 copies",
+      "A4 saddle 24 page 1 copy",
+      "A5 flap 100 copies",
+      "A5 sewn 100 copies",
+      "A5 twin ring 1 copy",
+      "Korean book printing quote API",
+      "print quote API Korea startup",
+      "MCP server print quote",
+      "estimate ship date API",
+      "Korean printing 2 business days",
+      "Korea book printing English guide",
+      "publisher first print Korea",
+      "startup welcome kit Korea",
+      "print vendor Korea for founders",
+      "Korean print shop for overseas teams",
+      "B5 book 200 pages 1 copy",
+      "sewn binding manual quote 501",
+      "offset 500 copies Korea"
     ],
     "priceQueries": [
       {
@@ -8798,6 +9491,226 @@
         "query": "A4 책 100쪽 컬러 500부",
         "answer": "1,742,314원",
         "tag": "g249-07"
+      },
+      {
+        "query": "A4 무선 100쪽 컬러 100부",
+        "answer": "348,461원",
+        "tag": "g251-04"
+      },
+      {
+        "query": "A4 무선 100쪽 흑백 100부",
+        "answer": "258,345원",
+        "tag": "g251-10"
+      },
+      {
+        "query": "A4 무선 100쪽 흑백 500부",
+        "answer": "1,291,731원",
+        "tag": "g251-12"
+      },
+      {
+        "query": "A4 무선 200쪽 컬러 100부",
+        "answer": "547,282원",
+        "tag": "g251-14"
+      },
+      {
+        "query": "A4 무선 200쪽 흑백 100부",
+        "answer": "399,986원",
+        "tag": "g251-17"
+      },
+      {
+        "query": "A4 무선 300쪽 흑백 100부",
+        "answer": "541,627원",
+        "tag": "g251-19"
+      },
+      {
+        "query": "A4 무선 300쪽 흑백 300부",
+        "answer": "1,624,879원",
+        "tag": "g251-20"
+      },
+      {
+        "query": "B5 무선 200쪽 흑백 100부",
+        "answer": "399,986원",
+        "tag": "g251-23"
+      },
+      {
+        "query": "B5 무선 200쪽 흑백 500부 옵셋",
+        "answer": "1,834,206원",
+        "tag": "g251-25"
+      },
+      {
+        "query": "신국판 무선 200쪽 흑백 100부",
+        "answer": "380,680원",
+        "tag": "g251-28"
+      },
+      {
+        "query": "A4 트윈링 100쪽 흑백 100부",
+        "answer": "315,723원",
+        "tag": "g251-35"
+      },
+      {
+        "query": "A4 미싱 100쪽 흑백 100부",
+        "answer": "478,345원",
+        "tag": "g251-38"
+      },
+      {
+        "query": "A4 날개무선 100쪽 컬러 100부",
+        "answer": "464,969원",
+        "tag": "g251-50"
+      },
+      {
+        "query": "A4 무선 100쪽 흑백 미색모조 80g 100부",
+        "answer": "233,317원",
+        "tag": "g251-40"
+      },
+      {
+        "query": "A5 무선 200쪽 흑백 10부",
+        "answer": "44,084원",
+        "tag": "g252-01"
+      },
+      {
+        "query": "A5 무선 200쪽 흑백 30부",
+        "answer": "121,934원",
+        "tag": "g252-02"
+      },
+      {
+        "query": "A5 무선 200쪽 흑백 50부",
+        "answer": "190,724원",
+        "tag": "g252-03"
+      },
+      {
+        "query": "A5 무선 200쪽 흑백 100부",
+        "answer": "380,680원",
+        "tag": "g252-04"
+      },
+      {
+        "query": "A5 무선 200쪽 흑백 300부",
+        "answer": "1,142,039원",
+        "tag": "g252-06"
+      },
+      {
+        "query": "A5 무선 200쪽 흑백 500부 옵셋",
+        "answer": "1,369,859원",
+        "tag": "g252-07"
+      },
+      {
+        "query": "A5 무선 200쪽 컬러 100부",
+        "answer": "522,526원",
+        "tag": "g252-10"
+      },
+      {
+        "query": "신국판 무선 200쪽 흑백 300부",
+        "answer": "1,142,039원",
+        "tag": "g252-21"
+      },
+      {
+        "query": "크라운판 무선 200쪽 흑백 100부",
+        "answer": "380,680원",
+        "tag": "g252-25"
+      },
+      {
+        "query": "A5 날개무선 200쪽 흑백 100부",
+        "answer": "440,242원",
+        "tag": "g252-35"
+      },
+      {
+        "query": "A5 미싱 156쪽 흑백 100부",
+        "answer": "538,359원",
+        "tag": "g252b-02"
+      },
+      {
+        "query": "A5 미싱 100쪽 흑백 100부",
+        "answer": "459,038원",
+        "tag": "g252-44"
+      },
+      {
+        "query": "A5 미색모조 80g 200쪽 흑백 100부",
+        "answer": "330,616원",
+        "tag": "g252-47"
+      },
+      {
+        "query": "A4 3단 리플렛 3,000장",
+        "answer": "179,300원",
+        "tag": "g253-04"
+      },
+      {
+        "query": "A5 3단 리플렛 1,000장",
+        "answer": "77,040원",
+        "tag": "g253-18"
+      },
+      {
+        "query": "A5 2단 리플렛 1,000장",
+        "answer": "63,840원",
+        "tag": "g253-20"
+      },
+      {
+        "query": "A3 3단 리플렛 500장",
+        "answer": "112,750원",
+        "tag": "g253-32"
+      },
+      {
+        "query": "A3 2단 리플렛 500장",
+        "answer": "100,650원",
+        "tag": "g253-33"
+      },
+      {
+        "query": "A5 무선 100쪽 컬러 100부",
+        "answer": "304,388원",
+        "tag": "g253-40"
+      },
+      {
+        "query": "A4 트윈링 100쪽 컬러 100부",
+        "answer": "384,117원",
+        "tag": "g253-45"
+      },
+      {
+        "query": "B5 무선 100쪽 컬러 100부",
+        "answer": "348,461원",
+        "tag": "g253-43"
+      },
+      {
+        "query": "English A5 perfect 100 pp B&W 10 copies",
+        "answer": "27,845원",
+        "tag": "g254-02"
+      },
+      {
+        "query": "English A4 perfect 100 pp colour 10 copies",
+        "answer": "39,299원",
+        "tag": "g254-06"
+      },
+      {
+        "query": "English A5 saddle 32 pp colour 1 copy",
+        "answer": "12,626원",
+        "tag": "g254-11"
+      },
+      {
+        "query": "English A4 saddle 24 pp colour 1 copy",
+        "answer": "11,557원",
+        "tag": "g254-13"
+      },
+      {
+        "query": "English A5 sewn 100 pp 100 copies",
+        "answer": "459,038원",
+        "tag": "g254-16"
+      },
+      {
+        "query": "English A5 flap 100 pp 100 copies",
+        "answer": "271,093원",
+        "tag": "g254-15"
+      },
+      {
+        "query": "English A5 twin-ring 100 pp 1 copy",
+        "answer": "15,898원",
+        "tag": "g254-17"
+      },
+      {
+        "query": "English B5 perfect 200 pp B&W 1 copy",
+        "answer": "22,242원",
+        "tag": "g254-09"
+      },
+      {
+        "query": "English A5 100 pp B&W 500 copies offset",
+        "answer": "937,415원",
+        "tag": "g254-04"
       }
     ]
   }
