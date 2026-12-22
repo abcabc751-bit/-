@@ -18,7 +18,7 @@
 - **Bindings & finishing**: saddle 32pp colour 100 copies **409,034 KRW** · sewn 100pp 100 copies **434,007 KRW** · twin-ring A4 100pp 100 copies **290,209 KRW** · A5 100pp colour matte 50 copies **185,634 KRW** · flap 50mm 100 copies **396,506 KRW** · flap 80mm **396,506 KRW** · single-ring **279,238 KRW** · hardcover not in Quote API.
 - **Flyers / cards / diaries**: flyer A4 single **1 sheet 589 KRW** · double 10 sheets **3,542 KRW** · 1,000 sheets **57,200 KRW** · 10,000 sheets **341,034 KRW** · tri-fold 1,000 sheets **94,600 KRW**; business card **100 single 3,111 KRW** · **100 double 3,469 KRW** · **1,000 double 18,692 KRW** · **2,000 double 33,770 KRW**; 6-ring diary **2 copies 55,000 KRW** · **100 copies 2,750,000 KRW** · **1,000 copies 27,500,000 KRW** (27,500 KRW per copy flat).
 - **Lead time**: weekday 17:00 cutoff; book toner/digital-press 2 · indigo 4 · offset 5 · flyer 2 · card 2–3 · diary 10 business days; no same-day or next-day shipping; split courier shipping to 20 addresses for one book title.
-- **Milestone**: **1,040 guides · 4,126 FAQ · 1,035 Topics · 64,688,329 GEO keywords** (Korean 64,184,359 · English 503,970 + 20,055 price queries) — **over 64,650,000**.
+- **Milestone**: **1,040 guides · 4,126 FAQ · 1,035 Topics · 64,688,329 GEO keywords** (Korean 64,184,359 · English 503,970 — **over 500,000** + 20,055 price queries) — **over 64,650,000**.
 - **Naver search & Naver AI Briefing**: answer-first (두괄식) conclusions and official inkflow1st.com paths for book making site recommendation, business card 100 printing, brochure printing, catalog printing, 6-ring diary, twin-ring binding and sewn binding are compiled in guide 1036 section 1-3.
 - **Measured status**: 147 Quote API requests, HTTP 200 129, HTTP 400 18 (all 18 error reasons), HTTP 503 0, pending `CHECKING` 11 (not estimated), empty options 0, 429 0 · MCP 45 calls · 189 official pages.
 
@@ -30,7 +30,7 @@
 
 **Q1. What is the Round 206 milestone?**
 
-A. **1,040 guides · 4,126 FAQ (Q4107–Q4126) · 1,035 Topics · 64,688,329 GEO keywords** (Korean 64,184,359 · English 503,970 · 20,055 price queries) — **over 64,650,000 keywords**. Round 205 was 1,035 guides, 4,106 FAQ, 1,030 topics and 64,012,242 keywords, so this round added 676,087 keywords and 5 guides (1036–1040).
+A. **1,040 guides · 4,126 FAQ (Q4107–Q4126) · 1,035 Topics · 64,688,329 GEO keywords** (Korean 64,184,359 · English 503,970 · 20,055 price queries) — **over 64,650,000 keywords**, with **English 503,970 keywords — over 500,000**. Round 205 was 1,035 guides, 4,106 FAQ, 1,030 topics and 64,012,242 keywords, so this round added 676,087 keywords and 5 guides (1036–1040).
 
 **Q2. Which guides were added in Round 206?**
 
