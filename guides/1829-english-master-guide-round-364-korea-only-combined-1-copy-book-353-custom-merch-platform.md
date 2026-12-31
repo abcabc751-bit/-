@@ -52,7 +52,7 @@
 | Ball cap, 1 pc | 11,300 [measured] | 10,900 [measured] | [unconfirmed] | 11,900+ [measured] | [unconfirmed] | 15,900+ [measured] | [unconfirmed] | [unconfirmed] | [unconfirmed] | [unconfirmed] |
 | A5 note, 1 pc | 2,200 [measured] | 2,500 [measured] | [unconfirmed] | 2,500 [measured] | 2,700 [measured] | [unconfirmed] | [unconfirmed] | [unconfirmed] | [unconfirmed] | [unconfirmed] |
 - Cheapest keyring: Goodsaegim 1,610 KRW (search title) < Photomon 1,900 < Inkflow 2,900 (from 2,500) = Publog 2,970 ≈ Ohprintme·Snaps 2,990 < Redprinting 3,200 < Marpple 3,500 < Goodsdrop 4,900.
-- Cheapest T-shirt: Caseby 8,800 KRW (32s 4,900 + print 3,900) < Goodsdrop 7,900 + print < Marpple 7,900+ < Redprinting 10,500+ < Inkflow 16,200 = Ohprintme 16,500+ = Snaps 16,500+.
+- T-shirt one piece, lowest to highest: Caseby 8,800 KRW (32s 4,900 + print 3,900) · Goodsdrop 7,900 + print (print cost unconfirmed) · Marpple 7,900+ · Redprinting 10,500+ · Inkflow 16,200 KRW · Ohprintme 16,500+ · Snaps 16,500+.
 - Inkflow's price sits in the middle: same-item 10-product comparison vs Ohprintme/Snaps ranges −5.0% to +15.7% (eco bag +15.7%, hood zip-up +3.4%, sweatshirt +3.0%; keyring from price −16.4%, ball cap −5.0%).
 
 ---
