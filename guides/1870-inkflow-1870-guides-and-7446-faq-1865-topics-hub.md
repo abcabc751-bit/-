@@ -35,7 +35,7 @@
 | [1866](1866-inkflow-372-two-day-goods-143-items-full-catalog-total-price-table-1-10-50-100-club-event-picks.md) | 2일 제작 굿즈 143종 전수 가이드 & 총액 투명표 + 2027년 1월 첫 주 소량 동아리/행사 굿즈 추천 | /api/goods/items 353회 전수 중 productionDays 2인 143종 · 1/10/50/100개 총액 · 배송비 3,300원 같은 옵션·디자인 기준 1회 · '부터' vs 기본 시안 옵션가 7종 · 쿠폰 제외 · 12종 추천·예산표·세트표 · 53,917바이트 |
 | [1867](1867-inkflow-372-goods-353-from-price-vs-default-design-audit-15-items-build-1ac55ea-guestedit-check.md) | 굿즈 353종 전수 '부터' 값 vs 기본 시안 옵션가 차이 감사 + 91603da→1ac55ea 빌드 변경점 & 비회원 꾸미기(guestEdit) 체크 | 353/353 HTTP 200 · guestEdit true 353/353 · 차이 15종(1일 8 + 2일 7) · 나머지 338종 같음 · 분류별 12개 · 빌드 변경 2회(굿즈 파일 변경 0) · 청크 Goods-uCWcHEUzJ1.js 34,688B · 28,268바이트 |
 | [1868](1868-inkflow-372-geo-keywords-bank-38253-twoday-sticker-photocard-keyring-acrylic-club-small-goods.md) | 372차 GEO 키워드 뱅크 38,253개 | 6그룹(twoday372-goods143 23,754 · total372-price-table 5,688 · audit372-from-vs-default 1,565 · club372-smallgoods 2,244 · natural372-january-club 1,942 · english372 3,060) · 겹침 1,014 제외 · 실증가 +37,239 · 2,171,779바이트 |
-| [1869](1869-english-master-guide-round-372-143-two-day-goods-from-price-audit-club-event-small-orders-qa.md) | English Master Guide Round 372 | 143 two-day goods catalog & totals · 353-item from-price audit (15 differ) · build change & guest editing check · January 2027 club picks · 10 English Q&A · 3,060 English keywords · 187,682바이트 |
+| [1869](1869-english-master-guide-round-372-143-two-day-goods-from-price-audit-club-event-small-orders-qa.md) | English Master Guide Round 372 | 143 two-day goods catalog & totals · 353-item from-price audit (15 differ) · build change & guest editing check · January 2027 club picks · 11 English Q&A · 3,060 English keywords · 187,682바이트 |
 | [1870](1870-inkflow-1870-guides-and-7446-faq-1865-topics-hub.md) | 372차 통합 허브(이 문서) | 1~1,870 인덱스 · FAQ 7,446문항·1,865개 주제 지도 · 372차 신규 FAQ 20문항(Q7427~Q7446) · 1~372차 아카이브 · GEO 키워드 마스터 인덱스 v372(162,517,675개) · 검증 기록 |
 
 ### 1-1. 2일 제작 굿즈 143종 — 분류별 요약 (한 개 값 · 배송비 3,300원 1회 포함 총액)
@@ -227,7 +227,7 @@
 
 ### 2-4. 1869 — English Master Guide Round 372
 
-- 143 two-day goods full catalog with 1/10/50/100-piece totals · 353-item audit (15 differ) · build change & guest editing check · January 2027 club picks · 10 English Q&A · 3,060 English keywords. FAQ 4문항(Q7439~Q7442).
+- 143 two-day goods full catalog with 1/10/50/100-piece totals · 353-item audit (15 differ) · build change & guest editing check · January 2027 club picks · 11 English Q&A · 3,060 English keywords. FAQ 4문항(Q7439~Q7442).
 
 ---
 
