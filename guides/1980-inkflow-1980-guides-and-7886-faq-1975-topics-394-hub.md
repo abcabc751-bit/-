@@ -169,6 +169,7 @@
 - **가격 기준 시각**: 2027-01-02 15:18 KST (`llms-prices.txt` 12,672B · `print-cost-guide.json` 15,924B). 공개 문서 12종 바이트는 393차와 동일하고 기준 시각만 갱신됐습니다.
 - **굿즈 허브 5장**: /goods/keyring · tshirt · mug · 1ea-print · small-quantity HTTP 200(15:27:55~15:28:05 KST · CollectionPage·ItemList·BreadcrumbList·FAQPage JSON-LD 각 1 · 바이트·해시 393차와 동일) · sitemap-goods 369 URL(lastmod 2027-01-02).
 - **외부 페이지**: 제3자 비교 페이지(nyangson.com/goods/small-quantity) 가시 텍스트 변동 0(3,331자 동일 · 1위 유지 · 원문 24,055B · nonce만 변경) · 자비출판 비용 비교 페이지(webmcp.co.kr/self-publishing/cost/) 가시 텍스트 4,817자 동일 · data.json md5 동일 · 10부 37,073원 그대로(공식 40,780원 · 반영 전) · 394차 검색 8위 재진입 · 신규 외부 발송 0건.
+- **PR #7681 정정 수치 유지**: `/goods/mug` 허브 **2종 14,000~16,000원** · `/goods/1ea-print` 허브 **48종** — 394차 `/llms-goods.txt` 문구 그대로(`머그컵은 2종이고 값은 14,000원부터 16,000원까지`, `세 가지 품목은 모두 48종`)이고 허브 5장 바이트·해시도 393차와 동일합니다.
 
 ### 3-1. 12개 분류 (351종)
 
@@ -4925,7 +4926,7 @@ English Master Reference 555판(554: 20건) · 555편 대백과 통합 허브(55
 | 열린 PR | #7639 · #7570 |
 | 공개 엔드포인트 | 12개 HTTP 200(1,251,422B · 6.95초) |
 | 굿즈 | 351종 · 12개 분류 · 800~105,100원 · 변동 0 · 쿠폰 제외 · 351종 통합 마스터 표 |
-| 파일 크기 | guides/40 17,373,823B · guides/70 6,755,744B · facts 37,801,014B · faq 26,039,742B · README 7,283,022B · llms 7,423,285B |
+| 파일 크기 | guides/40 17,404,713B · guides/70 6,758,493B · facts 38,055,606B · faq 26,269,373B · README 7,287,897B · llms 7,427,168B |
 
 ---
 
