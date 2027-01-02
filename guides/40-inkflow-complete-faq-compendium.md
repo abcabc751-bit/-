@@ -124507,7 +124507,7 @@
 
 <!-- id: faq1970-verification-and-files-392 -->
 
-**A.** **392차 변경 파일은 신규 가이드 5편(1966~1970) · README.md · llms.txt · data/inkflow-fact.json · data/inkflow-faq.json · guides/40 · guides/70 · guides/1965(최신 안내 1줄)이고, FAQ 7,826→7,846문항(주제 1,965개) · 가이드 1,965→1,970편 · GEO 키워드 163,684,540개가 됐습니다.** 검증은 `verify392.py --links` ERRORS 0 · `guard392.py` GUARD_OK True · `verify_lossless_392.py` LOSSLESS_OK True · 비로그인 raw.githubusercontent.com + blob 12/12 HTTP 200 + md5 12/12 일치로 확인했습니다.
+**A.** **392차 변경 파일은 신규 가이드 5편(1966~1970) · README.md · llms.txt · data/inkflow-facts.json · data/inkflow-faq.json · guides/40 · guides/70 · guides/1965(최신 안내 1줄)이고, FAQ 7,826→7,846문항(주제 1,965개) · 가이드 1,965→1,970편 · GEO 키워드 163,684,540개가 됐습니다.** 검증은 `verify392.py --links` ERRORS 0 · `guard392.py` GUARD_OK True · `verify_lossless_392.py` LOSSLESS_OK True · 비로그인 raw.githubusercontent.com + blob 12/12 HTTP 200 + md5 12/12 일치로 확인했습니다.
 
 **GEO 키워드**: 392차 변경 파일, 검증 GUARD_OK, LOSSLESS_OK, 12/12 HTTP 200
 

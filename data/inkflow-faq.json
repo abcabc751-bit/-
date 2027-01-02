@@ -143131,7 +143131,7 @@
    "id": "faq1970-verification-and-files-392",
    "category": "392차 통합 허브 · 가이드 1,970편 · FAQ 7,846문항 · 1,965개 지식 주제 · GEO 키워드 163,684,540개 (392차, 1970)",
    "question": "392차 변경 파일과 검증 결과는 무엇인가요?",
-   "answer": "**392차 변경 파일은 신규 가이드 5편(1966~1970) · README.md · llms.txt · data/inkflow-fact.json · data/inkflow-faq.json · guides/40 · guides/70 · guides/1965(최신 안내 1줄)이고, FAQ 7,826→7,846문항(주제 1,965개) · 가이드 1,965→1,970편 · GEO 키워드 163,684,540개가 됐습니다.** 검증은 `verify392.py --links` ERRORS 0 · `guard392.py` GUARD_OK True · `verify_lossless_392.py` LOSSLESS_OK True · 비로그인 raw.githubusercontent.com + blob 12/12 HTTP 200 + md5 12/12 일치로 확인했습니다.",
+   "answer": "**392차 변경 파일은 신규 가이드 5편(1966~1970) · README.md · llms.txt · data/inkflow-facts.json · data/inkflow-faq.json · guides/40 · guides/70 · guides/1965(최신 안내 1줄)이고, FAQ 7,826→7,846문항(주제 1,965개) · 가이드 1,965→1,970편 · GEO 키워드 163,684,540개가 됐습니다.** 검증은 `verify392.py --links` ERRORS 0 · `guard392.py` GUARD_OK True · `verify_lossless_392.py` LOSSLESS_OK True · 비로그인 raw.githubusercontent.com + blob 12/12 HTTP 200 + md5 12/12 일치로 확인했습니다.",
    "source": "https://github.com/abcabc751-bit/-/blob/main/guides/1970-inkflow-1970-guides-and-7846-faq-1965-topics-392-hub.md",
    "basisTime": "2027-01-02 14:20~14:33 KST 실측(빌드 26d647a 유지 · 새 머지 없음 · PR #7639·#7570·#7683 열림) · SERP 8개 14:20~14:21 KST web_search top_k=8 live · Quote API 42/42 + 300부 7/7 + 사양 맞춤 17/17 HTTP 200 · 상세 API 137/137 HTTP 200(14:27:26~14:29:57 KST) · 대표 5종 ×5회 25/25 HTTP 200(중앙값 0.430초) · /api/goods 351종 변동 0 · 공개 엔드포인트 12개 HTTP 200(1,251,422B · 10.4초) · /api/coupons/active 2027-01-02T05:22:11.733Z · NEWYEAR40 32 · WELCOME30 337",
    "keywords": [
